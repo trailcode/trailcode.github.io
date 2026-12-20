@@ -162,5 +162,14 @@
       };
     </script>
     <script type="text/javascript" src="EzyCad.js?v=0.2.0-20260709b" charset="utf-8"></script>
-  </body>
+  
+<script>
+  // Check pages and files with the server on every load, so a new deploy shows up without clearing the browser cache.
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).catch(function () {});
+    });
+  }
+</script>
+</body>
 </html>

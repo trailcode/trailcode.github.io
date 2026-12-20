@@ -85,5 +85,14 @@
     <br /><br />
     <a href="https://github.com/trailcode/4X4-trails" target="_blank">View 4x4 Trail Log on GitHub</a>
   </p>
+
+<script>
+  // Check pages and files with the server on every load, so a new deploy shows up without clearing the browser cache.
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).catch(function () {});
+    });
+  }
+</script>
 </body>
 </html>

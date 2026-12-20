@@ -136,5 +136,14 @@
       };
     </script>
     <script async type="text/javascript" src="webAsmPlay.js"></script>
-  </body>
+  
+<script>
+  // Check pages and files with the server on every load, so a new deploy shows up without clearing the browser cache.
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).catch(function () {});
+    });
+  }
+</script>
+</body>
 </html>

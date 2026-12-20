@@ -377,5 +377,14 @@ if(map)setTimeout(function(){map.invalidateSize();},200);
 window.addEventListener('resize',function(){if(map)map.invalidateSize();});
 })();
 </script>
+
+<script>
+  // Check pages and files with the server on every load, so a new deploy shows up without clearing the browser cache.
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).catch(function () {});
+    });
+  }
+</script>
 </body>
 </html>
