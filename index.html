@@ -46,6 +46,7 @@
     ol { padding-left: 1.4rem; }
     li { margin: 0.2rem 0; }
     img { border-radius: 8px; }
+    img.thumb { display: block; width: 100%; height: auto; margin-top: 0.9rem; border: 1px solid var(--border); }
     .actions {
       display: flex;
       flex-wrap: wrap;
@@ -69,6 +70,22 @@
       outline: none;
     }
     .cool-button:focus-visible { outline: 2px solid #0969da; outline-offset: 2px; }
+    .about { display: flex; gap: 1.25rem; align-items: flex-start; }
+    .about img.about-photo {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex: 0 0 auto;
+      border: 1px solid var(--border);
+    }
+    .about h1 { margin-bottom: 0.35rem; }
+    .about p { margin-top: 0; }
+    .about .links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin-top: 0.6rem; }
+    @media (max-width: 480px) {
+      .about { flex-direction: column; align-items: center; text-align: center; }
+      .about .links { justify-content: center; }
+    }
     footer { color: var(--muted); font-size: 0.9rem; margin-top: 1.5rem; }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -91,6 +108,21 @@
       <p>CAD, 3D globe, and geospatial projects that run in the browser.</p>
     </header>
 
+    <section class="about">
+      <img class="about-photo" src="about/profile.jpg" alt="Matthew Tang" width="112" height="112">
+      <div>
+        <h1>About Me</h1>
+        <p>
+          I'm Matthew Tang, a senior software engineer building geospatial and 3D mapping systems at Esri. I'm a technologist interested in computer graphics, computer vision, electronics, robotics, and machining, and I like building things: programming, CAD, electronics, and machining projects.
+        </p>
+        <div class="links">
+          <a href="https://github.com/trailcode" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/trailcode/" target="_blank">LinkedIn</a>
+          <a href="https://www.youtube.com/trailcode" target="_blank">YouTube</a>
+        </div>
+      </div>
+    </section>
+
     <section>
       <h1>EzyCad</h1>
       <p>
@@ -107,6 +139,9 @@
       <p>
         <strong>flightsim</strong> is an ECEF globe viewer, a Google Earth-like foundation for a flight simulator. It streams ArcGIS World Imagery and Esri Terrain3D elevation onto a 3D Earth, with a star skybox and atmosphere, and runs in the browser with WebAssembly and WebGPU.
       </p>
+      <a href="flightsim/flightsim.html">
+        <img class="thumb" src="flightsim/thumb.jpg" alt="flightsim terrain view over the Colorado Rockies" width="1200" height="623" loading="lazy">
+      </a>
       <div class="actions">
         <a href="flightsim/flightsim.html" class="cool-button">Launch flightsim</a>
         <a href="https://github.com/trailcode/flightsim" target="_blank">View flightsim on GitHub</a>
@@ -148,6 +183,9 @@
       <p>
         <strong>4x4 Trail Log</strong> is a map of the 4x4 trails I've driven and the ones I want to drive, mostly in Colorado. Click a trail to see its details, difficulty, season, photos, videos, notes, and GPX track.
       </p>
+      <a href="4x4-trails/index.html">
+        <img class="thumb" src="4x4-trails/thumb.jpg" alt="Green Jeep Wrangler Rubicon on a dirt road among pine trees" width="1200" height="900" loading="lazy">
+      </a>
       <div class="actions">
         <a href="4x4-trails/index.html" class="cool-button">Open 4x4 Trail Log</a>
         <a href="https://github.com/trailcode/4X4-trails" target="_blank">View 4x4 Trail Log on GitHub</a>
