@@ -1,0 +1,12 @@
+Drop the recorded GPS track for this trail in this folder as: track.gpx
+(delete this note afterwards - it is harmless if you leave it).
+
+Where to get a GPX:
+  - Gaia GPS / onX Offroad / AllTrails / Garmin Explore: export the recorded track as GPX
+  - Phone apps (OsmAnd, Strava, etc.): export as GPX
+  - Insta360 X4 / GPS watch / Garmin device: export the activity as GPX
+
+Then run:  powershell -ExecutionPolicy Bypass -File ..\..\tools\build.ps1
+(from this folder) - or just re-run tools\build.ps1 from anywhere.
+Build computes distance, elevation gain and start point from the GPX and
+embeds a simplified line for the map.

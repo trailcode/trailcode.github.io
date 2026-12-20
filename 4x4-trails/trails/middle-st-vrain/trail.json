@@ -1,0 +1,68 @@
+{
+  "name": "Middle St. Vrain (FR 114)",
+  "slug": "middle-st-vrain",
+  "example": false,
+  "status": "planned",
+  "region": "Northern Front Range",
+  "area": "Peaceful Valley (Roosevelt NF)",
+  "county": "Boulder",
+  "state": "CO",
+  "dateDriven": "",
+  "difficulty": 4,
+  "difficultyScaleNote": "Personal scale: 1 graded dirt road, any AWD | 2 rough/washboard/ruts, high clearance | 3 moderate 4x4, rocks and steps, 4LO helpful | 4 difficult, lockers/spotter/line choice needed | 5 extreme, built rig + winch + recovery gear. Rated 4 here from the published rating (4X4Explore: Moderate 7); mapping used: 4X4Explore 1-2 -> 1, 3-4 -> 2, 5-6 -> 3, 7-8 -> 4, 9-10 -> 5. Adjust after you drive it.",
+  "distanceMi": 4.0,
+  "durationHrs": null,
+  "surface": [],
+  "highestPointFt": 9000,
+  "season": "MVUM (FR 114.1): upper section (mi 1.34-4.83) 4WD >50in open 06/15-11/30; lower sections 05/15-11/30. 4X4Explore: gates often do not open until late June or early July; snow drifts checked by the adopting club.",
+  "closures": "Seasonal gates (see season).",
+  "permits": "",
+  "fees": "",
+  "landManager": "USFS Arapaho & Roosevelt NF, Boulder Ranger District",
+  "requires": [
+    "high clearance",
+    "4WD"
+  ],
+  "vehicle": "2008 Jeep Wrangler Unlimited Rubicon (JK)",
+  "airDownPsi": null,
+  "hazards": [
+    "Rock obstacles (4X4Explore: Rock 2)",
+    "Water crossings, deepest in early July from runoff (4X4Explore: Water 2)"
+  ],
+  "recoveryNotes": "",
+  "campsites": "Camping is available at the Peaceful Valley and Camp Dick Forest Service campgrounds (fee required). Dispersed camping is allowed along the Middle St. Vrain 4WD road in existing sites. Camping is not allowed from the beginning of the Middle St. Vrain 4WD road for 1/2 mile. (per 4X4Explore)",
+  "cellCoverage": "",
+  "wouldReturn": null,
+  "rating": null,
+  "tags": [
+    "northern-front-range",
+    "planned"
+  ],
+  "media": {
+    "photos": [],
+    "videos": []
+  },
+  "startCoords": {
+    "lat": null,
+    "lon": null
+  },
+  "trackSource": "4X4Explore.com GPX (their recorded drive, may include side spurs; downloaded 2026-11-23). Not your own track.",
+  "links": [
+    {
+      "title": "4X4Explore - Middle St. Vrain",
+      "url": "https://www.4x4explore.com/rds/m_rds/midlstvrn.html"
+    },
+    {
+      "title": "USFS MVUM record - FR 114.1 (Mid St Vrain)",
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/1/query?where=id+LIKE+%27114.1%25%27+AND+forestname+LIKE+%27%25Roosevelt%25%27&outFields=id%2Cname%2Cbmp%2Cemp%2Cmvum_symbol_name%2Cfourwd_gt50_datesopen%2Chighclearancevehicle_datesopen%2Cdistrictname&returnGeometry=false&f=html"
+    },
+    {
+      "title": "USFS ARP current conditions / road status",
+      "url": "https://www.fs.usda.gov/r02/arp/conditions"
+    },
+    {
+      "title": "4X4Explore GPX download (source of track.gpx)",
+      "url": "https://www.4x4explore.com/rds/m_rds/midlstvrn.gpx"
+    }
+  ]
+}

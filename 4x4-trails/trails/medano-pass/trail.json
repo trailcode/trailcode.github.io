@@ -1,0 +1,71 @@
+{
+  "name": "Medano Pass Primitive Road (FR 559)",
+  "slug": "medano-pass",
+  "example": false,
+  "status": "planned",
+  "region": "Sangre de Cristo",
+  "area": "Great Sand Dunes - Wet Mountain Valley",
+  "county": "Saguache / Huerfano",
+  "state": "CO",
+  "dateDriven": "",
+  "difficulty": 2,
+  "difficultyScaleNote": "Personal scale: 1 graded dirt road, any AWD | 2 rough/washboard/ruts, high clearance | 3 moderate 4x4, rocks and steps, 4LO helpful | 4 difficult, lockers/spotter/line choice needed | 5 extreme, built rig + winch + recovery gear. Rated 2 here from the published rating (4X4Explore: Easy 4; NPS: 4WD with low range required by law); mapping used: 4X4Explore 1-2 -> 1, 3-4 -> 2, 5-6 -> 3, 7-8 -> 4, 9-10 -> 5. Adjust after you drive it.",
+  "distanceMi": 19.6,
+  "durationHrs": null,
+  "surface": [],
+  "highestPointFt": 10040,
+  "season": "NPS: fully opens mid-to-late May, open through the end of the fourth rifle season (near end of November) as weather allows. NPS status Nov 4, 2026: OPEN, some creek crossings up to 3 ft deep. MVUM FR 559 USFS segment (mi 7.36-9.20) 05/01-11/30.",
+  "closures": "AWD, mini-SUVs, wagons not permitted past the Point of No Return.",
+  "permits": "",
+  "fees": "",
+  "landManager": "NPS Great Sand Dunes National Park & Preserve + USFS San Isabel NF (San Carlos RD)",
+  "requires": [
+    "high clearance",
+    "4WD",
+    "4LO (required)"
+  ],
+  "vehicle": "2008 Jeep Wrangler Unlimited Rubicon (JK)",
+  "airDownPsi": null,
+  "hazards": [
+    "Deep soft sand (air down ~20 psi when dry, re-inflate before rocky Medano Canyon) (NPS)",
+    "Nine Medano Creek crossings, up to ~3 ft after rain (NPS)",
+    "Steep loose rocky sections; vehicle parts recovered from the road (NPS)",
+    "No cell signal (NPS)"
+  ],
+  "recoveryNotes": "",
+  "campsites": "There are 21 dispersed camp sites in the Great Sand Dunes Preserve on the west side of the pass. These sites are designated, numbered, and contain bear proof bins. On the east side there are 6 dispersed sites, one being a large area with multiple sites. (per 4X4Explore)",
+  "cellCoverage": "",
+  "wouldReturn": null,
+  "rating": null,
+  "tags": [
+    "sangre-de-cristo",
+    "planned"
+  ],
+  "media": {
+    "photos": [],
+    "videos": []
+  },
+  "startCoords": {
+    "lat": null,
+    "lon": null
+  },
+  "trackSource": "4X4Explore.com GPX (their recorded drive, may include side spurs; downloaded 2026-11-23). Not your own track.",
+  "links": [
+    {
+      "title": "4X4Explore - Medano Pass Primitive Road",
+      "url": "https://www.4x4explore.com/rds/m_rds/medano_ps.html"
+    },
+    {
+      "title": "NPS - Medano Pass Primitive Road (current conditions)",
+      "url": "https://www.nps.gov/grsa/planyourvisit/medano-pass-road.htm"
+    },
+    {
+      "title": "USFS MVUM record - FR 559",
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/1/query?where=id%3D%27559%27+AND+forestname+LIKE+%27%25San+Isabel%25%27&outFields=id%2Cname%2Cbmp%2Cemp%2Cmvum_symbol_name%2Cfourwd_gt50_datesopen%2Chighclearancevehicle_datesopen%2Cdistrictname&returnGeometry=false&f=html"
+    },
+    {
+      "title": "4X4Explore GPX download (source of track.gpx)",
+      "url": "https://www.4x4explore.com/rds/m_rds/medano_ps.gpx"
+    }
+  ]
+}

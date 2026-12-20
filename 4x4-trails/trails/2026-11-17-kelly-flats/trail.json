@@ -1,0 +1,61 @@
+{
+  "name": "Kelly Flats Road (FS 168)",
+  "slug": "2026-11-17-kelly-flats",
+  "example": false,
+  "status": "driven",
+  "area": "Poudre Canyon / Roosevelt National Forest",
+  "county": "Larimer",
+  "state": "CO",
+  "dateDriven": "2026-10-31",
+  "difficulty": 4,
+  "difficultyScaleNote": "Personal scale: 1 graded dirt road, any AWD | 2 rough/washboard/ruts, high clearance | 3 moderate 4x4, rocks and steps, 4LO helpful | 4 difficult, lockers/spotter/line choice needed | 5 extreme, built rig + winch + recovery gear. Difficulty 4 here is a starting guess from published ratings (COTREX: Difficult; 4x4Explore: Difficult 8) - adjust after you drive it.",
+  "distanceMi": 10.5,
+  "durationHrs": null,
+  "surface": ["dirt", "rock", "mud when wet"],
+  "highestPointFt": 8652,
+  "season": "FS road status table (Canyon Lakes RD): FS 168 open 5/15 - 11/20. COTREX lists highway-vehicle access 6/15 - 11/15. A wet spring can delay opening. Verify before going.",
+  "closures": "Seasonal closure outside the dates above; check Forest Service current conditions.",
+  "permits": "",
+  "fees": "",
+  "landManager": "USFS - Arapaho & Roosevelt NF, Canyon Lakes Ranger District (route crosses private land)",
+  "requires": ["high clearance", "4WD"],
+  "vehicle": "2008 Jeep Wrangler Unlimited Rubicon (JK)",
+  "airDownPsi": null,
+  "hazards": [
+    "Heart Attack Hill: very steep, loose, rocky climb near the start (rollover risk); the bypass (FR 168C) is also not easy",
+    "The Chutes: optional extreme rock obstacle; body damage is frequent",
+    "Mud holes and slick clay after rain",
+    "Route passes through private land / a residential area - stay on the road, no trespassing"
+  ],
+  "recoveryNotes": "",
+  "campsites": "Kelly Flats Campground (developed, fee, first-come first-served, summer only) is across Hwy 14 from the trailhead - do not drive OHVs from the campground to the road. Dispersed camping along the road.",
+  "cellCoverage": "",
+  "wouldReturn": null,
+  "rating": null,
+  "tags": ["poudre-canyon", "roosevelt-nf", "fs-168", "heart-attack-hill", "the-chutes", "larimer-county"],
+  "media": {
+    "photos": [
+      { "path": "photos/canyon-drive-1.jpg", "caption": "IMG_0322 (2026-10-31) - canyon road drive. Confirmed by Matthew." },
+      { "path": "photos/canyon-rock-tunnel.jpg", "caption": "IMG_0322 (2026-10-31) - rock tunnel on the canyon road. Confirmed by Matthew." },
+      { "path": "photos/canyon-river-pullout.jpg", "caption": "IMG_0322 (2026-10-31) - river pullout. Confirmed by Matthew." },
+      { "path": "photos/trail-stop-jeep-pines.jpg", "caption": "IMG_0323 (2026-10-31) - stop on a dirt trail. Confirmed by Matthew." },
+      { "path": "photos/trail-dirt-ridge-view.jpg", "caption": "IMG_0323 (2026-10-31) - dirt trail with ridge view. Confirmed by Matthew." },
+      { "path": "photos/trail-family-by-jeep.jpg", "caption": "IMG_0323 (2026-10-31) - by the Jeep. Confirmed by Matthew." }
+    ],
+    "videos": [
+      { "path": "C:/Pictures/Robert/IMG_0323.MP4", "title": "IMG_0323 - dirt trail stop by the Jeep, 2026-10-31 (0:45) - Kelly Flats" },
+      { "path": "C:/Pictures/Robert/IMG_0322.MP4", "title": "IMG_0322 - canyon road drive in fall, 2026-10-31 (0:48) - drive in" },
+      { "path": "C:/Pictures/Robert/IMG_0320.MP4", "title": "IMG_0320 - highway drive in open country, 2026-10-31 (0:55) - drive in" }
+    ]
+  },
+  "startCoords": { "lat": 40.6828, "lon": -105.483057 },
+  "links": [
+    { "title": "USFS - Kelly Flats Road & Trailhead (start coordinates, directions)", "url": "https://www.fs.usda.gov/r02/arp/recreation/kelly-flats-road-trailhead" },
+    { "title": "USFS - Canyon Lakes RD road status (FS 168 season 5/15-11/20)", "url": "https://www.fs.usda.gov/r02/arp/conditions" },
+    { "title": "COTREX - Kelly Flats Route (10.5 mi, Difficult)", "url": "https://trails.colorado.gov/routes/11" },
+    { "title": "COTREX - Wintersteen Park Road (FS 168 road details)", "url": "https://trails.colorado.gov/roads/wintersteen-park-10343" },
+    { "title": "Stay the Trail Colorado - OHV map (Kelly Flats #8)", "url": "https://staythetrail.org/map/" },
+    { "title": "4X4Explore - Kelly Flats (route description, FR 168 spurs)", "url": "https://www.4x4explore.com/rds/k_rds/kelly_flts.html" },
+    { "title": "AllTrails - Kelly Flats Road (#168)", "url": "https://www.alltrails.com/trail/us/colorado/kelly-flats-trail" }
+  ]
+}

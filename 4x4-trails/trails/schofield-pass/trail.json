@@ -1,0 +1,79 @@
+{
+  "name": "Schofield Pass (FR 317 / FR 314)",
+  "slug": "schofield-pass",
+  "example": false,
+  "status": "planned",
+  "region": "Central Mountains",
+  "area": "Marble - Crystal - Gothic/Crested Butte",
+  "county": "Gunnison",
+  "state": "CO",
+  "dateDriven": "",
+  "difficulty": 4,
+  "difficultyScaleNote": "Personal scale: 1 graded dirt road, any AWD | 2 rough/washboard/ruts, high clearance | 3 moderate 4x4, rocks and steps, 4LO helpful | 4 difficult, lockers/spotter/line choice needed | 5 extreme, built rig + winch + recovery gear. Rated 4 here from the published rating (4X4Explore: Moderate 6; Forest Conservancy: difficult (several fatal accidents)); mapping used: 4X4Explore 1-2 -> 1, 3-4 -> 2, 5-6 -> 3, 7-8 -> 4, 9-10 -> 5. Adjust after you drive it.",
+  "distanceMi": 15.3,
+  "durationHrs": null,
+  "surface": [],
+  "highestPointFt": 10707,
+  "season": "MVUM: FR 314 Crystal River Road (mi 8.6-17.28) open 05/21-11/22. 4X4Explore: FR 317 south side closed Feb 29 - Jun 30. A winter snowbridge between Crystal and Schofield Park may block passage some years (Forest Conservancy). Crested Butte road report 11/01/2026: Schofield Pass closed.",
+  "closures": "WRNF alert (Oct 2026): FR 314 open with alternating traffic/delays between Crystal and Marble during county road work; recent Devil's Punchbowl maintenance fixed many hazards.",
+  "permits": "",
+  "fees": "",
+  "landManager": "USFS GMUG NF (Gunnison RD) + White River NF (Sopris RD)",
+  "requires": [
+    "high clearance",
+    "4WD",
+    "small jeep-type vehicle (Forest Conservancy)"
+  ],
+  "vehicle": "2008 Jeep Wrangler Unlimited Rubicon (JK)",
+  "airDownPsi": null,
+  "hazards": [
+    "Narrow shelf above the Crystal River gorge; few places to pass",
+    "Descent from Schofield Park to the Devil's Punchbowl is where most accidents occur - dry brakes after the creek crossing (Forest Conservancy)",
+    "Ledges (4X4Explore: Ledge 2)",
+    "Snowbridge some years"
+  ],
+  "recoveryNotes": "",
+  "campsites": "Dispersed camp sites are along FR314 on the north side of the pass west of Crystal and on the south side of the pass along FR317. Be aware of the private property at the top of Schofield Pass along FR314. (per 4X4Explore)",
+  "cellCoverage": "",
+  "wouldReturn": null,
+  "rating": null,
+  "tags": [
+    "central-mountains",
+    "planned"
+  ],
+  "media": {
+    "photos": [],
+    "videos": []
+  },
+  "startCoords": {
+    "lat": null,
+    "lon": null
+  },
+  "trackSource": "4X4Explore.com GPX (their recorded drive, may include side spurs; downloaded 2026-11-23). Not your own track.",
+  "links": [
+    {
+      "title": "4X4Explore - Schofield Pass",
+      "url": "https://www.4x4explore.com/rds/s_rds/schofield_ps.html"
+    },
+    {
+      "title": "Forest Conservancy - Schofield Pass Road #317",
+      "url": "https://www.forestconservancy.com/trails-information.php?id=113"
+    },
+    {
+      "title": "USFS WRNF alert - FSR 314 Crystal River Road",
+      "url": "https://www.fs.usda.gov/r02/whiteriver/alerts/fsr-314-crystal-river-road-open-be-prepared-delays"
+    },
+    {
+      "title": "Travel Crested Butte - road status",
+      "url": "https://travelcrestedbutte.com/crested-butte-scenic-drives/"
+    },
+    {
+      "title": "USFS MVUM record - FR 314",
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/1/query?where=id+LIKE+%27314%25%27+AND+forestname+LIKE+%27%25White+River%25%27&outFields=id%2Cname%2Cbmp%2Cemp%2Cmvum_symbol_name%2Cfourwd_gt50_datesopen%2Chighclearancevehicle_datesopen%2Cdistrictname&returnGeometry=false&f=html"
+    },
+    {
+      "title": "4X4Explore GPX download (source of track.gpx)",
+      "url": "https://www.4x4explore.com/rds/s_rds/schofield_ps.gpx"
+    }
+  ]
+}

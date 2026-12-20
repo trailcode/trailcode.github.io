@@ -1,0 +1,64 @@
+{
+  "name": "Georgia Pass (FR 355 / CR 54)",
+  "slug": "georgia-pass",
+  "example": false,
+  "status": "planned",
+  "region": "Central Mountains",
+  "area": "Breckenridge - Jefferson",
+  "county": "Summit / Park",
+  "state": "CO",
+  "dateDriven": "",
+  "difficulty": 2,
+  "difficultyScaleNote": "Personal scale: 1 graded dirt road, any AWD | 2 rough/washboard/ruts, high clearance | 3 moderate 4x4, rocks and steps, 4LO helpful | 4 difficult, lockers/spotter/line choice needed | 5 extreme, built rig + winch + recovery gear. Rated 2 here from the published rating (4X4Explore: Easy 3); mapping used: 4X4Explore 1-2 -> 1, 3-4 -> 2, 5-6 -> 3, 7-8 -> 4, 9-10 -> 5. Adjust after you drive it.",
+  "distanceMi": 10.4,
+  "durationHrs": null,
+  "surface": [],
+  "highestPointFt": 11585,
+  "season": "MVUM (FR 355.1 north side): open 05/21-11/22.",
+  "closures": "",
+  "permits": "",
+  "fees": "",
+  "landManager": "USFS White River NF (Dillon RD) + Pike NF (South Park RD)",
+  "requires": [
+    "high clearance",
+    "4WD"
+  ],
+  "vehicle": "2008 Jeep Wrangler Unlimited Rubicon (JK)",
+  "airDownPsi": null,
+  "hazards": [
+    "Rocks (4X4Explore: Rock 2)",
+    "North approach requires 4WD high clearance; south approach is maintained for passenger cars"
+  ],
+  "recoveryNotes": "",
+  "campsites": "There are a few dispersed campsites on the south side of Georgia Pass. On the north side most of the dispersed sites are at lower elevations. (per 4X4Explore)",
+  "cellCoverage": "",
+  "wouldReturn": null,
+  "rating": null,
+  "tags": [
+    "central-mountains",
+    "planned"
+  ],
+  "media": {
+    "photos": [],
+    "videos": []
+  },
+  "startCoords": {
+    "lat": null,
+    "lon": null
+  },
+  "trackSource": "4X4Explore.com GPX (their recorded drive, may include side spurs; downloaded 2026-11-23). Not your own track.",
+  "links": [
+    {
+      "title": "4X4Explore - Georgia Pass",
+      "url": "https://www.4x4explore.com/rds/g_rds/georgia_ps.html"
+    },
+    {
+      "title": "USFS MVUM record - FR 355.1",
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/1/query?where=id+LIKE+%27355%25%27+AND+forestname+LIKE+%27%25White+River%25%27&outFields=id%2Cname%2Cbmp%2Cemp%2Cmvum_symbol_name%2Cfourwd_gt50_datesopen%2Chighclearancevehicle_datesopen%2Cdistrictname&returnGeometry=false&f=html"
+    },
+    {
+      "title": "4X4Explore GPX download (source of track.gpx)",
+      "url": "https://www.4x4explore.com/rds/g_rds/georgia_ps.gpx"
+    }
+  ]
+}

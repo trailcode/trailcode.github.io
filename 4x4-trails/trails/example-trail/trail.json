@@ -1,0 +1,39 @@
+{
+  "name": "Example Trail (delete me)",
+  "slug": "example-trail",
+  "example": true,
+  "status": "planned",
+  "area": "Example Area (placeholder)",
+  "county": "Weld",
+  "state": "CO",
+  "dateDriven": "",
+  "difficulty": 2,
+  "difficultyScaleNote": "Personal scale: 1 graded dirt road, any AWD | 2 rough/washboard/ruts, high clearance | 3 moderate 4x4, rocks and steps, 4LO helpful | 4 difficult, lockers/spotter/line choice needed | 5 extreme, built rig + winch + recovery gear",
+  "distanceMi": null,
+  "durationHrs": 1.5,
+  "surface": ["dirt", "gravel"],
+  "highestPointFt": null,
+  "season": "PLACEHOLDER - e.g. May-Oct",
+  "closures": "PLACEHOLDER",
+  "permits": "PLACEHOLDER",
+  "fees": "PLACEHOLDER",
+  "landManager": "PLACEHOLDER (USFS / BLM / State / Private)",
+  "requires": ["high clearance"],
+  "vehicle": "2008 Jeep Wrangler Unlimited Rubicon (JK)",
+  "airDownPsi": 20,
+  "hazards": ["PLACEHOLDER hazard - example only", "Not a real trail: the GPX is fake demo data"],
+  "recoveryNotes": "PLACEHOLDER recovery notes",
+  "campsites": "PLACEHOLDER",
+  "cellCoverage": "PLACEHOLDER",
+  "wouldReturn": true,
+  "rating": 3,
+  "tags": ["example", "demo"],
+  "media": {
+    "photos": [],
+    "videos": []
+  },
+  "startCoords": { "lat": null, "lon": null },
+  "links": [
+    { "title": "Leaflet (map library used by the viewer)", "url": "https://leafletjs.com/" }
+  ]
+}

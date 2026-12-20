@@ -1,0 +1,67 @@
+{
+  "name": "Ophir Pass (FR 679 / FR 630)",
+  "slug": "ophir-pass",
+  "example": false,
+  "status": "planned",
+  "region": "San Juans",
+  "area": "Silverton - Ophir",
+  "county": "San Juan / San Miguel",
+  "state": "CO",
+  "dateDriven": "",
+  "difficulty": 2,
+  "difficultyScaleNote": "Personal scale: 1 graded dirt road, any AWD | 2 rough/washboard/ruts, high clearance | 3 moderate 4x4, rocks and steps, 4LO helpful | 4 difficult, lockers/spotter/line choice needed | 5 extreme, built rig + winch + recovery gear. Rated 2 here from the published rating (4X4Explore: Easy 3); mapping used: 4X4Explore 1-2 -> 1, 3-4 -> 2, 5-6 -> 3, 7-8 -> 4, 9-10 -> 5. Adjust after you drive it.",
+  "distanceMi": 14.41,
+  "durationHrs": null,
+  "surface": [],
+  "highestPointFt": 11789,
+  "season": "Closed by heavy snow (4X4Explore). San Miguel County (Nov 3, 2026): Ophir remained open for now but will close soon.",
+  "closures": "Short FR 630 segment (mi 0.425-0.606) highway-legal vehicles only (MVUM).",
+  "permits": "",
+  "fees": "",
+  "landManager": "USFS San Juan NF (Columbine RD) + GMUG NF (Norwood RD); counties",
+  "requires": [
+    "high clearance",
+    "4WD"
+  ],
+  "vehicle": "2008 Jeep Wrangler Unlimited Rubicon (JK)",
+  "airDownPsi": null,
+  "hazards": [
+    "Ledge (shelf) road (4X4Explore)"
+  ],
+  "recoveryNotes": "",
+  "campsites": "There are no good dispersed campsites. People have camped below Hwy550 at the bridge that crosses Mineral Creek. (per 4X4Explore)",
+  "cellCoverage": "",
+  "wouldReturn": null,
+  "rating": null,
+  "tags": [
+    "san-juans",
+    "planned"
+  ],
+  "media": {
+    "photos": [],
+    "videos": []
+  },
+  "startCoords": {
+    "lat": null,
+    "lon": null
+  },
+  "trackSource": "4X4Explore.com GPX (their recorded drive, may include side spurs; downloaded 2026-11-23). Not your own track.",
+  "links": [
+    {
+      "title": "4X4Explore - Ophir Pass",
+      "url": "https://www.4x4explore.com/rds/o_rds/ophir_ps.html"
+    },
+    {
+      "title": "San Miguel County - pass status news (Nov 3, 2026)",
+      "url": "https://www.sanmiguelcountyco.gov/m/newsflash/Home/Detail/1423"
+    },
+    {
+      "title": "USFS MVUM record - Ophir Pass",
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/1/query?where=name+LIKE+%27%25OPHIR+PASS%25%27&outFields=id%2Cname%2Cbmp%2Cemp%2Cmvum_symbol_name%2Cfourwd_gt50_datesopen%2Chighclearancevehicle_datesopen%2Cdistrictname&returnGeometry=false&f=html"
+    },
+    {
+      "title": "4X4Explore GPX download (source of track.gpx)",
+      "url": "https://www.4x4explore.com/rds/o_rds/ophir_ps.gpx"
+    }
+  ]
+}

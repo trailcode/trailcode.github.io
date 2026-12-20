@@ -1,0 +1,72 @@
+{
+  "name": "Rollins Pass West / Corona Pass (FR 149)",
+  "slug": "rollins-pass-west",
+  "example": false,
+  "status": "planned",
+  "region": "Northern Front Range",
+  "area": "Winter Park (Arapaho NF)",
+  "county": "Grand",
+  "state": "CO",
+  "dateDriven": "",
+  "difficulty": 1,
+  "difficultyScaleNote": "Personal scale: 1 graded dirt road, any AWD | 2 rough/washboard/ruts, high clearance | 3 moderate 4x4, rocks and steps, 4LO helpful | 4 difficult, lockers/spotter/line choice needed | 5 extreme, built rig + winch + recovery gear. Rated 1 here from the published rating (4X4Explore: Easy 2 (Sulphur RD notes high clearance, 4WD recommended for the upper road)); mapping used: 4X4Explore 1-2 -> 1, 3-4 -> 2, 5-6 -> 3, 7-8 -> 4, 9-10 -> 5. Adjust after you drive it.",
+  "distanceMi": 13.3,
+  "durationHrs": null,
+  "surface": [],
+  "highestPointFt": 11680,
+  "season": "Gates (lower, middle, upper) open June 15 - Nov 15 per USFS Sulphur RD road status and MVUM (06/15-11/15); late snow can delay opening to early July.",
+  "closures": "NOT a through route: Needle's Eye Tunnel is barricaded since 1990; permanent closure 1 mi south of Needle's Eye Tunnel to the Divide. Drive back down the same side (Preserve Rollins Pass).",
+  "permits": "",
+  "fees": "",
+  "landManager": "USFS Arapaho & Roosevelt NF, Sulphur Ranger District",
+  "requires": [
+    "high clearance",
+    "4WD recommended (upper road)"
+  ],
+  "vehicle": "2008 Jeep Wrangler Unlimited Rubicon (JK)",
+  "airDownPsi": null,
+  "hazards": [
+    "Single-lane, bidirectional dead-end road",
+    "Snowdrifts and slush at higher elevations early season"
+  ],
+  "recoveryNotes": "",
+  "campsites": "There are some dispersed campsites along the lower section of the road. (per 4X4Explore)",
+  "cellCoverage": "",
+  "wouldReturn": null,
+  "rating": null,
+  "tags": [
+    "northern-front-range",
+    "planned"
+  ],
+  "media": {
+    "photos": [],
+    "videos": []
+  },
+  "startCoords": {
+    "lat": null,
+    "lon": null
+  },
+  "trackSource": "4X4Explore.com GPX (their recorded drive, may include side spurs; downloaded 2026-11-23). Not your own track.",
+  "links": [
+    {
+      "title": "4X4Explore - Rollins Pass West / Corona Pass",
+      "url": "https://www.4x4explore.com/rds/r_rds/rollins_ps_w.html"
+    },
+    {
+      "title": "Preserve Rollins Pass - road status",
+      "url": "https://www.preserverollinspass.org/resources/rollins-pass-road-status/"
+    },
+    {
+      "title": "USFS ARP current conditions / road status",
+      "url": "https://www.fs.usda.gov/r02/arp/conditions"
+    },
+    {
+      "title": "USFS MVUM record - FR 149",
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/1/query?where=id%3D%27149%27+AND+forestname+LIKE+%27%25Roosevelt%25%27&outFields=id%2Cname%2Cbmp%2Cemp%2Cmvum_symbol_name%2Cfourwd_gt50_datesopen%2Chighclearancevehicle_datesopen%2Cdistrictname&returnGeometry=false&f=html"
+    },
+    {
+      "title": "4X4Explore GPX download (source of track.gpx)",
+      "url": "https://www.4x4explore.com/rds/r_rds/rollins_ps_w.gpx"
+    }
+  ]
+}

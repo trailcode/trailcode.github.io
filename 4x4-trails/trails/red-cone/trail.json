@@ -1,0 +1,77 @@
+{
+  "name": "Red Cone (FR 565)",
+  "slug": "red-cone",
+  "example": false,
+  "status": "planned",
+  "region": "Central Mountains",
+  "area": "Hall Valley near Grant (Pike NF)",
+  "county": "Park",
+  "state": "CO",
+  "dateDriven": "",
+  "difficulty": 4,
+  "difficultyScaleNote": "Personal scale: 1 graded dirt road, any AWD | 2 rough/washboard/ruts, high clearance | 3 moderate 4x4, rocks and steps, 4LO helpful | 4 difficult, lockers/spotter/line choice needed | 5 extreme, built rig + winch + recovery gear. Rated 4 here from the published rating (4X4Explore: Moderate 7; 4x4TrailInfo: 7-9); mapping used: 4X4Explore 1-2 -> 1, 3-4 -> 2, 5-6 -> 3, 7-8 -> 4, 9-10 -> 5. Adjust after you drive it.",
+  "distanceMi": null,
+  "durationHrs": null,
+  "surface": [],
+  "highestPointFt": 12801,
+  "season": "MVUM (trail 0565, Special Designation): 4WD >50in open 07/01-02/29. USFS: typically not open until late June/early July due to snow.",
+  "closures": "ONE-WAY: drive south to north only - up from Hall Valley/Handcart Gulch staging, down the north side to Webster Pass. No travel up Red Cone from Webster Pass (4X4Explore, 4x4TrailInfo, Bushducks).",
+  "permits": "",
+  "fees": "",
+  "landManager": "USFS Pike NF, South Platte Ranger District (summit section White River NF, Dillon RD)",
+  "requires": [
+    "high clearance",
+    "4WD (USFS: high-clearance 4x4 only)"
+  ],
+  "vehicle": "2008 Jeep Wrangler Unlimited Rubicon (JK)",
+  "airDownPsi": null,
+  "hazards": [
+    "Three very steep, loose downhill sections on the north side - risk of the rear coming around (4X4Explore)",
+    "Rock steps and tight switchbacks low on the route",
+    "Fully exposed summit, little room for vehicles"
+  ],
+  "recoveryNotes": "",
+  "campsites": "There are dispersed sites on the south side, most where you start Redcone due to the steep terrain along the 4WD road. The north side has no dispersed sites. (per 4X4Explore)",
+  "cellCoverage": "",
+  "wouldReturn": null,
+  "rating": null,
+  "tags": [
+    "central-mountains",
+    "planned"
+  ],
+  "media": {
+    "photos": [],
+    "videos": []
+  },
+  "startCoords": {
+    "lat": null,
+    "lon": null
+  },
+  "trackSource": "4X4Explore.com GPX (their recorded drive, may include side spurs; downloaded 2026-11-23). Not your own track.",
+  "links": [
+    {
+      "title": "4X4Explore - Red Cone",
+      "url": "https://www.4x4explore.com/rds/r_rds/redcone.html"
+    },
+    {
+      "title": "4x4TrailInfo - Red Cone",
+      "url": "https://www.4x4trailinfo.com/ShowTrail.php?trail=133"
+    },
+    {
+      "title": "USFS Pike-San Isabel - Hall Valley Area",
+      "url": "https://www.fs.usda.gov/r02/psicc/recreation/hall-valley-area"
+    },
+    {
+      "title": "Bushducks - Colorado pass opening dates/status",
+      "url": "https://www.bushducks.com/tripreps/passopen.htm"
+    },
+    {
+      "title": "USFS MVUM trail record - Red Cone",
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/2/query?where=name+LIKE+%27%25RED+CONE%25%27&outFields=id%2Cname%2Cbmp%2Cemp%2Cmvum_symbol_name%2Cfourwd_gt50_datesopen%2Chighclearancevehicle_datesopen%2Cdistrictname&returnGeometry=false&f=html"
+    },
+    {
+      "title": "4X4Explore GPX download (source of track.gpx)",
+      "url": "https://www.4x4explore.com/rds/r_rds/redcone.gpx"
+    }
+  ]
+}

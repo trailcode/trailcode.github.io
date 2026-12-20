@@ -1,0 +1,3315 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" creator="MapSource 6.16.3" version="1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+
+  <metadata>
+    <link href="http://www.garmin.com">
+      <text>Garmin International</text>
+    </link>
+    <time>2012-05-12T18:24:00Z</time>
+    <bounds maxlat="38.7546799890697" maxlon="-106.34621841832995" minlat="38.691943036392331" minlon="-106.47999099455774"/>
+  </metadata>
+
+  <wpt lat="38.74779224395752" lon="-106.47530794143677">
+    <time>2012-05-12T16:39:34Z</time>
+    <name>Boothill Cemetery</name>
+    <cmt>Boothill Cemetery</cmt>
+    <desc>Boothill Cemetery</desc>
+    <sym>Cemetery</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <wpt lat="38.744444847106934" lon="-106.43140554428101">
+    <time>2012-05-12T16:40:11Z</time>
+    <name>Mirror Lake</name>
+    <cmt>Mirror Lake</cmt>
+    <desc>Mirror Lake</desc>
+    <sym>Fishing Area</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <wpt lat="38.747659893706441" lon="-106.43172581680119">
+    <time>2012-05-12T16:49:43Z</time>
+    <name>Mirror Lake Campground</name>
+    <cmt>10 sites</cmt>
+    <desc>10 sites</desc>
+    <sym>Campground</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <wpt lat="38.746336977928877" lon="-106.43115098588169">
+    <time>2012-05-12T16:40:57Z</time>
+    <name>Mirror Lake Parking</name>
+    <sym>Parking Area</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <wpt lat="38.716712482273579" lon="-106.43586756661534">
+    <time>2012-05-12T17:15:17Z</time>
+    <name>Old Tincup intersection1</name>
+    <cmt>Trail</cmt>
+    <desc>Trail</desc>
+    <sym>Pin, Blue</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <wpt lat="38.721360834315419" lon="-106.43768459558487">
+    <name>Old Tincup intersection2</name>
+    <cmt>Trail</cmt>
+    <desc>Trail</desc>
+    <sym>Pin, Blue</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <wpt lat="38.719517067074776" lon="-106.4379521459341">
+    <ele>3557.3208</ele>
+    <name>Old_Tincup obst1</name>
+    <cmt>05-SEP-10 12:42:28PM</cmt>
+    <desc>05-SEP-10 12:42:28PM</desc>
+    <sym>Triangle, Blue</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <wpt lat="38.70447926223278" lon="-106.34996613487601">
+    <ele>3072.384</ele>
+    <time>2012-05-12T17:51:30Z</time>
+    <name>Poplar Gulch</name>
+    <sym>Trail Head</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <wpt lat="38.753884546458721" lon="-106.43965207971632">
+    <time>2012-05-12T16:45:24Z</time>
+    <name>Timberline TR414</name>
+    <cmt>27.4 miles long</cmt>
+    <desc>27.4 miles long</desc>
+    <sym>Trail Head</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <wpt lat="38.754422664642334" lon="-106.47835493087769">
+    <time>2012-05-12T16:37:13Z</time>
+    <name>Tincup</name>
+    <cmt>Tincup</cmt>
+    <desc>Tincup</desc>
+    <sym>Ghost Town</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <wpt lat="38.749423027038574" lon="-106.47698163986206">
+    <time>2012-05-12T16:39:24Z</time>
+    <name>Tincup Cemetery</name>
+    <cmt>Tincup Cemetery</cmt>
+    <desc>Tincup Cemetery</desc>
+    <sym>Cemetery</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <wpt lat="38.708808599039912" lon="-106.43513666465878">
+    <ele>3705.4536000000003</ele>
+    <name>Tincup_Pass</name>
+    <cmt>05-SEP-10 12:12:03PM</cmt>
+    <desc>05-SEP-10 12:12:03PM</desc>
+    <sym>Scenic Area</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <wpt lat="38.703374862670898" lon="-106.34621858596802">
+    <time>2012-05-12T17:12:19Z</time>
+    <name>Tincup_Pass_A</name>
+    <cmt>Start</cmt>
+    <desc>Start</desc>
+    <sym>Pin, Green</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <wpt lat="38.7546799890697" lon="-106.47998604923487">
+    <time>2012-05-12T17:11:26Z</time>
+    <name>Tincup_Pass_B</name>
+    <cmt>End</cmt>
+    <desc>End</desc>
+    <sym>Pin, Green</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <wpt lat="38.692074045538902" lon="-106.41434795223176">
+    <time>2012-05-12T17:59:51Z</time>
+    <name>Tunnel Lake</name>
+    <sym>Trail Head</sym>
+    <extensions>
+      <gpxx:WaypointExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayMode>SymbolAndName</gpxx:DisplayMode>
+      </gpxx:WaypointExtension>
+    </extensions>
+  </wpt>
+
+  <trk>
+    <name>Bypass_Tincup_Old_easy</name>
+    <extensions>
+      <gpxx:TrackExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayColor>DarkGreen</gpxx:DisplayColor>
+      </gpxx:TrackExtension>
+    </extensions>
+    <trkseg>
+      <trkpt lat="38.716710302978754" lon="-106.43588164821267"/>
+      <trkpt lat="38.716757409274578" lon="-106.43599170260131"/>
+      <trkpt lat="38.716757409274578" lon="-106.43600930459797"/>
+      <trkpt lat="38.716757409274578" lon="-106.43611500039697"/>
+      <trkpt lat="38.716784818097949" lon="-106.4362030941993"/>
+      <trkpt lat="38.716798480600119" lon="-106.43630878999829"/>
+      <trkpt lat="38.716798480600119" lon="-106.43641448579729"/>
+      <trkpt lat="38.716798480600119" lon="-106.43652018159628"/>
+      <trkpt lat="38.716784818097949" lon="-106.43662587739527"/>
+      <trkpt lat="38.716743746772408" lon="-106.43673157319427"/>
+      <trkpt lat="38.716688929125667" lon="-106.4368196669966"/>
+      <trkpt lat="38.716634195297956" lon="-106.43689007498324"/>
+      <trkpt lat="38.716565715149045" lon="-106.43696056678891"/>
+      <trkpt lat="38.716483572497964" lon="-106.43703105859458"/>
+      <trkpt lat="38.716415176168084" lon="-106.43708386458457"/>
+      <trkpt lat="38.716360358521342" lon="-106.43715435639024"/>
+      <trkpt lat="38.716305624693632" lon="-106.43722484819591"/>
+      <trkpt lat="38.716250890865922" lon="-106.43731285817921"/>
+      <trkpt lat="38.71619607321918" lon="-106.43738334998488"/>
+      <trkpt lat="38.71615500189364" lon="-106.43747144378722"/>
+      <trkpt lat="38.716113930568099" lon="-106.43755953758955"/>
+      <trkpt lat="38.71608660556376" lon="-106.43764763139188"/>
+      <trkpt lat="38.716059196740389" lon="-106.43775332719088"/>
+      <trkpt lat="38.716059196740389" lon="-106.43787662498653"/>
+      <trkpt lat="38.716045534238219" lon="-106.43796471878886"/>
+      <trkpt lat="38.715977054089308" lon="-106.43805272877216"/>
+      <trkpt lat="38.715894911438227" lon="-106.43812322057784"/>
+      <trkpt lat="38.715826431289315" lon="-106.43817611038685"/>
+      <trkpt lat="38.715771697461605" lon="-106.43824651837349"/>
+      <trkpt lat="38.715730626136065" lon="-106.43833461217582"/>
+      <trkpt lat="38.715703217312694" lon="-106.43844030797482"/>
+      <trkpt lat="38.715703217312694" lon="-106.43854600377381"/>
+      <trkpt lat="38.715716963633895" lon="-106.4386516995728"/>
+      <trkpt lat="38.715730626136065" lon="-106.43875739537179"/>
+      <trkpt lat="38.715758034959435" lon="-106.43882788717747"/>
+      <trkpt lat="38.715785359963775" lon="-106.43893358297646"/>
+      <trkpt lat="38.715826431289315" lon="-106.43905688077211"/>
+      <trkpt lat="38.715867502614856" lon="-106.43914497457445"/>
+      <trkpt lat="38.715935982763767" lon="-106.43921538256109"/>
+      <trkpt lat="38.716004462912679" lon="-106.43928587436676"/>
+      <trkpt lat="38.716072859242558" lon="-106.43933868035674"/>
+      <trkpt lat="38.71615500189364" lon="-106.43937396816909"/>
+      <trkpt lat="38.716237144544721" lon="-106.43940917216241"/>
+      <trkpt lat="38.716319287195802" lon="-106.43942677415907"/>
+      <trkpt lat="38.716387767344713" lon="-106.43944437615573"/>
+      <trkpt lat="38.716469909995794" lon="-106.43944437615573"/>
+      <trkpt lat="38.716552052646875" lon="-106.43947966396809"/>
+      <trkpt lat="38.716634195297956" lon="-106.43947966396809"/>
+      <trkpt lat="38.716702675446868" lon="-106.43949726596475"/>
+      <trkpt lat="38.716784818097949" lon="-106.43951486796141"/>
+      <trkpt lat="38.71686696074903" lon="-106.43951486796141"/>
+      <trkpt lat="38.716949103400111" lon="-106.43953246995807"/>
+      <trkpt lat="38.717017499729991" lon="-106.43958535976708"/>
+      <trkpt lat="38.717085979878902" lon="-106.43960296176374"/>
+      <trkpt lat="38.717168122529984" lon="-106.43963816575706"/>
+      <trkpt lat="38.717263927683234" lon="-106.43965576775372"/>
+      <trkpt lat="38.717346070334315" lon="-106.43965576775372"/>
+      <trkpt lat="38.717428212985396" lon="-106.43967345356941"/>
+      <trkpt lat="38.717496693134308" lon="-106.43972625955939"/>
+      <trkpt lat="38.717578835785389" lon="-106.43976146355271"/>
+      <trkpt lat="38.717633569613099" lon="-106.43983195535839"/>
+      <trkpt lat="38.717702049762011" lon="-106.4398848451674"/>
+      <trkpt lat="38.717784192413092" lon="-106.43992004916072"/>
+      <trkpt lat="38.717866335064173" lon="-106.4399728551507"/>
+      <trkpt lat="38.717948477715254" lon="-106.43999054096639"/>
+      <trkpt lat="38.718030620366335" lon="-106.44000814296305"/>
+      <trkpt lat="38.718112763017416" lon="-106.44002574495971"/>
+      <trkpt lat="38.718181159347296" lon="-106.44004334695637"/>
+      <trkpt lat="38.718263301998377" lon="-106.44006094895303"/>
+      <trkpt lat="38.718345444649458" lon="-106.44006094895303"/>
+      <trkpt lat="38.718427587300539" lon="-106.44007855094969"/>
+      <trkpt lat="38.71850972995162" lon="-106.44011383876204"/>
+      <trkpt lat="38.718591872602701" lon="-106.44013144075871"/>
+      <trkpt lat="38.718660352751613" lon="-106.44014904275537"/>
+      <trkpt lat="38.718742495402694" lon="-106.44014904275537"/>
+      <trkpt lat="38.718838300555944" lon="-106.44018424674869"/>
+      <trkpt lat="38.718906780704856" lon="-106.44021953456104"/>
+      <trkpt lat="38.718961514532566" lon="-106.44028994254768"/>
+      <trkpt lat="38.719029994681478" lon="-106.44030762836337"/>
+      <trkpt lat="38.719112137332559" lon="-106.44037803635001"/>
+      <trkpt lat="38.71918061748147" lon="-106.44043092615902"/>
+      <trkpt lat="38.719276422634721" lon="-106.44050133414567"/>
+      <trkpt lat="38.719344902783632" lon="-106.44055422395468"/>
+      <trkpt lat="38.719427045434713" lon="-106.44055422395468"/>
+      <trkpt lat="38.719509188085794" lon="-106.44055422395468"/>
+      <trkpt lat="38.719591330736876" lon="-106.44055422395468"/>
+      <trkpt lat="38.719673473387957" lon="-106.44055422395468"/>
+      <trkpt lat="38.719755616039038" lon="-106.44055422395468"/>
+      <trkpt lat="38.719837758690119" lon="-106.44053662195802"/>
+      <trkpt lat="38.719865083694458" lon="-106.44055422395468"/>
+      <trkpt lat="38.719933563843369" lon="-106.44050133414567"/>
+      <trkpt lat="38.720002043992281" lon="-106.44046613015234"/>
+      <trkpt lat="38.720084186643362" lon="-106.44041332416236"/>
+      <trkpt lat="38.720152582973242" lon="-106.44037803635001"/>
+      <trkpt lat="38.720221063122153" lon="-106.44032523036003"/>
+      <trkpt lat="38.720303205773234" lon="-106.44028994254768"/>
+      <trkpt lat="38.720371685922146" lon="-106.44025473855436"/>
+      <trkpt lat="38.720440082252026" lon="-106.44020193256438"/>
+      <trkpt lat="38.720508562400937" lon="-106.44013144075871"/>
+      <trkpt lat="38.720563296228647" lon="-106.44006094895303"/>
+      <trkpt lat="38.720604367554188" lon="-106.4399728551507"/>
+      <trkpt lat="38.72065918520093" lon="-106.43990244716406"/>
+      <trkpt lat="38.72071391902864" lon="-106.43983195535839"/>
+      <trkpt lat="38.72076865285635" lon="-106.43974386155605"/>
+      <trkpt lat="38.720796061679721" lon="-106.43963816575706"/>
+      <trkpt lat="38.72082338668406" lon="-106.43953246995807"/>
+      <trkpt lat="38.720864458009601" lon="-106.43944437615573"/>
+      <trkpt lat="38.720919275656343" lon="-106.43937396816909"/>
+      <trkpt lat="38.721001418307424" lon="-106.43932107836008"/>
+      <trkpt lat="38.721083560958505" lon="-106.43932107836008"/>
+      <trkpt lat="38.721165703609586" lon="-106.43933868035674"/>
+      <trkpt lat="38.721247846260667" lon="-106.43933868035674"/>
+      <trkpt lat="38.721329988911748" lon="-106.43933868035674"/>
+      <trkpt lat="38.721412131562829" lon="-106.43937396816909"/>
+      <trkpt lat="38.721480527892709" lon="-106.43939157016575"/>
+      <trkpt lat="38.72154900804162" lon="-106.43940917216241"/>
+      <trkpt lat="38.721617488190532" lon="-106.43942677415907"/>
+      <trkpt lat="38.721699630841613" lon="-106.43946206197143"/>
+      <trkpt lat="38.721781773492694" lon="-106.43949726596475"/>
+      <trkpt lat="38.721850169822574" lon="-106.43953246995807"/>
+      <trkpt lat="38.721932312473655" lon="-106.43953246995807"/>
+      <trkpt lat="38.722014455124736" lon="-106.43951486796141"/>
+      <trkpt lat="38.722082935273647" lon="-106.43947966396809"/>
+      <trkpt lat="38.722165077924728" lon="-106.43944437615573"/>
+      <trkpt lat="38.72223355807364" lon="-106.43937396816909"/>
+      <trkpt lat="38.72230195440352" lon="-106.43930347636342"/>
+      <trkpt lat="38.722384097054601" lon="-106.43925067037344"/>
+      <trkpt lat="38.722466239705682" lon="-106.43921538256109"/>
+      <trkpt lat="38.722548382356763" lon="-106.43918017856777"/>
+      <trkpt lat="38.722630525007844" lon="-106.43916257657111"/>
+      <trkpt lat="38.722712667658925" lon="-106.43912728875875"/>
+      <trkpt lat="38.722781147807837" lon="-106.43905688077211"/>
+      <trkpt lat="38.722822219133377" lon="-106.43896878696978"/>
+      <trkpt lat="38.722822219133377" lon="-106.43886309117079"/>
+      <trkpt lat="38.722781147807837" lon="-106.43877499736845"/>
+      <trkpt lat="38.722726413980126" lon="-106.43870458938181"/>
+      <trkpt lat="38.722657933831215" lon="-106.4386516995728"/>
+      <trkpt lat="38.722589453682303" lon="-106.43861649557948"/>
+      <trkpt lat="38.722521057352424" lon="-106.43856360577047"/>
+      <trkpt lat="38.722452577203512" lon="-106.43851079978049"/>
+      <trkpt lat="38.722384097054601" lon="-106.43842270597816"/>
+      <trkpt lat="38.722329363226891" lon="-106.43833461217582"/>
+      <trkpt lat="38.722260883077979" lon="-106.43826412037015"/>
+      <trkpt lat="38.722192486748099" lon="-106.43821131438017"/>
+      <trkpt lat="38.722124006599188" lon="-106.43819371238351"/>
+      <trkpt lat="38.722041863948107" lon="-106.43817611038685"/>
+      <trkpt lat="38.721959721297026" lon="-106.43815842457116"/>
+      <trkpt lat="38.721877578645945" lon="-106.43810561858118"/>
+      <trkpt lat="38.721795435994864" lon="-106.43810561858118"/>
+      <trkpt lat="38.721713293343782" lon="-106.43810561858118"/>
+      <trkpt lat="38.721631150692701" lon="-106.43807041458786"/>
+      <trkpt lat="38.72156267054379" lon="-106.43801752477884"/>
+      <trkpt lat="38.72149427421391" lon="-106.43796471878886"/>
+      <trkpt lat="38.721425794064999" lon="-106.43791182897985"/>
+      <trkpt lat="38.721343651413918" lon="-106.43789422698319"/>
+      <trkpt lat="38.721319260075688" lon="-106.4377108309418"/>
+    </trkseg>
+  </trk>
+
+  <trk>
+    <name>tincup_pass</name>
+    <extensions>
+      <gpxx:TrackExtension xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+        <gpxx:DisplayColor>Blue</gpxx:DisplayColor>
+      </gpxx:TrackExtension>
+    </extensions>
+    <trkseg>
+      <trkpt lat="38.703398583456874" lon="-106.34621841832995"/>
+      <trkpt lat="38.703595725819468" lon="-106.34627474471927"/>
+      <trkpt lat="38.703825725242496" lon="-106.34632411412895"/>
+      <trkpt lat="38.704236438497901" lon="-106.34642276912928"/>
+      <trkpt lat="38.70420902967453" lon="-106.34668344631791"/>
+      <trkpt lat="38.704165276139975" lon="-106.34705694392323"/>
+      <trkpt lat="38.704121438786387" lon="-106.34747260250151"/>
+      <trkpt lat="38.704039296135306" lon="-106.34833233430982"/>
+      <trkpt lat="38.70396813377738" lon="-106.34868462570012"/>
+      <trkpt lat="38.703825725242496" lon="-106.34887489490211"/>
+      <trkpt lat="38.703787419945002" lon="-106.34927647188306"/>
+      <trkpt lat="38.703760011121631" lon="-106.34974862448871"/>
+      <trkpt lat="38.703738134354353" lon="-106.350312307477"/>
+      <trkpt lat="38.703716173768044" lon="-106.3506434764713"/>
+      <trkpt lat="38.703721705824137" lon="-106.35065051726997"/>
+      <trkpt lat="38.703820277005434" lon="-106.35098881088197"/>
+      <trkpt lat="38.703923961147666" lon="-106.35131101123989">
+        <ele>3056.0340000000001</ele>
+        <time>2010-09-05T15:49:42Z</time>
+      </trkpt>
+      <trkpt lat="38.703923961147666" lon="-106.35131101123989">
+        <ele>3059.0940000000001</ele>
+        <time>2010-09-05T15:49:43Z</time>
+      </trkpt>
+      <trkpt lat="38.703923961147666" lon="-106.35131101123989">
+        <ele>3055.1219999999998</ele>
+        <time>2010-09-05T15:49:44Z</time>
+      </trkpt>
+      <trkpt lat="38.703923961147666" lon="-106.35131101123989">
+        <ele>3059.386</ele>
+        <time>2010-09-05T15:49:45Z</time>
+      </trkpt>
+      <trkpt lat="38.703923961147666" lon="-106.35131101123989">
+        <ele>3056.3270000000002</ele>
+        <time>2010-09-05T15:49:53Z</time>
+      </trkpt>
+      <trkpt lat="38.703923961147666" lon="-106.35131101123989">
+        <ele>3060.2080000000001</ele>
+        <time>2010-09-05T15:49:57Z</time>
+      </trkpt>
+      <trkpt lat="38.703923961147666" lon="-106.35131101123989">
+        <ele>3056.5100000000002</ele>
+        <time>2010-09-05T15:50:00Z</time>
+      </trkpt>
+      <trkpt lat="38.703923961147666" lon="-106.35131101123989">
+        <ele>3058.4160000000002</ele>
+        <time>2010-09-05T15:51:13Z</time>
+      </trkpt>
+      <trkpt lat="38.70403996668756" lon="-106.35145400650799">
+        <ele>3060.308</ele>
+        <time>2010-09-05T15:51:21Z</time>
+      </trkpt>
+      <trkpt lat="38.704044995829463" lon="-106.3514899648726">
+        <ele>3062.547</ele>
+        <time>2010-09-05T15:51:27Z</time>
+      </trkpt>
+      <trkpt lat="38.704044995829463" lon="-106.3514899648726">
+        <ele>3063.3409999999999</ele>
+        <time>2010-09-05T15:51:40Z</time>
+      </trkpt>
+      <trkpt lat="38.70408296585083" lon="-106.35177603922784">
+        <ele>3064.7469999999998</ele>
+        <time>2010-09-05T15:52:00Z</time>
+      </trkpt>
+      <trkpt lat="38.704056981950998" lon="-106.3520219642669">
+        <ele>3066.8380000000002</ele>
+        <time>2010-09-05T15:52:07Z</time>
+      </trkpt>
+      <trkpt lat="38.703989004716277" lon="-106.35230803862214">
+        <ele>3069.5859999999998</ele>
+        <time>2010-09-05T15:52:17Z</time>
+      </trkpt>
+      <trkpt lat="38.703921027481556" lon="-106.35247198864818">
+        <ele>3072.79</ele>
+        <time>2010-09-05T15:52:23Z</time>
+      </trkpt>
+      <trkpt lat="38.703861013054848" lon="-106.35261699557304">
+        <ele>3074.3359999999998</ele>
+        <time>2010-09-05T15:52:28Z</time>
+      </trkpt>
+      <trkpt lat="38.7037150003016" lon="-106.35297096334398">
+        <ele>3077.5949999999998</ele>
+        <time>2010-09-05T15:52:41Z</time>
+      </trkpt>
+      <trkpt lat="38.703690022230148" lon="-106.35303198359907">
+        <ele>3078.335</ele>
+        <time>2010-09-05T15:52:43Z</time>
+      </trkpt>
+      <trkpt lat="38.703654985874891" lon="-106.35311597026885">
+        <ele>3080.8220000000001</ele>
+        <time>2010-09-05T15:52:46Z</time>
+      </trkpt>
+      <trkpt lat="38.703590026125312" lon="-106.35353095829487">
+        <ele>3084.4929999999999</ele>
+        <time>2010-09-05T15:53:00Z</time>
+      </trkpt>
+      <trkpt lat="38.703577034175396" lon="-106.3538539968431">
+        <ele>3086.8400000000001</ele>
+        <time>2010-09-05T15:53:12Z</time>
+      </trkpt>
+      <trkpt lat="38.703569993376732" lon="-106.3540109898895">
+        <ele>3088.2199999999998</ele>
+        <time>2010-09-05T15:53:17Z</time>
+      </trkpt>
+      <trkpt lat="38.703564964234829" lon="-106.35414702817798">
+        <ele>3090.587</ele>
+        <time>2010-09-05T15:53:22Z</time>
+      </trkpt>
+      <trkpt lat="38.703550966456532" lon="-106.35449001565576">
+        <ele>3093.8739999999998</ele>
+        <time>2010-09-05T15:53:31Z</time>
+      </trkpt>
+      <trkpt lat="38.703549960628152" lon="-106.3545289915055">
+        <ele>3093.886</ele>
+        <time>2010-09-05T15:53:32Z</time>
+      </trkpt>
+      <trkpt lat="38.703537974506617" lon="-106.3546500261873">
+        <ele>3095.9699999999998</ele>
+        <time>2010-09-05T15:53:36Z</time>
+      </trkpt>
+      <trkpt lat="38.703503021970391" lon="-106.35482202284038">
+        <ele>3097.7719999999999</ele>
+        <time>2010-09-05T15:53:41Z</time>
+      </trkpt>
+      <trkpt lat="38.703472008928657" lon="-106.35497096925974">
+        <ele>3099.3270000000002</ele>
+        <time>2010-09-05T15:53:45Z</time>
+      </trkpt>
+      <trkpt lat="38.703424986451864" lon="-106.35519904084504">
+        <ele>3101.5079999999998</ele>
+        <time>2010-09-05T15:53:51Z</time>
+      </trkpt>
+      <trkpt lat="38.703360026702285" lon="-106.35597000829875">
+        <ele>3104.0059999999999</ele>
+        <time>2010-09-05T15:54:10Z</time>
+      </trkpt>
+      <trkpt lat="38.703348962590098" lon="-106.35612398386002">
+        <ele>3106.4549999999999</ele>
+        <time>2010-09-05T15:54:14Z</time>
+      </trkpt>
+      <trkpt lat="38.703305963426828" lon="-106.35647501796484">
+        <ele>3109.018</ele>
+        <time>2010-09-05T15:54:23Z</time>
+      </trkpt>
+      <trkpt lat="38.703272016718984" lon="-106.35675396770239">
+        <ele>3112.5450000000001</ele>
+        <time>2010-09-05T15:54:31Z</time>
+      </trkpt>
+      <trkpt lat="38.703268999233842" lon="-106.35678498074412">
+        <ele>3112.7910000000002</ele>
+        <time>2010-09-05T15:54:32Z</time>
+      </trkpt>
+      <trkpt lat="38.70324301533401" lon="-106.3569849729538">
+        <ele>3115.8130000000001</ele>
+        <time>2010-09-05T15:54:40Z</time>
+      </trkpt>
+      <trkpt lat="38.703220970928669" lon="-106.3571110367775">
+        <ele>3118.2330000000002</ele>
+        <time>2010-09-05T15:54:44Z</time>
+      </trkpt>
+      <trkpt lat="38.703127009794116" lon="-106.35760900564492">
+        <ele>3120.9000000000001</ele>
+        <time>2010-09-05T15:55:00Z</time>
+      </trkpt>
+      <trkpt lat="38.70298401452601" lon="-106.35803698562086">
+        <ele>3120.8690000000001</ele>
+        <time>2010-09-05T15:55:14Z</time>
+      </trkpt>
+      <trkpt lat="38.702911008149385" lon="-106.35819599032402">
+        <ele>3122.3420000000001</ele>
+        <time>2010-09-05T15:55:19Z</time>
+      </trkpt>
+      <trkpt lat="38.702830038964748" lon="-106.35837100446224">
+        <ele>3124.143</ele>
+        <time>2010-09-05T15:55:24Z</time>
+      </trkpt>
+      <trkpt lat="38.702700035646558" lon="-106.35869898833334">
+        <ele>3121.0430000000001</ele>
+        <time>2010-09-05T15:55:33Z</time>
+      </trkpt>
+      <trkpt lat="38.702687965705991" lon="-106.35873000137508">
+        <ele>3121.0659999999998</ele>
+        <time>2010-09-05T15:55:34Z</time>
+      </trkpt>
+      <trkpt lat="38.702551005408168" lon="-106.35911003686488">
+        <ele>3121.9870000000001</ele>
+        <time>2010-09-05T15:55:48Z</time>
+      </trkpt>
+      <trkpt lat="38.702461989596486" lon="-106.35958101600409">
+        <ele>3121.665</ele>
+        <time>2010-09-05T15:56:02Z</time>
+      </trkpt>
+      <trkpt lat="38.702433994039893" lon="-106.35984697379172">
+        <ele>3123.8139999999999</ele>
+        <time>2010-09-05T15:56:09Z</time>
+      </trkpt>
+      <trkpt lat="38.702399041503668" lon="-106.36018803343177">
+        <ele>3127.0949999999998</ele>
+        <time>2010-09-05T15:56:20Z</time>
+      </trkpt>
+      <trkpt lat="38.702341038733721" lon="-106.36073998175561">
+        <ele>3127.8620000000001</ele>
+        <time>2010-09-05T15:56:35Z</time>
+      </trkpt>
+      <trkpt lat="38.702337015420198" lon="-106.36077803559601">
+        <ele>3127.7579999999998</ele>
+        <time>2010-09-05T15:56:36Z</time>
+      </trkpt>
+      <trkpt lat="38.702255040407181" lon="-106.36121800169349">
+        <ele>3128.2600000000002</ele>
+        <time>2010-09-05T15:56:50Z</time>
+      </trkpt>
+      <trkpt lat="38.702025962993503" lon="-106.36182401329279">
+        <ele>3130.2469999999998</ele>
+        <time>2010-09-05T15:57:08Z</time>
+      </trkpt>
+      <trkpt lat="38.701903000473976" lon="-106.36237897910178">
+        <ele>3133.3009999999999</ele>
+        <time>2010-09-05T15:57:25Z</time>
+      </trkpt>
+      <trkpt lat="38.701818007975817" lon="-106.36300401762128">
+        <ele>3134.8850000000002</ele>
+        <time>2010-09-05T15:57:44Z</time>
+      </trkpt>
+      <trkpt lat="38.701765034347773" lon="-106.36364003643394">
+        <ele>3135.6880000000001</ele>
+        <time>2010-09-05T15:58:01Z</time>
+      </trkpt>
+      <trkpt lat="38.701748019084334" lon="-106.36411596089602">
+        <ele>3135.8200000000002</ele>
+        <time>2010-09-05T15:58:14Z</time>
+      </trkpt>
+      <trkpt lat="38.701734021306038" lon="-106.36453002691269">
+        <ele>3138.982</ele>
+        <time>2010-09-05T15:58:25Z</time>
+      </trkpt>
+      <trkpt lat="38.701728992164135" lon="-106.36464896611869">
+        <ele>3140.5419999999999</ele>
+        <time>2010-09-05T15:58:28Z</time>
+      </trkpt>
+      <trkpt lat="38.701724968850613" lon="-106.36479003354907">
+        <ele>3141.4369999999999</ele>
+        <time>2010-09-05T15:58:32Z</time>
+      </trkpt>
+      <trkpt lat="38.701592031866312" lon="-106.36549503542483">
+        <ele>3144.6869999999999</ele>
+        <time>2010-09-05T15:58:49Z</time>
+      </trkpt>
+      <trkpt lat="38.701354991644621" lon="-106.36631101369858">
+        <ele>3146.6970000000001</ele>
+        <time>2010-09-05T15:59:08Z</time>
+      </trkpt>
+      <trkpt lat="38.701234040781856" lon="-106.36665802448988">
+        <ele>3150.3440000000001</ele>
+        <time>2010-09-05T15:59:17Z</time>
+      </trkpt>
+      <trkpt lat="38.701173020526767" lon="-106.36687997728586">
+        <ele>3153.4340000000002</ele>
+        <time>2010-09-05T15:59:22Z</time>
+      </trkpt>
+      <trkpt lat="38.701123986393213" lon="-106.36717401444912">
+        <ele>3152.6880000000001</ele>
+        <time>2010-09-05T15:59:33Z</time>
+      </trkpt>
+      <trkpt lat="38.701089033856988" lon="-106.36739102192223">
+        <ele>3155.8200000000002</ele>
+        <time>2010-09-05T15:59:54Z</time>
+      </trkpt>
+      <trkpt lat="38.700997000560164" lon="-106.36795302852988">
+        <ele>3155.556</ele>
+        <time>2010-09-05T16:00:08Z</time>
+      </trkpt>
+      <trkpt lat="38.700917037203908" lon="-106.36854303069413">
+        <ele>3156.0320000000002</ele>
+        <time>2010-09-05T16:00:22Z</time>
+      </trkpt>
+      <trkpt lat="38.700856016948819" lon="-106.36899297125638">
+        <ele>3158.163</ele>
+        <time>2010-09-05T16:00:32Z</time>
+      </trkpt>
+      <trkpt lat="38.700818968936801" lon="-106.36927200481296">
+        <ele>3161.2759999999998</ele>
+        <time>2010-09-05T16:00:39Z</time>
+      </trkpt>
+      <trkpt lat="38.700802959501743" lon="-106.36939002200961">
+        <ele>3163.223</ele>
+        <time>2010-09-05T16:00:42Z</time>
+      </trkpt>
+      <trkpt lat="38.700741017237306" lon="-106.36985203251243">
+        <ele>3166.5050000000001</ele>
+        <time>2010-09-05T16:00:55Z</time>
+      </trkpt>
+      <trkpt lat="38.700676979497075" lon="-106.37037799693644">
+        <ele>3167.6210000000001</ele>
+        <time>2010-09-05T16:01:09Z</time>
+      </trkpt>
+      <trkpt lat="38.700654013082385" lon="-106.37062400579453">
+        <ele>3169.8400000000001</ele>
+        <time>2010-09-05T16:01:15Z</time>
+      </trkpt>
+      <trkpt lat="38.700607996433973" lon="-106.37111602351069">
+        <ele>3171.4870000000001</ele>
+        <time>2010-09-05T16:01:27Z</time>
+      </trkpt>
+      <trkpt lat="38.700624005869031" lon="-106.37159303762019">
+        <ele>3173.98</ele>
+        <time>2010-09-05T16:01:39Z</time>
+      </trkpt>
+      <trkpt lat="38.700633980333805" lon="-106.3718460034579">
+        <ele>3177.181</ele>
+        <time>2010-09-05T16:01:45Z</time>
+      </trkpt>
+      <trkpt lat="38.700639009475708" lon="-106.37197198346257">
+        <ele>3178.4169999999999</ele>
+        <time>2010-09-05T16:01:48Z</time>
+      </trkpt>
+      <trkpt lat="38.70064303278923" lon="-106.37209603562951">
+        <ele>3179.8420000000001</ele>
+        <time>2010-09-05T16:01:51Z</time>
+      </trkpt>
+      <trkpt lat="38.700619982555509" lon="-106.37240901589394">
+        <ele>3181.0039999999999</ele>
+        <time>2010-09-05T16:01:59Z</time>
+      </trkpt>
+      <trkpt lat="38.700558040291071" lon="-106.37269601225853">
+        <ele>3182.1350000000002</ele>
+        <time>2010-09-05T16:02:07Z</time>
+      </trkpt>
+      <trkpt lat="38.700369028374553" lon="-106.37312298640609">
+        <ele>3181.232</ele>
+        <time>2010-09-05T16:02:19Z</time>
+      </trkpt>
+      <trkpt lat="38.700142968446016" lon="-106.37349899858236">
+        <ele>3181.1570000000002</ele>
+        <time>2010-09-05T16:02:32Z</time>
+      </trkpt>
+      <trkpt lat="38.699852032586932" lon="-106.37407097965479">
+        <ele>3182.9859999999999</ele>
+        <time>2010-09-05T16:02:47Z</time>
+      </trkpt>
+      <trkpt lat="38.69963301345706" lon="-106.37462200596929">
+        <ele>3183.259</ele>
+        <time>2010-09-05T16:03:00Z</time>
+      </trkpt>
+      <trkpt lat="38.69954701513052" lon="-106.3748889695853">
+        <ele>3184.8589999999999</ele>
+        <time>2010-09-05T16:03:06Z</time>
+      </trkpt>
+      <trkpt lat="38.699521031230688" lon="-106.37499902397394">
+        <ele>3185.7730000000001</ele>
+        <time>2010-09-05T16:03:08Z</time>
+      </trkpt>
+      <trkpt lat="38.699406031519175" lon="-106.37563101947308">
+        <ele>3188.0309999999999</ele>
+        <time>2010-09-05T16:03:22Z</time>
+      </trkpt>
+      <trkpt lat="38.699361020699143" lon="-106.37588096782565">
+        <ele>3190.3200000000002</ele>
+        <time>2010-09-05T16:03:27Z</time>
+      </trkpt>
+      <trkpt lat="38.69929002597928" lon="-106.37626796029508">
+        <ele>3193.4189999999999</ele>
+        <time>2010-09-05T16:03:37Z</time>
+      </trkpt>
+      <trkpt lat="38.699188018217683" lon="-106.37664103880525">
+        <ele>3194.1770000000001</ele>
+        <time>2010-09-05T16:03:50Z</time>
+      </trkpt>
+      <trkpt lat="38.699111994355917" lon="-106.37689501047134">
+        <ele>3195.2280000000001</ele>
+        <time>2010-09-05T16:04:25Z</time>
+      </trkpt>
+      <trkpt lat="38.698958018794656" lon="-106.37739599682391">
+        <ele>3197.4079999999999</ele>
+        <time>2010-09-05T16:04:43Z</time>
+      </trkpt>
+      <trkpt lat="38.698734976351261" lon="-106.37810099869967">
+        <ele>3199.1129999999998</ele>
+        <time>2010-09-05T16:04:59Z</time>
+      </trkpt>
+      <trkpt lat="38.698544036597013" lon="-106.37886802665889">
+        <ele>3202.6370000000002</ele>
+        <time>2010-09-05T16:05:14Z</time>
+      </trkpt>
+      <trkpt lat="38.698533978313208" lon="-106.37891999445856">
+        <ele>3201.777</ele>
+        <time>2010-09-05T16:05:15Z</time>
+      </trkpt>
+      <trkpt lat="38.698267014697194" lon="-106.37979196384549">
+        <ele>3203.489</ele>
+        <time>2010-09-05T16:05:31Z</time>
+      </trkpt>
+      <trkpt lat="38.698169030249119" lon="-106.37990998104215">
+        <ele>3204.9830000000002</ele>
+        <time>2010-09-05T16:05:34Z</time>
+      </trkpt>
+      <trkpt lat="38.697882033884525" lon="-106.38025196269155">
+        <ele>3205.9389999999999</ele>
+        <time>2010-09-05T16:05:47Z</time>
+      </trkpt>
+      <trkpt lat="38.697624960914254" lon="-106.38055899180472">
+        <ele>3206.902</ele>
+        <time>2010-09-05T16:05:59Z</time>
+      </trkpt>
+      <trkpt lat="38.697595037519932" lon="-106.38059503398836">
+        <ele>3206.5360000000001</ele>
+        <time>2010-09-05T16:06:00Z</time>
+      </trkpt>
+      <trkpt lat="38.697352968156338" lon="-106.38138997368515">
+        <ele>3209.3290000000002</ele>
+        <time>2010-09-05T16:06:16Z</time>
+      </trkpt>
+      <trkpt lat="38.697303012013435" lon="-106.38157202862203">
+        <ele>3211.2800000000002</ele>
+        <time>2010-09-05T16:06:20Z</time>
+      </trkpt>
+      <trkpt lat="38.697149958461523" lon="-106.38205097056925">
+        <ele>3214.5030000000002</ele>
+        <time>2010-09-05T16:06:31Z</time>
+      </trkpt>
+      <trkpt lat="38.696974022313952" lon="-106.38269897550344">
+        <ele>3215.8919999999998</ele>
+        <time>2010-09-05T16:06:45Z</time>
+      </trkpt>
+      <trkpt lat="38.696928005665541" lon="-106.38340699486434">
+        <ele>3217.6790000000001</ele>
+        <time>2010-09-05T16:07:00Z</time>
+      </trkpt>
+      <trkpt lat="38.696920964866877" lon="-106.38374897651374">
+        <ele>3221.7750000000001</ele>
+        <time>2010-09-05T16:07:10Z</time>
+      </trkpt>
+      <trkpt lat="38.696862040087581" lon="-106.38421702198684">
+        <ele>3224.8069999999998</ele>
+        <time>2010-09-05T16:07:24Z</time>
+      </trkpt>
+      <trkpt lat="38.696752991527319" lon="-106.38498698361218">
+        <ele>3227.0830000000001</ele>
+        <time>2010-09-05T16:07:45Z</time>
+      </trkpt>
+      <trkpt lat="38.696747962385416" lon="-106.38524598442018">
+        <ele>3229.8020000000001</ele>
+        <time>2010-09-05T16:07:52Z</time>
+      </trkpt>
+      <trkpt lat="38.696770006790757" lon="-106.38552602380514">
+        <ele>3233.1410000000001</ele>
+        <time>2010-09-05T16:08:01Z</time>
+      </trkpt>
+      <trkpt lat="38.696787022054195" lon="-106.38572802767158">
+        <ele>3234.1399999999999</ele>
+        <time>2010-09-05T16:08:07Z</time>
+      </trkpt>
+      <trkpt lat="38.696799008175731" lon="-106.38616598211229">
+        <ele>3234.1039999999998</ele>
+        <time>2010-09-05T16:08:22Z</time>
+      </trkpt>
+      <trkpt lat="38.696766989305615" lon="-106.38672798871994">
+        <ele>3234.8029999999999</ele>
+        <time>2010-09-05T16:08:36Z</time>
+      </trkpt>
+      <trkpt lat="38.69664603844285" lon="-106.38730198144913">
+        <ele>3236.154</ele>
+        <time>2010-09-05T16:08:52Z</time>
+      </trkpt>
+      <trkpt lat="38.696542019024491" lon="-106.38789701275527">
+        <ele>3236.6419999999998</ele>
+        <time>2010-09-05T16:09:08Z</time>
+      </trkpt>
+      <trkpt lat="38.696534978225827" lon="-106.38811603188515">
+        <ele>3237.0659999999998</ele>
+        <time>2010-09-05T16:09:15Z</time>
+      </trkpt>
+      <trkpt lat="38.696543024852872" lon="-106.38816699385643">
+        <ele>3236.6970000000001</ele>
+        <time>2010-09-05T16:09:28Z</time>
+      </trkpt>
+      <trkpt lat="38.696543024852872" lon="-106.38816699385643">
+        <ele>3239.5770000000002</ele>
+        <time>2010-09-05T16:11:58Z</time>
+      </trkpt>
+      <trkpt lat="38.696543024852872" lon="-106.38816699385643">
+        <ele>3241.337</ele>
+        <time>2010-09-05T16:13:34Z</time>
+      </trkpt>
+      <trkpt lat="38.696566997095942" lon="-106.38832197524607">
+        <ele>3242.8620000000001</ele>
+        <time>2010-09-05T16:13:50Z</time>
+      </trkpt>
+      <trkpt lat="38.69664897210896" lon="-106.38892203569412">
+        <ele>3246.5430000000001</ele>
+        <time>2010-09-05T16:14:06Z</time>
+      </trkpt>
+      <trkpt lat="38.696657018736005" lon="-106.38902597129345">
+        <ele>3247.768</ele>
+        <time>2010-09-05T16:14:09Z</time>
+      </trkpt>
+      <trkpt lat="38.696681996807456" lon="-106.38933501206338">
+        <ele>3249.21</ele>
+        <time>2010-09-05T16:14:20Z</time>
+      </trkpt>
+      <trkpt lat="38.696702029556036" lon="-106.38964103534818">
+        <ele>3251.3919999999998</ele>
+        <time>2010-09-05T16:14:36Z</time>
+      </trkpt>
+      <trkpt lat="38.696702029556036" lon="-106.39001302421093">
+        <ele>3251.8589999999999</ele>
+        <time>2010-09-05T16:14:53Z</time>
+      </trkpt>
+      <trkpt lat="38.696616031229496" lon="-106.39067796058953">
+        <ele>3255.143</ele>
+        <time>2010-09-05T16:15:14Z</time>
+      </trkpt>
+      <trkpt lat="38.696566997095942" lon="-106.39096898026764">
+        <ele>3258.4200000000001</ele>
+        <time>2010-09-05T16:15:22Z</time>
+      </trkpt>
+      <trkpt lat="38.696515029296279" lon="-106.39121599495411">
+        <ele>3260.5309999999999</ele>
+        <time>2010-09-05T16:15:29Z</time>
+      </trkpt>
+      <trkpt lat="38.696484016254544" lon="-106.3913459982723">
+        <ele>3259.277</ele>
+        <time>2010-09-05T16:15:33Z</time>
+      </trkpt>
+      <trkpt lat="38.696363987401128" lon="-106.39194798655808">
+        <ele>3258.8980000000001</ele>
+        <time>2010-09-05T16:15:51Z</time>
+      </trkpt>
+      <trkpt lat="38.69632501155138" lon="-106.39251996763051">
+        <ele>3262.0419999999999</ele>
+        <time>2010-09-05T16:16:06Z</time>
+      </trkpt>
+      <trkpt lat="38.696345966309309" lon="-106.39303604140878">
+        <ele>3263.1509999999998</ele>
+        <time>2010-09-05T16:16:24Z</time>
+      </trkpt>
+      <trkpt lat="38.696374967694283" lon="-106.39374800026417">
+        <ele>3263.4920000000002</ele>
+        <time>2010-09-05T16:16:45Z</time>
+      </trkpt>
+      <trkpt lat="38.69638703763485" lon="-106.39402401633561">
+        <ele>3265.1439999999998</ele>
+        <time>2010-09-05T16:16:53Z</time>
+      </trkpt>
+      <trkpt lat="38.696398017928004" lon="-106.39447102323174">
+        <ele>3269.4650000000001</ele>
+        <time>2010-09-05T16:17:03Z</time>
+      </trkpt>
+      <trkpt lat="38.696393994614482" lon="-106.39455903321505">
+        <ele>3270.21</ele>
+        <time>2010-09-05T16:17:05Z</time>
+      </trkpt>
+      <trkpt lat="38.696381002664566" lon="-106.39495197683573">
+        <ele>3273.1399999999999</ele>
+        <time>2010-09-05T16:17:14Z</time>
+      </trkpt>
+      <trkpt lat="38.696375973522663" lon="-106.39508902095258">
+        <ele>3274.6779999999999</ele>
+        <time>2010-09-05T16:17:17Z</time>
+      </trkpt>
+      <trkpt lat="38.696339009329677" lon="-106.39577097259462">
+        <ele>3275.2150000000001</ele>
+        <time>2010-09-05T16:17:32Z</time>
+      </trkpt>
+      <trkpt lat="38.696275977417827" lon="-106.39634496532381">
+        <ele>3275.5819999999999</ele>
+        <time>2010-09-05T16:17:46Z</time>
+      </trkpt>
+      <trkpt lat="38.696181010454893" lon="-106.39694703742862">
+        <ele>3276.7800000000002</ele>
+        <time>2010-09-05T16:18:02Z</time>
+      </trkpt>
+      <trkpt lat="38.696044972166419" lon="-106.39743503183126">
+        <ele>3280.8510000000001</ele>
+        <time>2010-09-05T16:18:15Z</time>
+      </trkpt>
+      <trkpt lat="38.696033991873264" lon="-106.39747199602425">
+        <ele>3280.8870000000002</ele>
+        <time>2010-09-05T16:18:16Z</time>
+      </trkpt>
+      <trkpt lat="38.695906000211835" lon="-106.39789402484894">
+        <ele>3284.1280000000002</ele>
+        <time>2010-09-05T16:18:29Z</time>
+      </trkpt>
+      <trkpt lat="38.695734003558755" lon="-106.39841102063656">
+        <ele>3282.9989999999998</ele>
+        <time>2010-09-05T16:18:46Z</time>
+      </trkpt>
+      <trkpt lat="38.695596037432551" lon="-106.39882299117744">
+        <ele>3281.9810000000002</ele>
+        <time>2010-09-05T16:19:02Z</time>
+      </trkpt>
+      <trkpt lat="38.695477014407516" lon="-106.3992689922452">
+        <ele>3283.0509999999999</ele>
+        <time>2010-09-05T16:19:20Z</time>
+      </trkpt>
+      <trkpt lat="38.695374000817537" lon="-106.39966201968491">
+        <ele>3284.5549999999998</ele>
+        <time>2010-09-05T16:19:36Z</time>
+      </trkpt>
+      <trkpt lat="38.6953379586339" lon="-106.40015101991594">
+        <ele>3288.2199999999998</ele>
+        <time>2010-09-05T16:19:53Z</time>
+      </trkpt>
+      <trkpt lat="38.695337036624551" lon="-106.40021296218038">
+        <ele>3288.982</ele>
+        <time>2010-09-05T16:19:55Z</time>
+      </trkpt>
+      <trkpt lat="38.695294037461281" lon="-106.40063499100506">
+        <ele>3291.991</ele>
+        <time>2010-09-05T16:20:08Z</time>
+      </trkpt>
+      <trkpt lat="38.695278028026223" lon="-106.40069902874529">
+        <ele>3292.7759999999998</ele>
+        <time>2010-09-05T16:20:10Z</time>
+      </trkpt>
+      <trkpt lat="38.695235028862953" lon="-106.40085903927684">
+        <ele>3293.857</ele>
+        <time>2010-09-05T16:20:15Z</time>
+      </trkpt>
+      <trkpt lat="38.695139978080988" lon="-106.40107596293092">
+        <ele>3297.3040000000001</ele>
+        <time>2010-09-05T16:20:23Z</time>
+      </trkpt>
+      <trkpt lat="38.695125980302691" lon="-106.40110395848751">
+        <ele>3297.5450000000001</ele>
+        <time>2010-09-05T16:20:24Z</time>
+      </trkpt>
+      <trkpt lat="38.694959012791514" lon="-106.4014379773289">
+        <ele>3300.6509999999998</ele>
+        <time>2010-09-05T16:20:36Z</time>
+      </trkpt>
+      <trkpt lat="38.69482297450304" lon="-106.40170997008681">
+        <ele>3303.9140000000002</ele>
+        <time>2010-09-05T16:20:46Z</time>
+      </trkpt>
+      <trkpt lat="38.694786010310054" lon="-106.40179202891886">
+        <ele>3305.2539999999999</ele>
+        <time>2010-09-05T16:20:49Z</time>
+      </trkpt>
+      <trkpt lat="38.694688025861979" lon="-106.40214800834656">
+        <ele>3308.3539999999998</ele>
+        <time>2010-09-05T16:21:00Z</time>
+      </trkpt>
+      <trkpt lat="38.694561962038279" lon="-106.40260901302099">
+        <ele>3311.3910000000001</ele>
+        <time>2010-09-05T16:21:14Z</time>
+      </trkpt>
+      <trkpt lat="38.694549975916743" lon="-106.40268000774086">
+        <ele>3313.7730000000001</ele>
+        <time>2010-09-05T16:21:16Z</time>
+      </trkpt>
+      <trkpt lat="38.694464983418584" lon="-106.40333999879658">
+        <ele>3316.114</ele>
+        <time>2010-09-05T16:21:34Z</time>
+      </trkpt>
+      <trkpt lat="38.694272032007575" lon="-106.40385003760457">
+        <ele>3317.5410000000002</ele>
+        <time>2010-09-05T16:21:53Z</time>
+      </trkpt>
+      <trkpt lat="38.694125013425946" lon="-106.40428497456014">
+        <ele>3320.1419999999998</ele>
+        <time>2010-09-05T16:22:05Z</time>
+      </trkpt>
+      <trkpt lat="38.694040020927787" lon="-106.40461002476513">
+        <ele>3321.9279999999999</ele>
+        <time>2010-09-05T16:22:13Z</time>
+      </trkpt>
+      <trkpt lat="38.694009007886052" lon="-106.40473902225494">
+        <ele>3323.9870000000001</ele>
+        <time>2010-09-05T16:22:16Z</time>
+      </trkpt>
+      <trkpt lat="38.693910017609596" lon="-106.40515199862421">
+        <ele>3325.027</ele>
+        <time>2010-09-05T16:22:26Z</time>
+      </trkpt>
+      <trkpt lat="38.693807004019618" lon="-106.40558500774205">
+        <ele>3327.2600000000002</ele>
+        <time>2010-09-05T16:22:42Z</time>
+      </trkpt>
+      <trkpt lat="38.693794012069702" lon="-106.40586102381349">
+        <ele>3327.6570000000002</ele>
+        <time>2010-09-05T16:22:50Z</time>
+      </trkpt>
+      <trkpt lat="38.693664008751512" lon="-106.40646602958441">
+        <ele>3328.5569999999998</ele>
+        <time>2010-09-05T16:23:06Z</time>
+      </trkpt>
+      <trkpt lat="38.693482037633657" lon="-106.40706399455667">
+        <ele>3328.819</ele>
+        <time>2010-09-05T16:23:22Z</time>
+      </trkpt>
+      <trkpt lat="38.693473991006613" lon="-106.40747797675431">
+        <ele>3330.5680000000002</ele>
+        <time>2010-09-05T16:23:36Z</time>
+      </trkpt>
+      <trkpt lat="38.6934660281986" lon="-106.40790302306414">
+        <ele>3333.6689999999999</ele>
+        <time>2010-09-05T16:23:47Z</time>
+      </trkpt>
+      <trkpt lat="38.693451024591923" lon="-106.40818901360035">
+        <ele>3336.0770000000002</ele>
+        <time>2010-09-05T16:24:00Z</time>
+      </trkpt>
+      <trkpt lat="38.69338296353817" lon="-106.4084589947015">
+        <ele>3338.5259999999998</ele>
+        <time>2010-09-05T16:24:09Z</time>
+      </trkpt>
+      <trkpt lat="38.693276010453701" lon="-106.40888596884906">
+        <ele>3341.991</ele>
+        <time>2010-09-05T16:24:22Z</time>
+      </trkpt>
+      <trkpt lat="38.693194035440683" lon="-106.4092140365392">
+        <ele>3341.8299999999999</ele>
+        <time>2010-09-05T16:24:30Z</time>
+      </trkpt>
+      <trkpt lat="38.693033019080758" lon="-106.40957999043167">
+        <ele>3344.8330000000001</ele>
+        <time>2010-09-05T16:24:41Z</time>
+      </trkpt>
+      <trkpt lat="38.692832021042705" lon="-106.40988601371646">
+        <ele>3345.277</ele>
+        <time>2010-09-05T16:24:53Z</time>
+      </trkpt>
+      <trkpt lat="38.692724984139204" lon="-106.4103190228343">
+        <ele>3348.7779999999998</ele>
+        <time>2010-09-05T16:25:06Z</time>
+      </trkpt>
+      <trkpt lat="38.692711992189288" lon="-106.41071297228336">
+        <ele>3350.2289999999998</ele>
+        <time>2010-09-05T16:25:18Z</time>
+      </trkpt>
+      <trkpt lat="38.692633034661412" lon="-106.41103500500321">
+        <ele>3353.8299999999999</ele>
+        <time>2010-09-05T16:25:28Z</time>
+      </trkpt>
+      <trkpt lat="38.692317036911845" lon="-106.41153900884092">
+        <ele>3356.6599999999999</ele>
+        <time>2010-09-05T16:25:46Z</time>
+      </trkpt>
+      <trkpt lat="38.692177981138229" lon="-106.41205198131502">
+        <ele>3359.8449999999998</ele>
+        <time>2010-09-05T16:25:59Z</time>
+      </trkpt>
+      <trkpt lat="38.692021993920207" lon="-106.41285002231598">
+        <ele>3361.2460000000001</ele>
+        <time>2010-09-05T16:26:18Z</time>
+      </trkpt>
+      <trkpt lat="38.691943036392331" lon="-106.41337104141712">
+        <ele>3360.8800000000001</ele>
+        <time>2010-09-05T16:26:32Z</time>
+      </trkpt>
+      <trkpt lat="38.692127019166946" lon="-106.41377395950258">
+        <ele>3362.2930000000001</ele>
+        <time>2010-09-05T16:26:45Z</time>
+      </trkpt>
+      <trkpt lat="38.692276971414685" lon="-106.41433001495898">
+        <ele>3364.3580000000002</ele>
+        <time>2010-09-05T16:26:59Z</time>
+      </trkpt>
+      <trkpt lat="38.692341009154916" lon="-106.41459597274661">
+        <ele>3367.5720000000001</ele>
+        <time>2010-09-05T16:27:06Z</time>
+      </trkpt>
+      <trkpt lat="38.692461038008332" lon="-106.4149019960314">
+        <ele>3370.7310000000002</ele>
+        <time>2010-09-05T16:27:16Z</time>
+      </trkpt>
+      <trkpt lat="38.692481992766261" lon="-106.41495496965945">
+        <ele>3372.0940000000001</ele>
+        <time>2010-09-05T16:27:18Z</time>
+      </trkpt>
+      <trkpt lat="38.692680979147553" lon="-106.41546299681067">
+        <ele>3375.134</ele>
+        <time>2010-09-05T16:27:33Z</time>
+      </trkpt>
+      <trkpt lat="38.692773012444377" lon="-106.41579198651016">
+        <ele>3378.0619999999999</ele>
+        <time>2010-09-05T16:27:43Z</time>
+      </trkpt>
+      <trkpt lat="38.692816011607647" lon="-106.41594897955656">
+        <ele>3380.692</ele>
+        <time>2010-09-05T16:27:49Z</time>
+      </trkpt>
+      <trkpt lat="38.692853981629014" lon="-106.41626497730613">
+        <ele>3384.2959999999998</ele>
+        <time>2010-09-05T16:27:59Z</time>
+      </trkpt>
+      <trkpt lat="38.692861022427678" lon="-106.41641199588776">
+        <ele>3388.0030000000002</ele>
+        <time>2010-09-05T16:28:03Z</time>
+      </trkpt>
+      <trkpt lat="38.692861022427678" lon="-106.41644803807139">
+        <ele>3387.5859999999998</ele>
+        <time>2010-09-05T16:28:04Z</time>
+      </trkpt>
+      <trkpt lat="38.692849036306143" lon="-106.41686998307705">
+        <ele>3390.6930000000002</ele>
+        <time>2010-09-05T16:28:16Z</time>
+      </trkpt>
+      <trkpt lat="38.692839983850718" lon="-106.41698699444532">
+        <ele>3391.9160000000002</ele>
+        <time>2010-09-05T16:28:19Z</time>
+      </trkpt>
+      <trkpt lat="38.692809976637363" lon="-106.41741103492677">
+        <ele>3394.9960000000001</ele>
+        <time>2010-09-05T16:28:31Z</time>
+      </trkpt>
+      <trkpt lat="38.692766977474093" lon="-106.41800296492875">
+        <ele>3398.0169999999998</ele>
+        <time>2010-09-05T16:28:47Z</time>
+      </trkpt>
+      <trkpt lat="38.692750968039036" lon="-106.4182280190289">
+        <ele>3400.3760000000002</ele>
+        <time>2010-09-05T16:28:55Z</time>
+      </trkpt>
+      <trkpt lat="38.692732024937868" lon="-106.41859003342688">
+        <ele>3403.9920000000002</ele>
+        <time>2010-09-05T16:29:07Z</time>
+      </trkpt>
+      <trkpt lat="38.692732024937868" lon="-106.41882799565792">
+        <ele>3407.0459999999998</ele>
+        <time>2010-09-05T16:29:14Z</time>
+      </trkpt>
+      <trkpt lat="38.692732024937868" lon="-106.41905103810132">
+        <ele>3409.7049999999999</ele>
+        <time>2010-09-05T16:29:21Z</time>
+      </trkpt>
+      <trkpt lat="38.692740993574262" lon="-106.41907501034439">
+        <ele>3411.277</ele>
+        <time>2010-09-05T16:29:23Z</time>
+      </trkpt>
+      <trkpt lat="38.692779969424009" lon="-106.41910401172936">
+        <ele>3411.913</ele>
+        <time>2010-09-05T16:29:25Z</time>
+      </trkpt>
+      <trkpt lat="38.692951966077089" lon="-106.41906201839447">
+        <ele>3412.6799999999998</ele>
+        <time>2010-09-05T16:29:34Z</time>
+      </trkpt>
+      <trkpt lat="38.692979039624333" lon="-106.41904902644455">
+        <ele>3413.3449999999998</ele>
+        <time>2010-09-05T16:29:35Z</time>
+      </trkpt>
+      <trkpt lat="38.693161010742187" lon="-106.41895397566259">
+        <ele>3416.6889999999999</ele>
+        <time>2010-09-05T16:29:44Z</time>
+      </trkpt>
+      <trkpt lat="38.69329797104001" lon="-106.41888398677111">
+        <ele>3419.6979999999999</ele>
+        <time>2010-09-05T16:29:50Z</time>
+      </trkpt>
+      <trkpt lat="38.6933399643749" lon="-106.4188620261848">
+        <ele>3420.3899999999999</ele>
+        <time>2010-09-05T16:29:52Z</time>
+      </trkpt>
+      <trkpt lat="38.693474996834993" lon="-106.4188099745661">
+        <ele>3423.4920000000002</ele>
+        <time>2010-09-05T16:29:58Z</time>
+      </trkpt>
+      <trkpt lat="38.693497041240335" lon="-106.4188099745661">
+        <ele>3422.8119999999999</ele>
+        <time>2010-09-05T16:29:59Z</time>
+      </trkpt>
+      <trkpt lat="38.693558983504772" lon="-106.4188099745661">
+        <ele>3424.866</ele>
+        <time>2010-09-05T16:30:03Z</time>
+      </trkpt>
+      <trkpt lat="38.693655040115118" lon="-106.41919696703553">
+        <ele>3428.6410000000001</ele>
+        <time>2010-09-05T16:30:13Z</time>
+      </trkpt>
+      <trkpt lat="38.693655040115118" lon="-106.41952998004854">
+        <ele>3430.4589999999998</ele>
+        <time>2010-09-05T16:30:25Z</time>
+      </trkpt>
+      <trkpt lat="38.693655040115118" lon="-106.4197080116719">
+        <ele>3433.6100000000001</ele>
+        <time>2010-09-05T16:30:32Z</time>
+      </trkpt>
+      <trkpt lat="38.693655040115118" lon="-106.42003700137138">
+        <ele>3436.9290000000001</ele>
+        <time>2010-09-05T16:30:43Z</time>
+      </trkpt>
+      <trkpt lat="38.693655040115118" lon="-106.42029298469424">
+        <ele>3439.0970000000002</ele>
+        <time>2010-09-05T16:30:52Z</time>
+      </trkpt>
+      <trkpt lat="38.693655040115118" lon="-106.42047696746886">
+        <ele>3441.498</ele>
+        <time>2010-09-05T16:30:59Z</time>
+      </trkpt>
+      <trkpt lat="38.69370399042964" lon="-106.42078902572393">
+        <ele>3445</ele>
+        <time>2010-09-05T16:31:10Z</time>
+      </trkpt>
+      <trkpt lat="38.693732991814613" lon="-106.42085398547351">
+        <ele>3446.21</ele>
+        <time>2010-09-05T16:31:12Z</time>
+      </trkpt>
+      <trkpt lat="38.693975983187556" lon="-106.42120501957834">
+        <ele>3447.9380000000001</ele>
+        <time>2010-09-05T16:31:25Z</time>
+      </trkpt>
+      <trkpt lat="38.694101963192225" lon="-106.4213259704411">
+        <ele>3451.1709999999998</ele>
+        <time>2010-09-05T16:31:31Z</time>
+      </trkpt>
+      <trkpt lat="38.694204976782203" lon="-106.42142303287983">
+        <ele>3452.623</ele>
+        <time>2010-09-05T16:31:36Z</time>
+      </trkpt>
+      <trkpt lat="38.694374961778522" lon="-106.42159796319902">
+        <ele>3455.7820000000002</ele>
+        <time>2010-09-05T16:31:46Z</time>
+      </trkpt>
+      <trkpt lat="38.694503959268332" lon="-106.42173701897264">
+        <ele>3459.3530000000001</ele>
+        <time>2010-09-05T16:31:53Z</time>
+      </trkpt>
+      <trkpt lat="38.694643015041947" lon="-106.4219459798187">
+        <ele>3462.6570000000002</ele>
+        <time>2010-09-05T16:32:01Z</time>
+      </trkpt>
+      <trkpt lat="38.694658018648624" lon="-106.42197296954691">
+        <ele>3462.683</ele>
+        <time>2010-09-05T16:32:02Z</time>
+      </trkpt>
+      <trkpt lat="38.694781986996531" lon="-106.42219098284841">
+        <ele>3465.7600000000002</ele>
+        <time>2010-09-05T16:32:10Z</time>
+      </trkpt>
+      <trkpt lat="38.694874020293355" lon="-106.42235300503671">
+        <ele>3468.8020000000001</ele>
+        <time>2010-09-05T16:32:16Z</time>
+      </trkpt>
+      <trkpt lat="38.69497099891305" lon="-106.42252500168979">
+        <ele>3470.9050000000002</ele>
+        <time>2010-09-05T16:32:22Z</time>
+      </trkpt>
+      <trkpt lat="38.695039981976151" lon="-106.42263597808778">
+        <ele>3473.1390000000001</ele>
+        <time>2010-09-05T16:32:26Z</time>
+      </trkpt>
+      <trkpt lat="38.69520896114409" lon="-106.42289103940129">
+        <ele>3475.9180000000001</ele>
+        <time>2010-09-05T16:32:35Z</time>
+      </trkpt>
+      <trkpt lat="38.695353968068957" lon="-106.42310796305537">
+        <ele>3479.0929999999998</ele>
+        <time>2010-09-05T16:32:44Z</time>
+      </trkpt>
+      <trkpt lat="38.695463016629219" lon="-106.42327099107206">
+        <ele>3482.1990000000001</ele>
+        <time>2010-09-05T16:32:51Z</time>
+      </trkpt>
+      <trkpt lat="38.695639036595821" lon="-106.42348699271679">
+        <ele>3485.223</ele>
+        <time>2010-09-05T16:33:01Z</time>
+      </trkpt>
+      <trkpt lat="38.695700978860259" lon="-106.42355496995151">
+        <ele>3485.806</ele>
+        <time>2010-09-05T16:33:14Z</time>
+      </trkpt>
+      <trkpt lat="38.695806004106998" lon="-106.42366996966302">
+        <ele>3488.069</ele>
+        <time>2010-09-05T16:33:33Z</time>
+      </trkpt>
+      <trkpt lat="38.695940030738711" lon="-106.42381497658789">
+        <ele>3491.1320000000001</ele>
+        <time>2010-09-05T16:33:48Z</time>
+      </trkpt>
+      <trkpt lat="38.695976994931698" lon="-106.4238559640944">
+        <ele>3494.5100000000002</ele>
+        <time>2010-09-05T16:34:01Z</time>
+      </trkpt>
+      <trkpt lat="38.696187967434525" lon="-106.42408596351743">
+        <ele>3497.759</ele>
+        <time>2010-09-05T16:34:16Z</time>
+      </trkpt>
+      <trkpt lat="38.696358036249876" lon="-106.42425997182727">
+        <ele>3501.0740000000001</ele>
+        <time>2010-09-05T16:34:33Z</time>
+      </trkpt>
+      <trkpt lat="38.696485022082925" lon="-106.42438704147935">
+        <ele>3504.6819999999998</ele>
+        <time>2010-09-05T16:34:48Z</time>
+      </trkpt>
+      <trkpt lat="38.696531960740685" lon="-106.42443297430873">
+        <ele>3505.451</ele>
+        <time>2010-09-05T16:34:52Z</time>
+      </trkpt>
+      <trkpt lat="38.69673103094101" lon="-106.4246329665184">
+        <ele>3508.9279999999999</ele>
+        <time>2010-09-05T16:35:08Z</time>
+      </trkpt>
+      <trkpt lat="38.696742011234164" lon="-106.42464403063059">
+        <ele>3509.6999999999998</ele>
+        <time>2010-09-05T16:35:09Z</time>
+      </trkpt>
+      <trkpt lat="38.696873020380735" lon="-106.42480404116213">
+        <ele>3512.0929999999998</ele>
+        <time>2010-09-05T16:35:22Z</time>
+      </trkpt>
+      <trkpt lat="38.69699003174901" lon="-106.42496002838016">
+        <ele>3515.192</ele>
+        <time>2010-09-05T16:35:35Z</time>
+      </trkpt>
+      <trkpt lat="38.697022972628474" lon="-106.42500403337181">
+        <ele>3516.7820000000002</ele>
+        <time>2010-09-05T16:35:45Z</time>
+      </trkpt>
+      <trkpt lat="38.697022972628474" lon="-106.42500403337181">
+        <ele>3518.7220000000002</ele>
+        <time>2010-09-05T16:35:56Z</time>
+      </trkpt>
+      <trkpt lat="38.697256995365024" lon="-106.42536696977913">
+        <ele>3522.0070000000001</ele>
+        <time>2010-09-05T16:36:06Z</time>
+      </trkpt>
+      <trkpt lat="38.697256995365024" lon="-106.42536696977913">
+        <ele>3522.154</ele>
+        <time>2010-09-05T16:36:07Z</time>
+      </trkpt>
+      <trkpt lat="38.697368977591395" lon="-106.42558598890901">
+        <ele>3524.163</ele>
+        <time>2010-09-05T16:36:21Z</time>
+      </trkpt>
+      <trkpt lat="38.697368977591395" lon="-106.42558598890901">
+        <ele>3527.364</ele>
+        <time>2010-09-05T16:36:38Z</time>
+      </trkpt>
+      <trkpt lat="38.697368977591395" lon="-106.42558598890901">
+        <ele>3528.203</ele>
+        <time>2010-09-05T16:36:40Z</time>
+      </trkpt>
+      <trkpt lat="38.697522031143308" lon="-106.4258869830519">
+        <ele>3529.116</ele>
+        <time>2010-09-05T16:36:44Z</time>
+      </trkpt>
+      <trkpt lat="38.697634013369679" lon="-106.42610700801015">
+        <ele>3532.1930000000002</ele>
+        <time>2010-09-05T16:36:59Z</time>
+      </trkpt>
+      <trkpt lat="38.697748007252812" lon="-106.42628101631999">
+        <ele>3535.261</ele>
+        <time>2010-09-05T16:37:10Z</time>
+      </trkpt>
+      <trkpt lat="38.697902988642454" lon="-106.4264599699527">
+        <ele>3538.5830000000001</ele>
+        <time>2010-09-05T16:37:24Z</time>
+      </trkpt>
+      <trkpt lat="38.698031986132264" lon="-106.42660900019109">
+        <ele>3541.75</ele>
+        <time>2010-09-05T16:37:35Z</time>
+      </trkpt>
+      <trkpt lat="38.698242036625743" lon="-106.42685098573565">
+        <ele>3544.3620000000001</ele>
+        <time>2010-09-05T16:37:52Z</time>
+      </trkpt>
+      <trkpt lat="38.69832300581038" lon="-106.42691996879876">
+        <ele>3544.4070000000002</ele>
+        <time>2010-09-05T16:37:58Z</time>
+      </trkpt>
+      <trkpt lat="38.698467006906867" lon="-106.42703899182379">
+        <ele>3547.7689999999998</ele>
+        <time>2010-09-05T16:38:07Z</time>
+      </trkpt>
+      <trkpt lat="38.698628023266792" lon="-106.42717301845551">
+        <ele>3550.7779999999998</ele>
+        <time>2010-09-05T16:38:15Z</time>
+      </trkpt>
+      <trkpt lat="38.698862968012691" lon="-106.42736798152328">
+        <ele>3554.1930000000002</ele>
+        <time>2010-09-05T16:38:25Z</time>
+      </trkpt>
+      <trkpt lat="38.698887024074793" lon="-106.42738700844347">
+        <ele>3554.4430000000002</ele>
+        <time>2010-09-05T16:38:26Z</time>
+      </trkpt>
+      <trkpt lat="38.698931029066443" lon="-106.42742397263646">
+        <ele>3556.2170000000001</ele>
+        <time>2010-09-05T16:38:28Z</time>
+      </trkpt>
+      <trkpt lat="38.699300000444055" lon="-106.42761499620974">
+        <ele>3558.9940000000001</ele>
+        <time>2010-09-05T16:38:45Z</time>
+      </trkpt>
+      <trkpt lat="38.699631001800299" lon="-106.42770904116333">
+        <ele>3562.3499999999999</ele>
+        <time>2010-09-05T16:39:01Z</time>
+      </trkpt>
+      <trkpt lat="38.699666038155556" lon="-106.42769202589989">
+        <ele>3563.1590000000001</ele>
+        <time>2010-09-05T16:39:03Z</time>
+      </trkpt>
+      <trkpt lat="38.699824959039688" lon="-106.42755598761141">
+        <ele>3565.1570000000002</ele>
+        <time>2010-09-05T16:39:19Z</time>
+      </trkpt>
+      <trkpt lat="38.699905006214976" lon="-106.42734803259373">
+        <ele>3569.7510000000002</ele>
+        <time>2010-09-05T16:39:45Z</time>
+      </trkpt>
+      <trkpt lat="38.699983963742852" lon="-106.42677697353065">
+        <ele>3570.9259999999999</ele>
+        <time>2010-09-05T16:40:07Z</time>
+      </trkpt>
+      <trkpt lat="38.700060993432999" lon="-106.42650196328759">
+        <ele>3573.9380000000001</ele>
+        <time>2010-09-05T16:40:16Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3575.0970000000002</ele>
+        <time>2010-09-05T16:40:29Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3574.6060000000002</ele>
+        <time>2010-09-05T16:40:49Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3577.6570000000002</ele>
+        <time>2010-09-05T16:43:05Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3574.3710000000001</ele>
+        <time>2010-09-05T16:44:00Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3574.1999999999998</ele>
+        <time>2010-09-05T16:44:01Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3575.9899999999998</ele>
+        <time>2010-09-05T16:44:03Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3575.04</ele>
+        <time>2010-09-05T16:44:07Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3576.3409999999999</ele>
+        <time>2010-09-05T16:44:10Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3575.1950000000002</ele>
+        <time>2010-09-05T16:44:40Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3576.2280000000001</ele>
+        <time>2010-09-05T16:44:42Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3572.4079999999999</ele>
+        <time>2010-09-05T16:45:02Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3573.3989999999999</ele>
+        <time>2010-09-05T16:45:03Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3575.3409999999999</ele>
+        <time>2010-09-05T16:45:05Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3577.1709999999998</ele>
+        <time>2010-09-05T16:45:13Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3572.808</ele>
+        <time>2010-09-05T16:45:24Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3577.2939999999999</ele>
+        <time>2010-09-05T16:45:29Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3577.4969999999998</ele>
+        <time>2010-09-05T16:45:30Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3576.567</ele>
+        <time>2010-09-05T16:45:42Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3577.886</ele>
+        <time>2010-09-05T16:45:45Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3577.7660000000001</ele>
+        <time>2010-09-05T16:46:04Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3575.5430000000001</ele>
+        <time>2010-09-05T16:46:10Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3577.2179999999998</ele>
+        <time>2010-09-05T16:46:35Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3578.7689999999998</ele>
+        <time>2010-09-05T16:46:45Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3580.5100000000002</ele>
+        <time>2010-09-05T16:47:12Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3577.1509999999998</ele>
+        <time>2010-09-05T16:47:22Z</time>
+      </trkpt>
+      <trkpt lat="38.700361987575889" lon="-106.4263169746846">
+        <ele>3578.3519999999999</ele>
+        <time>2010-09-05T16:47:28Z</time>
+      </trkpt>
+      <trkpt lat="38.70044999755919" lon="-106.42633700743318">
+        <ele>3579.4679999999998</ele>
+        <time>2010-09-05T16:47:33Z</time>
+      </trkpt>
+      <trkpt lat="38.70055602863431" lon="-106.42636198550463">
+        <ele>3580.7919999999999</ele>
+        <time>2010-09-05T16:47:36Z</time>
+      </trkpt>
+      <trkpt lat="38.700990965589881" lon="-106.42646499909461">
+        <ele>3582.8069999999998</ele>
+        <time>2010-09-05T16:47:52Z</time>
+      </trkpt>
+      <trkpt lat="38.701426992192864" lon="-106.42657899297774">
+        <ele>3585.4099999999999</ele>
+        <time>2010-09-05T16:48:07Z</time>
+      </trkpt>
+      <trkpt lat="38.701486000791192" lon="-106.42660698853433">
+        <ele>3586.4140000000002</ele>
+        <time>2010-09-05T16:48:09Z</time>
+      </trkpt>
+      <trkpt lat="38.701550038531423" lon="-106.42663800157607">
+        <ele>3584.5700000000002</ele>
+        <time>2010-09-05T16:48:11Z</time>
+      </trkpt>
+      <trkpt lat="38.701640982180834" lon="-106.42668100073934">
+        <ele>3587.4299999999998</ele>
+        <time>2010-09-05T16:48:14Z</time>
+      </trkpt>
+      <trkpt lat="38.701855977997184" lon="-106.42678401432931">
+        <ele>3590.7199999999998</ele>
+        <time>2010-09-05T16:48:22Z</time>
+      </trkpt>
+      <trkpt lat="38.702016994357109" lon="-106.42690597102046">
+        <ele>3593.2530000000002</ele>
+        <time>2010-09-05T16:48:29Z</time>
+      </trkpt>
+      <trkpt lat="38.70212696492672" lon="-106.42699096351862">
+        <ele>3594.3249999999998</ele>
+        <time>2010-09-05T16:48:34Z</time>
+      </trkpt>
+      <trkpt lat="38.702230984345078" lon="-106.42710797488689">
+        <ele>3595.5059999999999</ele>
+        <time>2010-09-05T16:48:45Z</time>
+      </trkpt>
+      <trkpt lat="38.70236299932003" lon="-106.42729396931827">
+        <ele>3596.5479999999998</ele>
+        <time>2010-09-05T16:49:36Z</time>
+      </trkpt>
+      <trkpt lat="38.702519992366433" lon="-106.42750100232661">
+        <ele>3595.9380000000001</ele>
+        <time>2010-09-05T16:49:46Z</time>
+      </trkpt>
+      <trkpt lat="38.70274999178946" lon="-106.42770803533494">
+        <ele>3599.0569999999998</ele>
+        <time>2010-09-05T16:49:59Z</time>
+      </trkpt>
+      <trkpt lat="38.702844958752394" lon="-106.42779202200472">
+        <ele>3601.0599999999999</ele>
+        <time>2010-09-05T16:50:04Z</time>
+      </trkpt>
+      <trkpt lat="38.703074036166072" lon="-106.42799796536565">
+        <ele>3603.8310000000001</ele>
+        <time>2010-09-05T16:50:14Z</time>
+      </trkpt>
+      <trkpt lat="38.703476032242179" lon="-106.42831203527749">
+        <ele>3605.703</ele>
+        <time>2010-09-05T16:50:31Z</time>
+      </trkpt>
+      <trkpt lat="38.703607963398099" lon="-106.42838797532022">
+        <ele>3607.4430000000002</ele>
+        <time>2010-09-05T16:50:36Z</time>
+      </trkpt>
+      <trkpt lat="38.703719023615122" lon="-106.42845100723207">
+        <ele>3608.627</ele>
+        <time>2010-09-05T16:50:40Z</time>
+      </trkpt>
+      <trkpt lat="38.703884985297918" lon="-106.428545974195">
+        <ele>3610.9180000000001</ele>
+        <time>2010-09-05T16:50:46Z</time>
+      </trkpt>
+      <trkpt lat="38.704050024971366" lon="-106.42874403856695">
+        <ele>3611.7220000000002</ele>
+        <time>2010-09-05T16:50:58Z</time>
+      </trkpt>
+      <trkpt lat="38.704096963629127" lon="-106.42894998192787">
+        <ele>3614.201</ele>
+        <time>2010-09-05T16:51:05Z</time>
+      </trkpt>
+      <trkpt lat="38.704144991934299" lon="-106.42916103824973">
+        <ele>3616.5120000000002</ele>
+        <time>2010-09-05T16:51:14Z</time>
+      </trkpt>
+      <trkpt lat="38.704201988875866" lon="-106.42940796911716">
+        <ele>3618.3040000000001</ele>
+        <time>2010-09-05T16:51:23Z</time>
+      </trkpt>
+      <trkpt lat="38.704241970553994" lon="-106.42958097159863">
+        <ele>3622.5100000000002</ele>
+        <time>2010-09-05T16:51:29Z</time>
+      </trkpt>
+      <trkpt lat="38.704249011352658" lon="-106.42961198464036">
+        <ele>3621.9949999999999</ele>
+        <time>2010-09-05T16:51:30Z</time>
+      </trkpt>
+      <trkpt lat="38.70429796166718" lon="-106.42982496879995">
+        <ele>3624.0599999999999</ele>
+        <time>2010-09-05T16:51:37Z</time>
+      </trkpt>
+      <trkpt lat="38.704311037436128" lon="-106.42988196574152">
+        <ele>3625.2550000000001</ele>
+        <time>2010-09-05T16:51:39Z</time>
+      </trkpt>
+      <trkpt lat="38.704502983018756" lon="-106.43020299263299">
+        <ele>3626.6399999999999</ele>
+        <time>2010-09-05T16:51:52Z</time>
+      </trkpt>
+      <trkpt lat="38.704720996320248" lon="-106.43045998178422">
+        <ele>3628.1709999999998</ele>
+        <time>2010-09-05T16:52:06Z</time>
+      </trkpt>
+      <trkpt lat="38.705034982413054" lon="-106.4307339861989">
+        <ele>3630.355</ele>
+        <time>2010-09-05T16:52:23Z</time>
+      </trkpt>
+      <trkpt lat="38.705299012362957" lon="-106.43093096092343">
+        <ele>3633.7280000000001</ele>
+        <time>2010-09-05T16:52:39Z</time>
+      </trkpt>
+      <trkpt lat="38.705420969054103" lon="-106.43102198839188">
+        <ele>3636.9630000000002</ele>
+        <time>2010-09-05T16:52:46Z</time>
+      </trkpt>
+      <trkpt lat="38.705437984317541" lon="-106.43103397451341">
+        <ele>3636.6179999999999</ele>
+        <time>2010-09-05T16:52:47Z</time>
+      </trkpt>
+      <trkpt lat="38.705634959042072" lon="-106.43118099309504">
+        <ele>3640.3780000000002</ele>
+        <time>2010-09-05T16:52:58Z</time>
+      </trkpt>
+      <trkpt lat="38.705654991790652" lon="-106.43119599670172">
+        <ele>3639.875</ele>
+        <time>2010-09-05T16:52:59Z</time>
+      </trkpt>
+      <trkpt lat="38.705977024510503" lon="-106.43147603608668">
+        <ele>3642.116</ele>
+        <time>2010-09-05T16:53:18Z</time>
+      </trkpt>
+      <trkpt lat="38.706203000620008" lon="-106.43170201219618">
+        <ele>3646.2950000000001</ele>
+        <time>2010-09-05T16:53:32Z</time>
+      </trkpt>
+      <trkpt lat="38.706376003101468" lon="-106.43192295916378">
+        <ele>3648.9279999999999</ele>
+        <time>2010-09-05T16:53:47Z</time>
+      </trkpt>
+      <trkpt lat="38.706661993637681" lon="-106.43229402601719">
+        <ele>3650.3820000000001</ele>
+        <time>2010-09-05T16:54:06Z</time>
+      </trkpt>
+      <trkpt lat="38.706684038043022" lon="-106.43230098299682">
+        <ele>3650.3910000000001</ele>
+        <time>2010-09-05T16:54:07Z</time>
+      </trkpt>
+      <trkpt lat="38.706733994185925" lon="-106.43229000270367">
+        <ele>3653.8560000000002</ele>
+        <time>2010-09-05T16:54:11Z</time>
+      </trkpt>
+      <trkpt lat="38.706752015277743" lon="-106.43228103406727">
+        <ele>3653.694</ele>
+        <time>2010-09-05T16:54:12Z</time>
+      </trkpt>
+      <trkpt lat="38.706786967813969" lon="-106.43226401880383">
+        <ele>3656.107</ele>
+        <time>2010-09-05T16:54:14Z</time>
+      </trkpt>
+      <trkpt lat="38.706755032762885" lon="-106.43208699300885">
+        <ele>3657.8890000000001</ele>
+        <time>2010-09-05T16:54:23Z</time>
+      </trkpt>
+      <trkpt lat="38.706644978374243" lon="-106.43184400163591">
+        <ele>3657.1869999999999</ele>
+        <time>2010-09-05T16:54:32Z</time>
+      </trkpt>
+      <trkpt lat="38.70644498616457" lon="-106.43140302971005">
+        <ele>3658.5279999999998</ele>
+        <time>2010-09-05T16:54:48Z</time>
+      </trkpt>
+      <trkpt lat="38.70612102560699" lon="-106.43084898591042">
+        <ele>3660.8539999999998</ele>
+        <time>2010-09-05T16:55:05Z</time>
+      </trkpt>
+      <trkpt lat="38.705783989280462" lon="-106.43028899095953">
+        <ele>3661.8310000000001</ele>
+        <time>2010-09-05T16:55:23Z</time>
+      </trkpt>
+      <trkpt lat="38.70586403645575" lon="-106.42998900264502">
+        <ele>3662.7820000000002</ele>
+        <time>2010-09-05T16:55:34Z</time>
+      </trkpt>
+      <trkpt lat="38.705922039225698" lon="-106.43012403510511">
+        <ele>3662.9960000000001</ele>
+        <time>2010-09-05T16:55:40Z</time>
+      </trkpt>
+      <trkpt lat="38.706063022837043" lon="-106.43044900149107">
+        <ele>3666.2539999999999</ele>
+        <time>2010-09-05T16:55:54Z</time>
+      </trkpt>
+      <trkpt lat="38.706256980076432" lon="-106.43069501034915">
+        <ele>3667.203</ele>
+        <time>2010-09-05T16:56:09Z</time>
+      </trkpt>
+      <trkpt lat="38.706362005323172" lon="-106.4307530131191">
+        <ele>3670.4720000000002</ele>
+        <time>2010-09-05T16:56:15Z</time>
+      </trkpt>
+      <trkpt lat="38.706381032243371" lon="-106.43076399341226">
+        <ele>3669.4720000000002</ele>
+        <time>2010-09-05T16:56:16Z</time>
+      </trkpt>
+      <trkpt lat="38.706441968679428" lon="-106.43083398230374">
+        <ele>3671.2260000000001</ele>
+        <time>2010-09-05T16:56:20Z</time>
+      </trkpt>
+      <trkpt lat="38.706711027771235" lon="-106.43114998005331">
+        <ele>3674.48</ele>
+        <time>2010-09-05T16:56:32Z</time>
+      </trkpt>
+      <trkpt lat="38.706958964467049" lon="-106.43149699084461">
+        <ele>3673.538</ele>
+        <time>2010-09-05T16:56:50Z</time>
+      </trkpt>
+      <trkpt lat="38.707058038562536" lon="-106.43163504078984">
+        <ele>3674.6579999999999</ele>
+        <time>2010-09-05T16:56:58Z</time>
+      </trkpt>
+      <trkpt lat="38.707138001918793" lon="-106.43174802884459">
+        <ele>3676.21</ele>
+        <time>2010-09-05T16:57:03Z</time>
+      </trkpt>
+      <trkpt lat="38.707387028262019" lon="-106.43216100521386">
+        <ele>3679.2919999999999</ele>
+        <time>2010-09-05T16:57:15Z</time>
+      </trkpt>
+      <trkpt lat="38.707632031291723" lon="-106.43274899572134">
+        <ele>3682.4699999999998</ele>
+        <time>2010-09-05T16:57:30Z</time>
+      </trkpt>
+      <trkpt lat="38.707667989656329" lon="-106.43283801153302">
+        <ele>3686.6979999999999</ele>
+        <time>2010-09-05T16:57:33Z</time>
+      </trkpt>
+      <trkpt lat="38.707678969949484" lon="-106.43286500126123">
+        <ele>3686.857</ele>
+        <time>2010-09-05T16:57:34Z</time>
+      </trkpt>
+      <trkpt lat="38.707846021279693" lon="-106.43320899456739">
+        <ele>3687.6219999999998</ele>
+        <time>2010-09-05T16:57:46Z</time>
+      </trkpt>
+      <trkpt lat="38.70803402736783" lon="-106.43345198594034">
+        <ele>3691.1419999999998</ele>
+        <time>2010-09-05T16:57:57Z</time>
+      </trkpt>
+      <trkpt lat="38.708294034004211" lon="-106.43378801643848">
+        <ele>3694.2809999999999</ele>
+        <time>2010-09-05T16:58:14Z</time>
+      </trkpt>
+      <trkpt lat="38.708424037322402" lon="-106.43403603695333">
+        <ele>3695.482</ele>
+        <time>2010-09-05T16:58:26Z</time>
+      </trkpt>
+      <trkpt lat="38.708424037322402" lon="-106.43403603695333">
+        <ele>3696.6930000000002</ele>
+        <time>2010-09-05T16:58:40Z</time>
+      </trkpt>
+      <trkpt lat="38.708681026473641" lon="-106.43436703830957">
+        <ele>3694.741</ele>
+        <time>2010-09-05T16:58:59Z</time>
+      </trkpt>
+      <trkpt lat="38.708810023963451" lon="-106.43437902443111">
+        <ele>3695.5</ele>
+        <time>2010-09-05T16:59:07Z</time>
+      </trkpt>
+      <trkpt lat="38.709059972316027" lon="-106.43437701277435">
+        <ele>3697.0599999999999</ele>
+        <time>2010-09-05T16:59:24Z</time>
+      </trkpt>
+      <trkpt lat="38.709275973960757" lon="-106.43436100333929">
+        <ele>3695.9029999999998</ele>
+        <time>2010-09-05T16:59:41Z</time>
+      </trkpt>
+      <trkpt lat="38.70930296368897" lon="-106.43435899168253">
+        <ele>3695.5500000000002</ele>
+        <time>2010-09-05T16:59:57Z</time>
+      </trkpt>
+      <trkpt lat="38.70930296368897" lon="-106.43435899168253">
+        <ele>3698.8139999999999</ele>
+        <time>2010-09-05T17:00:17Z</time>
+      </trkpt>
+      <trkpt lat="38.70930296368897" lon="-106.43435899168253">
+        <ele>3698.748</ele>
+        <time>2010-09-05T17:00:18Z</time>
+      </trkpt>
+      <trkpt lat="38.70930296368897" lon="-106.43435899168253">
+        <ele>3703.0569999999998</ele>
+        <time>2010-09-05T17:00:24Z</time>
+      </trkpt>
+      <trkpt lat="38.70930296368897" lon="-106.43435899168253">
+        <ele>3703.0659999999998</ele>
+        <time>2010-09-05T17:00:25Z</time>
+      </trkpt>
+      <trkpt lat="38.70930296368897" lon="-106.43435899168253">
+        <ele>3705.433</ele>
+        <time>2010-09-05T17:00:27Z</time>
+      </trkpt>
+      <trkpt lat="38.70930296368897" lon="-106.43435899168253">
+        <ele>3702.5590000000002</ele>
+        <time>2010-09-05T17:00:31Z</time>
+      </trkpt>
+      <trkpt lat="38.70930296368897" lon="-106.43435899168253">
+        <ele>3701.5700000000002</ele>
+        <time>2010-09-05T17:00:44Z</time>
+      </trkpt>
+      <trkpt lat="38.70930296368897" lon="-106.43435899168253">
+        <ele>3703.7269999999999</ele>
+        <time>2010-09-05T17:01:15Z</time>
+      </trkpt>
+      <trkpt lat="38.709351997822523" lon="-106.43446703441441">
+        <ele>3709.8690000000001</ele>
+        <time>2010-09-05T17:17:07Z</time>
+      </trkpt>
+      <trkpt lat="38.709351997822523" lon="-106.43443099223077">
+        <ele>3709.971</ele>
+        <time>2010-09-05T17:17:43Z</time>
+      </trkpt>
+      <trkpt lat="38.709370018914342" lon="-106.43441003747284">
+        <ele>3711.4650000000001</ele>
+        <time>2010-09-05T17:18:31Z</time>
+      </trkpt>
+      <trkpt lat="38.709657015278935" lon="-106.43427701666951">
+        <ele>3710.7600000000002</ele>
+        <time>2010-09-05T17:18:48Z</time>
+      </trkpt>
+      <trkpt lat="38.709880979731679" lon="-106.43425103276968">
+        <ele>3707.6019999999999</ele>
+        <time>2010-09-05T17:18:57Z</time>
+      </trkpt>
+      <trkpt lat="38.710239976644516" lon="-106.43397501669824">
+        <ele>3708.0509999999999</ele>
+        <time>2010-09-05T17:19:13Z</time>
+      </trkpt>
+      <trkpt lat="38.710314994677901" lon="-106.43391399644315">
+        <ele>3704.5439999999999</ele>
+        <time>2010-09-05T17:19:16Z</time>
+      </trkpt>
+      <trkpt lat="38.710340978577733" lon="-106.43389396369457">
+        <ele>3705.0120000000002</ele>
+        <time>2010-09-05T17:19:17Z</time>
+      </trkpt>
+      <trkpt lat="38.710367968305945" lon="-106.4338750205934">
+        <ele>3701.8229999999999</ele>
+        <time>2010-09-05T17:19:18Z</time>
+      </trkpt>
+      <trkpt lat="38.710394036024809" lon="-106.43385901115835">
+        <ele>3702.107</ele>
+        <time>2010-09-05T17:19:19Z</time>
+      </trkpt>
+      <trkpt lat="38.710449021309614" lon="-106.43383596092463">
+        <ele>3705.5010000000002</ele>
+        <time>2010-09-05T17:19:21Z</time>
+      </trkpt>
+      <trkpt lat="38.710760995745659" lon="-106.43382799811661">
+        <ele>3709.3670000000002</ele>
+        <time>2010-09-05T17:19:31Z</time>
+      </trkpt>
+      <trkpt lat="38.710792008787394" lon="-106.43382799811661">
+        <ele>3709.4899999999998</ele>
+        <time>2010-09-05T17:19:32Z</time>
+      </trkpt>
+      <trkpt lat="38.71119299903512" lon="-106.43373596481979">
+        <ele>3708.1779999999999</ele>
+        <time>2010-09-05T17:19:47Z</time>
+      </trkpt>
+      <trkpt lat="38.71132199652493" lon="-106.43374501727521">
+        <ele>3706.0900000000001</ele>
+        <time>2010-09-05T17:19:52Z</time>
+      </trkpt>
+      <trkpt lat="38.711572028696537" lon="-106.43370604142547">
+        <ele>3702.6880000000001</ele>
+        <time>2010-09-05T17:20:02Z</time>
+      </trkpt>
+      <trkpt lat="38.711615027859807" lon="-106.43369296565652">
+        <ele>3701.6039999999998</ele>
+        <time>2010-09-05T17:20:04Z</time>
+      </trkpt>
+      <trkpt lat="38.711675964295864" lon="-106.43367100507021">
+        <ele>3702.873</ele>
+        <time>2010-09-05T17:20:07Z</time>
+      </trkpt>
+      <trkpt lat="38.711718041449785" lon="-106.43365499563515">
+        <ele>3699.7130000000002</ele>
+        <time>2010-09-05T17:20:09Z</time>
+      </trkpt>
+      <trkpt lat="38.711835974827409" lon="-106.43360001035035">
+        <ele>3698.2370000000001</ele>
+        <time>2010-09-05T17:20:15Z</time>
+      </trkpt>
+      <trkpt lat="38.71196698397398" lon="-106.43352700397372">
+        <ele>3696.2689999999998</ele>
+        <time>2010-09-05T17:20:22Z</time>
+      </trkpt>
+      <trkpt lat="38.712129006162286" lon="-106.43347201868892">
+        <ele>3693.1999999999998</ele>
+        <time>2010-09-05T17:20:31Z</time>
+      </trkpt>
+      <trkpt lat="38.712169993668795" lon="-106.43346397206187">
+        <ele>3692.3789999999999</ele>
+        <time>2010-09-05T17:20:33Z</time>
+      </trkpt>
+      <trkpt lat="38.712232019752264" lon="-106.43346397206187">
+        <ele>3693.8299999999999</ele>
+        <time>2010-09-05T17:20:36Z</time>
+      </trkpt>
+      <trkpt lat="38.71243997476995" lon="-106.4335610345006">
+        <ele>3691.1550000000002</ele>
+        <time>2010-09-05T17:20:51Z</time>
+      </trkpt>
+      <trkpt lat="38.712564026936889" lon="-106.4337320253253">
+        <ele>3687.5929999999998</ele>
+        <time>2010-09-05T17:21:01Z</time>
+      </trkpt>
+      <trkpt lat="38.712575007230043" lon="-106.43374602310359">
+        <ele>3688.011</ele>
+        <time>2010-09-05T17:21:02Z</time>
+      </trkpt>
+      <trkpt lat="38.71267600916326" lon="-106.4338200353086">
+        <ele>3684.9490000000001</ele>
+        <time>2010-09-05T17:21:09Z</time>
+      </trkpt>
+      <trkpt lat="38.712724959477782" lon="-106.43383202143013">
+        <ele>3686.4549999999999</ele>
+        <time>2010-09-05T17:21:13Z</time>
+      </trkpt>
+      <trkpt lat="38.712757984176278" lon="-106.43383696675301">
+        <ele>3684.71</ele>
+        <time>2010-09-05T17:21:16Z</time>
+      </trkpt>
+      <trkpt lat="38.712795032188296" lon="-106.43383503891528">
+        <ele>3686.4699999999998</ele>
+        <time>2010-09-05T17:21:19Z</time>
+      </trkpt>
+      <trkpt lat="38.712820010259748" lon="-106.43383202143013">
+        <ele>3683.2840000000001</ele>
+        <time>2010-09-05T17:21:21Z</time>
+      </trkpt>
+      <trkpt lat="38.712841970846057" lon="-106.43383000977337">
+        <ele>3682.1930000000002</ele>
+        <time>2010-09-05T17:21:23Z</time>
+      </trkpt>
+      <trkpt lat="38.713021008297801" lon="-106.43385297618806">
+        <ele>3680.75</ele>
+        <time>2010-09-05T17:21:38Z</time>
+      </trkpt>
+      <trkpt lat="38.71329803019762" lon="-106.43390301615">
+        <ele>3678.8139999999999</ele>
+        <time>2010-09-05T17:21:56Z</time>
+      </trkpt>
+      <trkpt lat="38.713356032967567" lon="-106.4338649623096">
+        <ele>3675.0459999999998</ele>
+        <time>2010-09-05T17:22:00Z</time>
+      </trkpt>
+      <trkpt lat="38.713380005210638" lon="-106.43384501338005">
+        <ele>3674.3789999999999</ele>
+        <time>2010-09-05T17:22:02Z</time>
+      </trkpt>
+      <trkpt lat="38.713408000767231" lon="-106.43382799811661">
+        <ele>3671.9299999999998</ele>
+        <time>2010-09-05T17:22:04Z</time>
+      </trkpt>
+      <trkpt lat="38.713591983541846" lon="-106.43373998813331">
+        <ele>3673.9110000000001</ele>
+        <time>2010-09-05T17:22:17Z</time>
+      </trkpt>
+      <trkpt lat="38.713773032650352" lon="-106.43368600867689">
+        <ele>3674.9290000000001</ele>
+        <time>2010-09-05T17:22:33Z</time>
+      </trkpt>
+      <trkpt lat="38.713817959651351" lon="-106.43368701450527">
+        <ele>3676.1689999999999</ele>
+        <time>2010-09-05T17:22:37Z</time>
+      </trkpt>
+      <trkpt lat="38.71387897990644" lon="-106.43367402255535">
+        <ele>3675.098</ele>
+        <time>2010-09-05T17:22:41Z</time>
+      </trkpt>
+      <trkpt lat="38.714139992371202" lon="-106.43358098343015">
+        <ele>3671.8919999999998</ele>
+        <time>2010-09-05T17:22:58Z</time>
+      </trkpt>
+      <trkpt lat="38.714190032333136" lon="-106.43357302062213">
+        <ele>3668.114</ele>
+        <time>2010-09-05T17:23:02Z</time>
+      </trkpt>
+      <trkpt lat="38.714444003999233" lon="-106.43357897177339">
+        <ele>3665.252</ele>
+        <time>2010-09-05T17:23:17Z</time>
+      </trkpt>
+      <trkpt lat="38.714581970125437" lon="-106.43364502117038">
+        <ele>3662.1460000000002</ele>
+        <time>2010-09-05T17:23:27Z</time>
+      </trkpt>
+      <trkpt lat="38.714711973443627" lon="-106.43377502448857">
+        <ele>3660.3229999999999</ele>
+        <time>2010-09-05T17:23:40Z</time>
+      </trkpt>
+      <trkpt lat="38.714871983975172" lon="-106.43392598256469">
+        <ele>3658.0590000000002</ele>
+        <time>2010-09-05T17:23:56Z</time>
+      </trkpt>
+      <trkpt lat="38.714933004230261" lon="-106.433977028355">
+        <ele>3658.5070000000001</ele>
+        <time>2010-09-05T17:24:16Z</time>
+      </trkpt>
+      <trkpt lat="38.714935015887022" lon="-106.43395900726318">
+        <ele>3655.3609999999999</ele>
+        <time>2010-09-05T17:24:46Z</time>
+      </trkpt>
+      <trkpt lat="38.715012967586517" lon="-106.43406202085316">
+        <ele>3656.3780000000002</ele>
+        <time>2010-09-05T17:25:01Z</time>
+      </trkpt>
+      <trkpt lat="38.715184964239597" lon="-106.43424902111292">
+        <ele>3652.7179999999998</ele>
+        <time>2010-09-05T17:25:19Z</time>
+      </trkpt>
+      <trkpt lat="38.715322008356452" lon="-106.43435304053128">
+        <ele>3651.018</ele>
+        <time>2010-09-05T17:25:31Z</time>
+      </trkpt>
+      <trkpt lat="38.715500039979815" lon="-106.43449201248586">
+        <ele>3648.6309999999999</ele>
+        <time>2010-09-05T17:25:46Z</time>
+      </trkpt>
+      <trkpt lat="38.715602969750762" lon="-106.43472502939403">
+        <ele>3645.5300000000002</ele>
+        <time>2010-09-05T17:26:01Z</time>
+      </trkpt>
+      <trkpt lat="38.715621996670961" lon="-106.43482896499336">
+        <ele>3642.9400000000001</ele>
+        <time>2010-09-05T17:26:08Z</time>
+      </trkpt>
+      <trkpt lat="38.715687040239573" lon="-106.43513901159167">
+        <ele>3643.627</ele>
+        <time>2010-09-05T17:26:26Z</time>
+      </trkpt>
+      <trkpt lat="38.715735990554094" lon="-106.43530597910285">
+        <ele>3640.5549999999998</ele>
+        <time>2010-09-05T17:26:35Z</time>
+      </trkpt>
+      <trkpt lat="38.715754011645913" lon="-106.43536498770118">
+        <ele>3637.9870000000001</ele>
+        <time>2010-09-05T17:26:38Z</time>
+      </trkpt>
+      <trkpt lat="38.715827018022537" lon="-106.43566598184407">
+        <ele>3636.8490000000002</ele>
+        <time>2010-09-05T17:26:57Z</time>
+      </trkpt>
+      <trkpt lat="38.71585501357913" lon="-106.43576296046376">
+        <ele>3633.6460000000002</ele>
+        <time>2010-09-05T17:27:06Z</time>
+      </trkpt>
+      <trkpt lat="38.715902036055923" lon="-106.43586496822536">
+        <ele>3634.2510000000002</ele>
+        <time>2010-09-05T17:27:13Z</time>
+      </trkpt>
+      <trkpt lat="38.716036984696984" lon="-106.43597602844238">
+        <ele>3631.152</ele>
+        <time>2010-09-05T17:27:27Z</time>
+      </trkpt>
+      <trkpt lat="38.716099010780454" lon="-106.43601601012051">
+        <ele>3630.1529999999998</ele>
+        <time>2010-09-05T17:27:34Z</time>
+      </trkpt>
+      <trkpt lat="38.716275030747056" lon="-106.43597602844238">
+        <ele>3628.1460000000002</ele>
+        <time>2010-09-05T17:27:49Z</time>
+      </trkpt>
+      <trkpt lat="38.716596979647875" lon="-106.43590997904539">
+        <ele>3625.136</ele>
+        <time>2010-09-05T17:28:09Z</time>
+      </trkpt>
+      <trkpt lat="38.716708039864898" lon="-106.43584996461868">
+        <ele>3623.9769999999999</ele>
+        <time>2010-09-05T17:28:23Z</time>
+      </trkpt>
+      <trkpt lat="38.716707034036517" lon="-106.43586203455925">
+        <ele>3620.864</ele>
+        <time>2010-09-05T17:31:14Z</time>
+      </trkpt>
+      <trkpt lat="38.716702004894614" lon="-106.43586999736726">
+        <ele>3623.8890000000001</ele>
+        <time>2010-09-05T17:31:47Z</time>
+      </trkpt>
+      <trkpt lat="38.716819016262889" lon="-106.43585197627544">
+        <ele>3622.1779999999999</ele>
+        <time>2010-09-05T17:32:19Z</time>
+      </trkpt>
+      <trkpt lat="38.716857992112637" lon="-106.43588097766042">
+        <ele>3620.0210000000002</ele>
+        <time>2010-09-05T17:32:24Z</time>
+      </trkpt>
+      <trkpt lat="38.716890010982752" lon="-106.43591199070215">
+        <ele>3618.4879999999998</ele>
+        <time>2010-09-05T17:32:28Z</time>
+      </trkpt>
+      <trkpt lat="38.717047004029155" lon="-106.43592699430883">
+        <ele>3615.721</ele>
+        <time>2010-09-05T17:32:42Z</time>
+      </trkpt>
+      <trkpt lat="38.717159992083907" lon="-106.43612296320498">
+        <ele>3614.2719999999999</ele>
+        <time>2010-09-05T17:32:58Z</time>
+      </trkpt>
+      <trkpt lat="38.717192010954022" lon="-106.43646502867341">
+        <ele>3610.8499999999999</ele>
+        <time>2010-09-05T17:33:15Z</time>
+      </trkpt>
+      <trkpt lat="38.717344980686903" lon="-106.4365950319916">
+        <ele>3607.7339999999999</ele>
+        <time>2010-09-05T17:33:30Z</time>
+      </trkpt>
+      <trkpt lat="38.717499962076545" lon="-106.43669896759093">
+        <ele>3604.6170000000002</ele>
+        <time>2010-09-05T17:33:43Z</time>
+      </trkpt>
+      <trkpt lat="38.717614039778709" lon="-106.43675596453249">
+        <ele>3601.2779999999998</ele>
+        <time>2010-09-05T17:33:56Z</time>
+      </trkpt>
+      <trkpt lat="38.717713030055165" lon="-106.43678898923099">
+        <ele>3597.6170000000002</ele>
+        <time>2010-09-05T17:34:08Z</time>
+      </trkpt>
+      <trkpt lat="38.717819983139634" lon="-106.43682402558625">
+        <ele>3594.4630000000002</ele>
+        <time>2010-09-05T17:34:21Z</time>
+      </trkpt>
+      <trkpt lat="38.717828029766679" lon="-106.43682603724301">
+        <ele>3594.6219999999998</ele>
+        <time>2010-09-05T17:34:22Z</time>
+      </trkpt>
+      <trkpt lat="38.717901958152652" lon="-106.43685696646571">
+        <ele>3591.4279999999999</ele>
+        <time>2010-09-05T17:34:32Z</time>
+      </trkpt>
+      <trkpt lat="38.718035984784365" lon="-106.43685696646571">
+        <ele>3588.317</ele>
+        <time>2010-09-05T17:34:48Z</time>
+      </trkpt>
+      <trkpt lat="38.718162970617414" lon="-106.43688202835619">
+        <ele>3586.3220000000001</ele>
+        <time>2010-09-05T17:35:03Z</time>
+      </trkpt>
+      <trkpt lat="38.718220973387361" lon="-106.43699199892581">
+        <ele>3586.4090000000001</ele>
+        <time>2010-09-05T17:35:14Z</time>
+      </trkpt>
+      <trkpt lat="38.718247041106224" lon="-106.43735099583864">
+        <ele>3584.328</ele>
+        <time>2010-09-05T17:35:31Z</time>
+      </trkpt>
+      <trkpt lat="38.717997008934617" lon="-106.43762298859656">
+        <ele>3582.165</ele>
+        <time>2010-09-05T17:35:48Z</time>
+      </trkpt>
+      <trkpt lat="38.717978987842798" lon="-106.43781300634146">
+        <ele>3578.8119999999999</ele>
+        <time>2010-09-05T17:35:57Z</time>
+      </trkpt>
+      <trkpt lat="38.717972030863166" lon="-106.4380750246346">
+        <ele>3575.5700000000002</ele>
+        <time>2010-09-05T17:36:09Z</time>
+      </trkpt>
+      <trkpt lat="38.7181740347296" lon="-106.43823998048902">
+        <ele>3576.0419999999999</ele>
+        <time>2010-09-05T17:36:25Z</time>
+      </trkpt>
+      <trkpt lat="38.718355000019073" lon="-106.43826998770237">
+        <ele>3574.0410000000002</ele>
+        <time>2010-09-05T17:36:42Z</time>
+      </trkpt>
+      <trkpt lat="38.718543006107211" lon="-106.4382409863174">
+        <ele>3571.9079999999999</ele>
+        <time>2010-09-05T17:37:00Z</time>
+      </trkpt>
+      <trkpt lat="38.718577958643436" lon="-106.43824903294444">
+        <ele>3571.3209999999999</ele>
+        <time>2010-09-05T17:37:04Z</time>
+      </trkpt>
+      <trkpt lat="38.718771999701858" lon="-106.43831399269402">
+        <ele>3570.9090000000001</ele>
+        <time>2010-09-05T17:37:23Z</time>
+      </trkpt>
+      <trkpt lat="38.718922035768628" lon="-106.43829898908734">
+        <ele>3569.8420000000001</ele>
+        <time>2010-09-05T17:37:37Z</time>
+      </trkpt>
+      <trkpt lat="38.719082968309522" lon="-106.43822103738785">
+        <ele>3568.444</ele>
+        <time>2010-09-05T17:37:55Z</time>
+      </trkpt>
+      <trkpt lat="38.719111969694495" lon="-106.43820301629603">
+        <ele>3567.9200000000001</ele>
+        <time>2010-09-05T17:38:04Z</time>
+      </trkpt>
+      <trkpt lat="38.719124961644411" lon="-106.43819002434611">
+        <ele>3568.0079999999998</ele>
+        <time>2010-09-05T17:38:07Z</time>
+      </trkpt>
+      <trkpt lat="38.719252031296492" lon="-106.43808298744261">
+        <ele>3566.498</ele>
+        <time>2010-09-05T17:38:27Z</time>
+      </trkpt>
+      <trkpt lat="38.719285978004336" lon="-106.43806898966432">
+        <ele>3564.5230000000001</ele>
+        <time>2010-09-05T17:38:45Z</time>
+      </trkpt>
+      <trkpt lat="38.719301987439394" lon="-106.43806303851306">
+        <ele>3563.9409999999998</ele>
+        <time>2010-09-05T17:41:01Z</time>
+      </trkpt>
+      <trkpt lat="38.719327971339226" lon="-106.43804602324963">
+        <ele>3564.2469999999998</ele>
+        <time>2010-09-05T17:41:15Z</time>
+      </trkpt>
+      <trkpt lat="38.719352027401328" lon="-106.43803303129971">
+        <ele>3562.3699999999999</ele>
+        <time>2010-09-05T17:41:33Z</time>
+      </trkpt>
+      <trkpt lat="38.719402989372611" lon="-106.43801199272275">
+        <ele>3561.857</ele>
+        <time>2010-09-05T17:41:48Z</time>
+      </trkpt>
+      <trkpt lat="38.719452023506165" lon="-106.43797896802425">
+        <ele>3561</ele>
+        <time>2010-09-05T17:42:00Z</time>
+      </trkpt>
+      <trkpt lat="38.719498962163925" lon="-106.43796002492309">
+        <ele>3560.2759999999998</ele>
+        <time>2010-09-05T17:42:13Z</time>
+      </trkpt>
+      <trkpt lat="38.719516983255744" lon="-106.43795298412442">
+        <ele>3558.54</ele>
+        <time>2010-09-05T17:42:31Z</time>
+      </trkpt>
+      <trkpt lat="38.719555959105492" lon="-106.43793404102325">
+        <ele>3555.9740000000002</ele>
+        <time>2010-09-05T17:45:28Z</time>
+      </trkpt>
+      <trkpt lat="38.71959401294589" lon="-106.4379040338099">
+        <ele>3555.3249999999998</ele>
+        <time>2010-09-05T17:45:41Z</time>
+      </trkpt>
+      <trkpt lat="38.719624020159245" lon="-106.43786204047501">
+        <ele>3554.1790000000001</ele>
+        <time>2010-09-05T17:45:52Z</time>
+      </trkpt>
+      <trkpt lat="38.719652015715837" lon="-106.43783396109939">
+        <ele>3554.105</ele>
+        <time>2010-09-05T17:46:06Z</time>
+      </trkpt>
+      <trkpt lat="38.719705995172262" lon="-106.43779096193612">
+        <ele>3553.5360000000001</ele>
+        <time>2010-09-05T17:46:18Z</time>
+      </trkpt>
+      <trkpt lat="38.719715969637036" lon="-106.43778802827001">
+        <ele>3552.7559999999999</ele>
+        <time>2010-09-05T17:46:20Z</time>
+      </trkpt>
+      <trkpt lat="38.719843961298466" lon="-106.43773597665131">
+        <ele>3550.9200000000001</ele>
+        <time>2010-09-05T17:46:38Z</time>
+      </trkpt>
+      <trkpt lat="38.719954015687108" lon="-106.43771996721625">
+        <ele>3549.2660000000001</ele>
+        <time>2010-09-05T17:46:52Z</time>
+      </trkpt>
+      <trkpt lat="38.720142021775246" lon="-106.43769398331642">
+        <ele>3545.6790000000001</ele>
+        <time>2010-09-05T17:47:08Z</time>
+      </trkpt>
+      <trkpt lat="38.720158031210303" lon="-106.4376899600029">
+        <ele>3545.5500000000002</ele>
+        <time>2010-09-05T17:47:09Z</time>
+      </trkpt>
+      <trkpt lat="38.720270013436675" lon="-106.43766095861793">
+        <ele>3543.8020000000001</ele>
+        <time>2010-09-05T17:47:15Z</time>
+      </trkpt>
+      <trkpt lat="38.720553992316127" lon="-106.43769599497318">
+        <ele>3542.6089999999999</ele>
+        <time>2010-09-05T17:47:34Z</time>
+      </trkpt>
+      <trkpt lat="38.720561033114791" lon="-106.43771099857986">
+        <ele>3542.2449999999999</ele>
+        <time>2010-09-05T17:47:53Z</time>
+      </trkpt>
+      <trkpt lat="38.720638984814286" lon="-106.43775299191475">
+        <ele>3541.6509999999998</ele>
+        <time>2010-09-05T17:49:04Z</time>
+      </trkpt>
+      <trkpt lat="38.720767982304096" lon="-106.43783999606967">
+        <ele>3541.9479999999999</ele>
+        <time>2010-09-05T17:49:21Z</time>
+      </trkpt>
+      <trkpt lat="38.721016002818942" lon="-106.43792297691107">
+        <ele>3543.1210000000001</ele>
+        <time>2010-09-05T17:49:40Z</time>
+      </trkpt>
+      <trkpt lat="38.721219012513757" lon="-106.43787402659655">
+        <ele>3540.5189999999998</ele>
+        <time>2010-09-05T17:49:58Z</time>
+      </trkpt>
+      <trkpt lat="38.721293024718761" lon="-106.43780697137117">
+        <ele>3538.701</ele>
+        <time>2010-09-05T17:50:09Z</time>
+      </trkpt>
+      <trkpt lat="38.721307022497058" lon="-106.43776598386467">
+        <ele>3537.991</ele>
+        <time>2010-09-05T17:50:13Z</time>
+      </trkpt>
+      <trkpt lat="38.7213100399822" lon="-106.43767696805298">
+        <ele>3536.0549999999998</ele>
+        <time>2010-09-05T17:50:20Z</time>
+      </trkpt>
+      <trkpt lat="38.721508020535111" lon="-106.4375329669565">
+        <ele>3533.8180000000002</ele>
+        <time>2010-09-05T17:50:39Z</time>
+      </trkpt>
+      <trkpt lat="38.721617991104722" lon="-106.43746498972178">
+        <ele>3532.4070000000002</ele>
+        <time>2010-09-05T17:50:46Z</time>
+      </trkpt>
+      <trkpt lat="38.721860982477665" lon="-106.43729098141193">
+        <ele>3529.0439999999999</ele>
+        <time>2010-09-05T17:51:00Z</time>
+      </trkpt>
+      <trkpt lat="38.722159964963794" lon="-106.4371080044657">
+        <ele>3525.846</ele>
+        <time>2010-09-05T17:51:15Z</time>
+      </trkpt>
+      <trkpt lat="38.722442016005516" lon="-106.43707598559558">
+        <ele>3522.7849999999999</ele>
+        <time>2010-09-05T17:51:31Z</time>
+      </trkpt>
+      <trkpt lat="38.722724989056587" lon="-106.43723800778389">
+        <ele>3521.4380000000001</ele>
+        <time>2010-09-05T17:51:46Z</time>
+      </trkpt>
+      <trkpt lat="38.723093960434198" lon="-106.4374359883368">
+        <ele>3519.0639999999999</ele>
+        <time>2010-09-05T17:52:03Z</time>
+      </trkpt>
+      <trkpt lat="38.723270986229181" lon="-106.43742701970041">
+        <ele>3516.6750000000002</ele>
+        <time>2010-09-05T17:52:12Z</time>
+      </trkpt>
+      <trkpt lat="38.723530992865562" lon="-106.43730003386736">
+        <ele>3513.3789999999999</ele>
+        <time>2010-09-05T17:52:24Z</time>
+      </trkpt>
+      <trkpt lat="38.7238709628582" lon="-106.43725804053247">
+        <ele>3510.2579999999998</ele>
+        <time>2010-09-05T17:52:34Z</time>
+      </trkpt>
+      <trkpt lat="38.72427798807621" lon="-106.43715200945735">
+        <ele>3507.9250000000002</ele>
+        <time>2010-09-05T17:52:49Z</time>
+      </trkpt>
+      <trkpt lat="38.724577976390719" lon="-106.43704698421061">
+        <ele>3505.4290000000001</ele>
+        <time>2010-09-05T17:52:59Z</time>
+      </trkpt>
+      <trkpt lat="38.724841000512242" lon="-106.43681799061596">
+        <ele>3503.1880000000001</ele>
+        <time>2010-09-05T17:53:13Z</time>
+      </trkpt>
+      <trkpt lat="38.725205026566982" lon="-106.43644499592483">
+        <ele>3500.3380000000002</ele>
+        <time>2010-09-05T17:53:27Z</time>
+      </trkpt>
+      <trkpt lat="38.72533000074327" lon="-106.43638397566974">
+        <ele>3496.2249999999999</ele>
+        <time>2010-09-05T17:53:31Z</time>
+      </trkpt>
+      <trkpt lat="38.725363025441766" lon="-106.43636796623468">
+        <ele>3497.5050000000001</ele>
+        <time>2010-09-05T17:53:32Z</time>
+      </trkpt>
+      <trkpt lat="38.725463021546602" lon="-106.43632002174854">
+        <ele>3496.2179999999998</ele>
+        <time>2010-09-05T17:53:35Z</time>
+      </trkpt>
+      <trkpt lat="38.725782036781311" lon="-106.43616596236825">
+        <ele>3492.895</ele>
+        <time>2010-09-05T17:53:44Z</time>
+      </trkpt>
+      <trkpt lat="38.726432975381613" lon="-106.43584996461868">
+        <ele>3490.1880000000001</ele>
+        <time>2010-09-05T17:54:02Z</time>
+      </trkpt>
+      <trkpt lat="38.726847963407636" lon="-106.43566899932921">
+        <ele>3487.8989999999999</ele>
+        <time>2010-09-05T17:54:13Z</time>
+      </trkpt>
+      <trkpt lat="38.726890040561557" lon="-106.43565097823739">
+        <ele>3488.799</ele>
+        <time>2010-09-05T17:54:14Z</time>
+      </trkpt>
+      <trkpt lat="38.727054996415973" lon="-106.43558300100267">
+        <ele>3487.9949999999999</ele>
+        <time>2010-09-05T17:54:18Z</time>
+      </trkpt>
+      <trkpt lat="38.727345010265708" lon="-106.4354469627142">
+        <ele>3485.0900000000001</ele>
+        <time>2010-09-05T17:54:25Z</time>
+      </trkpt>
+      <trkpt lat="38.727421034127474" lon="-106.43538703210652">
+        <ele>3484.4160000000002</ele>
+        <time>2010-09-05T17:54:27Z</time>
+      </trkpt>
+      <trkpt lat="38.72771599330008" lon="-106.43515602685511">
+        <ele>3481.5390000000002</ele>
+        <time>2010-09-05T17:54:36Z</time>
+      </trkpt>
+      <trkpt lat="38.727899976074696" lon="-106.43501101993024">
+        <ele>3480.4479999999999</ele>
+        <time>2010-09-05T17:54:43Z</time>
+      </trkpt>
+      <trkpt lat="38.728082031011581" lon="-106.43486802466214">
+        <ele>3477.634</ele>
+        <time>2010-09-05T17:54:52Z</time>
+      </trkpt>
+      <trkpt lat="38.728288980200887" lon="-106.43473399803042">
+        <ele>3474.5680000000002</ele>
+        <time>2010-09-05T17:55:06Z</time>
+      </trkpt>
+      <trkpt lat="38.728430969640613" lon="-106.43466903828084">
+        <ele>3472.0659999999998</ele>
+        <time>2010-09-05T17:55:15Z</time>
+      </trkpt>
+      <trkpt lat="38.728753002360463" lon="-106.43452696502209">
+        <ele>3470.2460000000001</ele>
+        <time>2010-09-05T17:55:31Z</time>
+      </trkpt>
+      <trkpt lat="38.729070005938411" lon="-106.43443300388753">
+        <ele>3467.3049999999998</ele>
+        <time>2010-09-05T17:55:46Z</time>
+      </trkpt>
+      <trkpt lat="38.729348033666611" lon="-106.43434901721776">
+        <ele>3464.2849999999999</ele>
+        <time>2010-09-05T17:56:00Z</time>
+      </trkpt>
+      <trkpt lat="38.729541990906" lon="-106.43424600362778">
+        <ele>3461.4520000000002</ele>
+        <time>2010-09-05T17:56:14Z</time>
+      </trkpt>
+      <trkpt lat="38.729694038629532" lon="-106.43416302278638">
+        <ele>3458.0039999999999</ele>
+        <time>2010-09-05T17:56:25Z</time>
+      </trkpt>
+      <trkpt lat="38.729836028069258" lon="-106.43408599309623">
+        <ele>3456.6410000000001</ele>
+        <time>2010-09-05T17:56:37Z</time>
+      </trkpt>
+      <trkpt lat="38.729836028069258" lon="-106.43408599309623">
+        <ele>3456.1309999999999</ele>
+        <time>2010-09-05T17:57:01Z</time>
+      </trkpt>
+      <trkpt lat="38.729836028069258" lon="-106.43408599309623">
+        <ele>3456.2460000000001</ele>
+        <time>2010-09-05T17:57:53Z</time>
+      </trkpt>
+      <trkpt lat="38.729913979768753" lon="-106.43404299393296">
+        <ele>3455.0349999999999</ele>
+        <time>2010-09-05T17:57:58Z</time>
+      </trkpt>
+      <trkpt lat="38.730124030262232" lon="-106.43394199199975">
+        <ele>3451.9059999999999</ele>
+        <time>2010-09-05T17:58:11Z</time>
+      </trkpt>
+      <trkpt lat="38.730139033868909" lon="-106.43393696285784">
+        <ele>3451.8499999999999</ele>
+        <time>2010-09-05T17:58:12Z</time>
+      </trkpt>
+      <trkpt lat="38.73033600859344" lon="-106.43387703225017">
+        <ele>3449.1129999999998</ele>
+        <time>2010-09-05T17:58:22Z</time>
+      </trkpt>
+      <trkpt lat="38.730635996907949" lon="-106.4337870106101">
+        <ele>3446.3910000000001</ele>
+        <time>2010-09-05T17:58:38Z</time>
+      </trkpt>
+      <trkpt lat="38.730810005217791" lon="-106.4337819814682">
+        <ele>3443.2159999999999</ele>
+        <time>2010-09-05T17:58:46Z</time>
+      </trkpt>
+      <trkpt lat="38.730833977460861" lon="-106.43378097563982">
+        <ele>3443.1469999999999</ele>
+        <time>2010-09-05T17:58:47Z</time>
+      </trkpt>
+      <trkpt lat="38.731007985770702" lon="-106.43377502448857">
+        <ele>3441.2730000000001</ele>
+        <time>2010-09-05T17:58:55Z</time>
+      </trkpt>
+      <trkpt lat="38.731179982423782" lon="-106.43376999534667">
+        <ele>3439.9110000000001</ele>
+        <time>2010-09-05T17:59:02Z</time>
+      </trkpt>
+      <trkpt lat="38.731558006256819" lon="-106.43365097232163">
+        <ele>3437.5529999999999</ele>
+        <time>2010-09-05T17:59:18Z</time>
+      </trkpt>
+      <trkpt lat="38.731822036206722" lon="-106.43357302062213">
+        <ele>3434.1860000000001</ele>
+        <time>2010-09-05T17:59:30Z</time>
+      </trkpt>
+      <trkpt lat="38.732075002044439" lon="-106.43359498120844">
+        <ele>3430.672</ele>
+        <time>2010-09-05T17:59:41Z</time>
+      </trkpt>
+      <trkpt lat="38.732416983693838" lon="-106.43373403698206">
+        <ele>3428.011</ele>
+        <time>2010-09-05T17:59:57Z</time>
+      </trkpt>
+      <trkpt lat="38.732648994773626" lon="-106.43382104113698">
+        <ele>3424.7660000000001</ele>
+        <time>2010-09-05T18:00:07Z</time>
+      </trkpt>
+      <trkpt lat="38.733133971691132" lon="-106.43394702114165">
+        <ele>3421.7420000000002</ele>
+        <time>2010-09-05T18:00:23Z</time>
+      </trkpt>
+      <trkpt lat="38.733456004410982" lon="-106.43398398533463">
+        <ele>3419.299</ele>
+        <time>2010-09-05T18:00:33Z</time>
+      </trkpt>
+      <trkpt lat="38.73373101465404" lon="-106.43398901447654">
+        <ele>3417.364</ele>
+        <time>2010-09-05T18:00:39Z</time>
+      </trkpt>
+      <trkpt lat="38.733979035168886" lon="-106.43399303779006">
+        <ele>3416.4380000000001</ele>
+        <time>2010-09-05T18:00:45Z</time>
+      </trkpt>
+      <trkpt lat="38.734199982136488" lon="-106.43399697728455">
+        <ele>3415.3939999999998</ele>
+        <time>2010-09-05T18:00:50Z</time>
+      </trkpt>
+      <trkpt lat="38.734513968229294" lon="-106.43399597145617">
+        <ele>3413.0859999999998</ele>
+        <time>2010-09-05T18:00:57Z</time>
+      </trkpt>
+      <trkpt lat="38.734806999564171" lon="-106.43393302336335">
+        <ele>3410.2829999999999</ele>
+        <time>2010-09-05T18:01:04Z</time>
+      </trkpt>
+      <trkpt lat="38.735088966786861" lon="-106.43387300893664">
+        <ele>3411.3899999999999</ele>
+        <time>2010-09-05T18:01:13Z</time>
+      </trkpt>
+      <trkpt lat="38.735689027234912" lon="-106.43374401144683">
+        <ele>3409.9340000000002</ele>
+        <time>2010-09-05T18:01:27Z</time>
+      </trkpt>
+      <trkpt lat="38.736424958333373" lon="-106.4335229806602">
+        <ele>3408.2449999999999</ele>
+        <time>2010-09-05T18:01:46Z</time>
+      </trkpt>
+      <trkpt lat="38.736856961622834" lon="-106.433318965137">
+        <ele>3406.4200000000001</ele>
+        <time>2010-09-05T18:02:02Z</time>
+      </trkpt>
+      <trkpt lat="38.737359959632158" lon="-106.43308200873435">
+        <ele>3402.9859999999999</ele>
+        <time>2010-09-05T18:02:17Z</time>
+      </trkpt>
+      <trkpt lat="38.7376410048455" lon="-106.43294898793101">
+        <ele>3399.6770000000001</ele>
+        <time>2010-09-05T18:02:26Z</time>
+      </trkpt>
+      <trkpt lat="38.737814007326961" lon="-106.43285402096808">
+        <ele>3396.6039999999998</ele>
+        <time>2010-09-05T18:02:32Z</time>
+      </trkpt>
+      <trkpt lat="38.738009976223111" lon="-106.43272996880114">
+        <ele>3395.2750000000001</ele>
+        <time>2010-09-05T18:02:39Z</time>
+      </trkpt>
+      <trkpt lat="38.738324968144298" lon="-106.43253198824823">
+        <ele>3392.4940000000001</ele>
+        <time>2010-09-05T18:02:54Z</time>
+      </trkpt>
+      <trkpt lat="38.738340977579355" lon="-106.43252201378345">
+        <ele>3392.538</ele>
+        <time>2010-09-05T18:02:55Z</time>
+      </trkpt>
+      <trkpt lat="38.738626968115568" lon="-106.43234096467495">
+        <ele>3389.8000000000002</ele>
+        <time>2010-09-05T18:03:09Z</time>
+      </trkpt>
+      <trkpt lat="38.738907007500529" lon="-106.43199898302555">
+        <ele>3386.6350000000002</ele>
+        <time>2010-09-05T18:03:27Z</time>
+      </trkpt>
+      <trkpt lat="38.739027958363295" lon="-106.43187099136412">
+        <ele>3384.741</ele>
+        <time>2010-09-05T18:03:34Z</time>
+      </trkpt>
+      <trkpt lat="38.739239014685154" lon="-106.43167200498283">
+        <ele>3381.7020000000002</ele>
+        <time>2010-09-05T18:03:45Z</time>
+      </trkpt>
+      <trkpt lat="38.739418974146247" lon="-106.43157997168601">
+        <ele>3378.6709999999998</ele>
+        <time>2010-09-05T18:03:58Z</time>
+      </trkpt>
+      <trkpt lat="38.739642016589642" lon="-106.43149296753109">
+        <ele>3375.2159999999999</ele>
+        <time>2010-09-05T18:04:13Z</time>
+      </trkpt>
+      <trkpt lat="38.73974796384573" lon="-106.43141903914511">
+        <ele>3373.2550000000001</ele>
+        <time>2010-09-05T18:04:21Z</time>
+      </trkpt>
+      <trkpt lat="38.739816024899483" lon="-106.43122399225831">
+        <ele>3372.1199999999999</ele>
+        <time>2010-09-05T18:04:37Z</time>
+      </trkpt>
+      <trkpt lat="38.740144008770585" lon="-106.43087698146701">
+        <ele>3370.8249999999998</ele>
+        <time>2010-09-05T18:04:54Z</time>
+      </trkpt>
+      <trkpt lat="38.740485990419984" lon="-106.4307479839772">
+        <ele>3371.0520000000001</ele>
+        <time>2010-09-05T18:05:11Z</time>
+      </trkpt>
+      <trkpt lat="38.740817997604609" lon="-106.43052997067571">
+        <ele>3371.846</ele>
+        <time>2010-09-05T18:05:31Z</time>
+      </trkpt>
+      <trkpt lat="38.74110197648406" lon="-106.43023400567472">
+        <ele>3371.1039999999998</ele>
+        <time>2010-09-05T18:05:59Z</time>
+      </trkpt>
+      <trkpt lat="38.741419985890388" lon="-106.43001900985837">
+        <ele>3370.6770000000001</ele>
+        <time>2010-09-05T18:06:18Z</time>
+      </trkpt>
+      <trkpt lat="38.741785017773509" lon="-106.42998900264502">
+        <ele>3372.5590000000002</ele>
+        <time>2010-09-05T18:06:39Z</time>
+      </trkpt>
+      <trkpt lat="38.742107972502708" lon="-106.43003200180829">
+        <ele>3372.3919999999998</ele>
+        <time>2010-09-05T18:06:56Z</time>
+      </trkpt>
+      <trkpt lat="38.742337971925735" lon="-106.4300640206784">
+        <ele>3373.1129999999998</ele>
+        <time>2010-09-05T18:07:09Z</time>
+      </trkpt>
+      <trkpt lat="38.742639971897006" lon="-106.43010701984167">
+        <ele>3371.8620000000001</ele>
+        <time>2010-09-05T18:07:30Z</time>
+      </trkpt>
+      <trkpt lat="38.742957981303334" lon="-106.43015102483332">
+        <ele>3370.5169999999998</ele>
+        <time>2010-09-05T18:07:50Z</time>
+      </trkpt>
+      <trkpt lat="38.743164008483291" lon="-106.4301800262183">
+        <ele>3370.8670000000002</ele>
+        <time>2010-09-05T18:08:09Z</time>
+      </trkpt>
+      <trkpt lat="38.74339995905757" lon="-106.43025001510978">
+        <ele>3370.4879999999998</ele>
+        <time>2010-09-05T18:09:14Z</time>
+      </trkpt>
+      <trkpt lat="38.744084006175399" lon="-106.43045998178422">
+        <ele>3371.9870000000001</ele>
+        <time>2010-09-05T18:09:35Z</time>
+      </trkpt>
+      <trkpt lat="38.744714995846152" lon="-106.43061202950776">
+        <ele>3370.6750000000002</ele>
+        <time>2010-09-05T18:09:53Z</time>
+      </trkpt>
+      <trkpt lat="38.745199972763658" lon="-106.43066399730742">
+        <ele>3371.3040000000001</ele>
+        <time>2010-09-05T18:10:12Z</time>
+      </trkpt>
+      <trkpt lat="38.745904974639416" lon="-106.43073901534081">
+        <ele>3370.5630000000001</ele>
+        <time>2010-09-05T18:10:33Z</time>
+      </trkpt>
+      <trkpt lat="38.746354999020696" lon="-106.43089802004397">
+        <ele>3372.0079999999998</ele>
+        <time>2010-09-05T18:10:50Z</time>
+      </trkpt>
+      <trkpt lat="38.746336977928877" lon="-106.43115098588169">
+        <ele>3372.4169999999999</ele>
+        <time>2010-09-05T18:11:02Z</time>
+      </trkpt>
+      <trkpt lat="38.746335972100496" lon="-106.43110798671842">
+        <ele>3372.6669999999999</ele>
+        <time>2010-09-05T18:11:07Z</time>
+      </trkpt>
+      <trkpt lat="38.746259026229382" lon="-106.43106699921191">
+        <ele>3372.2939999999999</ele>
+        <time>2010-09-05T18:11:23Z</time>
+      </trkpt>
+      <trkpt lat="38.746269000694156" lon="-106.43103799782693">
+        <ele>3369.116</ele>
+        <time>2010-09-05T18:23:40Z</time>
+      </trkpt>
+      <trkpt lat="38.746290039271116" lon="-106.43104101531208">
+        <ele>3372.4050000000002</ele>
+        <time>2010-09-05T18:32:13Z</time>
+      </trkpt>
+      <trkpt lat="38.746270006522536" lon="-106.43105601891875">
+        <ele>3369.3009999999999</ele>
+        <time>2010-09-05T18:35:36Z</time>
+      </trkpt>
+      <trkpt lat="38.746271012350917" lon="-106.43105702474713">
+        <ele>3371.886</ele>
+        <time>2010-09-05T18:35:40Z</time>
+      </trkpt>
+      <trkpt lat="38.746276963502169" lon="-106.43105903640389">
+        <ele>3370.2910000000002</ele>
+        <time>2010-09-05T18:36:17Z</time>
+      </trkpt>
+      <trkpt lat="38.746348964050412" lon="-106.43099600449204">
+        <ele>3371.1500000000001</ele>
+        <time>2010-09-05T18:36:30Z</time>
+      </trkpt>
+      <trkpt lat="38.746361033990979" lon="-106.43095904029906">
+        <ele>3371.9400000000001</ele>
+        <time>2010-09-05T18:37:02Z</time>
+      </trkpt>
+      <trkpt lat="38.746530013158917" lon="-106.43081202171743">
+        <ele>3371.7719999999999</ele>
+        <time>2010-09-05T18:37:20Z</time>
+      </trkpt>
+      <trkpt lat="38.747055977582932" lon="-106.43053298816085">
+        <ele>3371.3119999999999</ele>
+        <time>2010-09-05T18:37:36Z</time>
+      </trkpt>
+      <trkpt lat="38.747332999482751" lon="-106.43050901591778">
+        <ele>3368.6370000000002</ele>
+        <time>2010-09-05T18:37:45Z</time>
+      </trkpt>
+      <trkpt lat="38.74769501388073" lon="-106.43056903034449">
+        <ele>3366.518</ele>
+        <time>2010-09-05T18:37:55Z</time>
+      </trkpt>
+      <trkpt lat="38.748059961944818" lon="-106.43068201839924">
+        <ele>3363.4400000000001</ele>
+        <time>2010-09-05T18:38:06Z</time>
+      </trkpt>
+      <trkpt lat="38.74821100383997" lon="-106.43073700368404">
+        <ele>3361.1199999999999</ele>
+        <time>2010-09-05T18:38:10Z</time>
+      </trkpt>
+      <trkpt lat="38.748388029634953" lon="-106.43084202893078">
+        <ele>3357.3879999999999</ele>
+        <time>2010-09-05T18:38:14Z</time>
+      </trkpt>
+      <trkpt lat="38.748522978276014" lon="-106.43097798340023">
+        <ele>3356.067</ele>
+        <time>2010-09-05T18:38:17Z</time>
+      </trkpt>
+      <trkpt lat="38.748606964945793" lon="-106.43117101863027">
+        <ele>3354.9839999999999</ele>
+        <time>2010-09-05T18:38:20Z</time>
+      </trkpt>
+      <trkpt lat="38.748663039878011" lon="-106.4312990102917">
+        <ele>3354.0540000000001</ele>
+        <time>2010-09-05T18:38:22Z</time>
+      </trkpt>
+      <trkpt lat="38.748745014891028" lon="-106.43148701637983">
+        <ele>3351.7869999999998</ele>
+        <time>2010-09-05T18:38:25Z</time>
+      </trkpt>
+      <trkpt lat="38.748796982690692" lon="-106.43160503357649">
+        <ele>3351.25</ele>
+        <time>2010-09-05T18:38:27Z</time>
+      </trkpt>
+      <trkpt lat="38.748936038464308" lon="-106.43192203715444">
+        <ele>3347.587</ele>
+        <time>2010-09-05T18:38:33Z</time>
+      </trkpt>
+      <trkpt lat="38.749007033184171" lon="-106.43205002881587">
+        <ele>3346.4690000000001</ele>
+        <time>2010-09-05T18:38:35Z</time>
+      </trkpt>
+      <trkpt lat="38.749082973226905" lon="-106.43214700743556">
+        <ele>3345.0520000000001</ele>
+        <time>2010-09-05T18:38:37Z</time>
+      </trkpt>
+      <trkpt lat="38.749195039272308" lon="-106.43229000270367">
+        <ele>3342.4009999999998</ele>
+        <time>2010-09-05T18:38:40Z</time>
+      </trkpt>
+      <trkpt lat="38.749355971813202" lon="-106.43243400380015">
+        <ele>3340.9459999999999</ele>
+        <time>2010-09-05T18:38:44Z</time>
+      </trkpt>
+      <trkpt lat="38.749468959867954" lon="-106.43253198824823">
+        <ele>3339.8440000000001</ele>
+        <time>2010-09-05T18:38:47Z</time>
+      </trkpt>
+      <trkpt lat="38.7497169803828" lon="-106.4327459782362">
+        <ele>3336.3420000000001</ele>
+        <time>2010-09-05T18:38:54Z</time>
+      </trkpt>
+      <trkpt lat="38.750121993944049" lon="-106.43313003703952">
+        <ele>3332.7820000000002</ele>
+        <time>2010-09-05T18:39:08Z</time>
+      </trkpt>
+      <trkpt lat="38.750181002542377" lon="-106.43320203758776">
+        <ele>3332.7820000000002</ele>
+        <time>2010-09-05T18:39:10Z</time>
+      </trkpt>
+      <trkpt lat="38.75055399723351" lon="-106.43365600146353">
+        <ele>3329.3240000000001</ele>
+        <time>2010-09-05T18:39:23Z</time>
+      </trkpt>
+      <trkpt lat="38.750668996945024" lon="-106.43379698507488">
+        <ele>3327.4499999999998</ele>
+        <time>2010-09-05T18:39:27Z</time>
+      </trkpt>
+      <trkpt lat="38.750783996656537" lon="-106.43393696285784">
+        <ele>3325.3270000000002</ele>
+        <time>2010-09-05T18:39:31Z</time>
+      </trkpt>
+      <trkpt lat="38.751042997464538" lon="-106.43437902443111">
+        <ele>3321.415</ele>
+        <time>2010-09-05T18:39:43Z</time>
+      </trkpt>
+      <trkpt lat="38.751083984971046" lon="-106.43478898331523">
+        <ele>3318.2750000000001</ele>
+        <time>2010-09-05T18:39:54Z</time>
+      </trkpt>
+      <trkpt lat="38.751085996627808" lon="-106.43487900495529">
+        <ele>3318.2049999999999</ele>
+        <time>2010-09-05T18:40:05Z</time>
+      </trkpt>
+      <trkpt lat="38.751122038811445" lon="-106.4353740401566">
+        <ele>3316.2460000000001</ele>
+        <time>2010-09-05T18:40:17Z</time>
+      </trkpt>
+      <trkpt lat="38.751270985230803" lon="-106.43580302596092">
+        <ele>3316.4090000000001</ele>
+        <time>2010-09-05T18:40:28Z</time>
+      </trkpt>
+      <trkpt lat="38.751560999080539" lon="-106.43633401952684">
+        <ele>3312.9569999999999</ele>
+        <time>2010-09-05T18:40:42Z</time>
+      </trkpt>
+      <trkpt lat="38.751713968813419" lon="-106.43661397509277">
+        <ele>3311.6689999999999</ele>
+        <time>2010-09-05T18:40:50Z</time>
+      </trkpt>
+      <trkpt lat="38.751854030415416" lon="-106.43686995841563">
+        <ele>3309.9189999999999</ele>
+        <time>2010-09-05T18:40:56Z</time>
+      </trkpt>
+      <trkpt lat="38.751896023750305" lon="-106.4370250236243">
+        <ele>3309.4859999999999</ele>
+        <time>2010-09-05T18:40:59Z</time>
+      </trkpt>
+      <trkpt lat="38.751933993771672" lon="-106.43733599223197">
+        <ele>3309.0630000000001</ele>
+        <time>2010-09-05T18:41:04Z</time>
+      </trkpt>
+      <trkpt lat="38.751952014863491" lon="-106.43796698190272">
+        <ele>3305.2249999999999</ele>
+        <time>2010-09-05T18:41:11Z</time>
+      </trkpt>
+      <trkpt lat="38.7519739754498" lon="-106.43805901519954">
+        <ele>3305.2779999999998</ele>
+        <time>2010-09-05T18:41:12Z</time>
+      </trkpt>
+      <trkpt lat="38.752043964341283" lon="-106.43827199935913">
+        <ele>3302.3539999999998</ele>
+        <time>2010-09-05T18:41:15Z</time>
+      </trkpt>
+      <trkpt lat="38.752300031483173" lon="-106.43836696632206">
+        <ele>3301.056</ele>
+        <time>2010-09-05T18:41:23Z</time>
+      </trkpt>
+      <trkpt lat="38.752685012295842" lon="-106.43816797994077">
+        <ele>3299.3960000000002</ele>
+        <time>2010-09-05T18:41:29Z</time>
+      </trkpt>
+      <trkpt lat="38.752915011718869" lon="-106.43809002824128">
+        <ele>3298.1709999999998</ele>
+        <time>2010-09-05T18:41:32Z</time>
+      </trkpt>
+      <trkpt lat="38.753178035840392" lon="-106.43820703960955">
+        <ele>3296.2640000000001</ele>
+        <time>2010-09-05T18:41:36Z</time>
+      </trkpt>
+      <trkpt lat="38.753220029175282" lon="-106.43825003877282">
+        <ele>3295.9969999999998</ele>
+        <time>2010-09-05T18:41:37Z</time>
+      </trkpt>
+      <trkpt lat="38.753370987251401" lon="-106.43865496851504">
+        <ele>3294.9250000000002</ele>
+        <time>2010-09-05T18:41:44Z</time>
+      </trkpt>
+      <trkpt lat="38.753377022221684" lon="-106.4387309923768">
+        <ele>3294.5650000000001</ele>
+        <time>2010-09-05T18:41:45Z</time>
+      </trkpt>
+      <trkpt lat="38.753394037485123" lon="-106.43896602094173">
+        <ele>3292.5219999999999</ele>
+        <time>2010-09-05T18:41:48Z</time>
+      </trkpt>
+      <trkpt lat="38.753398982807994" lon="-106.43904196098447">
+        <ele>3292.183</ele>
+        <time>2010-09-05T18:41:49Z</time>
+      </trkpt>
+      <trkpt lat="38.753510965034366" lon="-106.43980203196406">
+        <ele>3289.3119999999999</ele>
+        <time>2010-09-05T18:41:58Z</time>
+      </trkpt>
+      <trkpt lat="38.753707017749548" lon="-106.44026697613299">
+        <ele>3286.5479999999998</ele>
+        <time>2010-09-05T18:42:05Z</time>
+      </trkpt>
+      <trkpt lat="38.75392796471715" lon="-106.4412060007453">
+        <ele>3282.509</ele>
+        <time>2010-09-05T18:42:18Z</time>
+      </trkpt>
+      <trkpt lat="38.753924025222659" lon="-106.44128403626382">
+        <ele>3282.136</ele>
+        <time>2010-09-05T18:42:19Z</time>
+      </trkpt>
+      <trkpt lat="38.753910027444363" lon="-106.44164797849953">
+        <ele>3280.511</ele>
+        <time>2010-09-05T18:42:24Z</time>
+      </trkpt>
+      <trkpt lat="38.753894018009305" lon="-106.44203899428248">
+        <ele>3277.556</ele>
+        <time>2010-09-05T18:42:31Z</time>
+      </trkpt>
+      <trkpt lat="38.7538390327245" lon="-106.44242900423706">
+        <ele>3274.7460000000001</ele>
+        <time>2010-09-05T18:42:38Z</time>
+      </trkpt>
+      <trkpt lat="38.753610039129853" lon="-106.44331203773618">
+        <ele>3271.5590000000002</ele>
+        <time>2010-09-05T18:42:52Z</time>
+      </trkpt>
+      <trkpt lat="38.753392025828362" lon="-106.44404604099691">
+        <ele>3267.748</ele>
+        <time>2010-09-05T18:43:03Z</time>
+      </trkpt>
+      <trkpt lat="38.753170995041728" lon="-106.44521397538483">
+        <ele>3264.4920000000002</ele>
+        <time>2010-09-05T18:43:18Z</time>
+      </trkpt>
+      <trkpt lat="38.752991035580635" lon="-106.44616800360382">
+        <ele>3262.335</ele>
+        <time>2010-09-05T18:43:28Z</time>
+      </trkpt>
+      <trkpt lat="38.753006961196661" lon="-106.44679002463818">
+        <ele>3260.0770000000002</ele>
+        <time>2010-09-05T18:43:35Z</time>
+      </trkpt>
+      <trkpt lat="38.753029005602002" lon="-106.44698297604918">
+        <ele>3257.7600000000002</ele>
+        <time>2010-09-05T18:43:38Z</time>
+      </trkpt>
+      <trkpt lat="38.753055995330215" lon="-106.4472240395844">
+        <ele>3255.5799999999999</ele>
+        <time>2010-09-05T18:43:43Z</time>
+      </trkpt>
+      <trkpt lat="38.753062030300498" lon="-106.44727198407054">
+        <ele>3254.5990000000002</ele>
+        <time>2010-09-05T18:43:44Z</time>
+      </trkpt>
+      <trkpt lat="38.753079967573285" lon="-106.4474309887737">
+        <ele>3253.335</ele>
+        <time>2010-09-05T18:43:47Z</time>
+      </trkpt>
+      <trkpt lat="38.753121960908175" lon="-106.4478059951216">
+        <ele>3249.634</ele>
+        <time>2010-09-05T18:43:54Z</time>
+      </trkpt>
+      <trkpt lat="38.753141993656754" lon="-106.44797598011792">
+        <ele>3248.1439999999998</ele>
+        <time>2010-09-05T18:43:57Z</time>
+      </trkpt>
+      <trkpt lat="38.753181975334883" lon="-106.44833195954561">
+        <ele>3245.4450000000002</ele>
+        <time>2010-09-05T18:44:03Z</time>
+      </trkpt>
+      <trkpt lat="38.753232015296817" lon="-106.44864602945745">
+        <ele>3241.739</ele>
+        <time>2010-09-05T18:44:08Z</time>
+      </trkpt>
+      <trkpt lat="38.753351960331202" lon="-106.44907300360501">
+        <ele>3238.5419999999999</ele>
+        <time>2010-09-05T18:44:15Z</time>
+      </trkpt>
+      <trkpt lat="38.753580031916499" lon="-106.45012803375721">
+        <ele>3235.7339999999999</ele>
+        <time>2010-09-05T18:44:32Z</time>
+      </trkpt>
+      <trkpt lat="38.753683967515826" lon="-106.45124701783061">
+        <ele>3234.6689999999999</ele>
+        <time>2010-09-05T18:44:44Z</time>
+      </trkpt>
+      <trkpt lat="38.753679022192955" lon="-106.45195403136313">
+        <ele>3232.375</ele>
+        <time>2010-09-05T18:44:51Z</time>
+      </trkpt>
+      <trkpt lat="38.75364700332284" lon="-106.45244898274541">
+        <ele>3229.3719999999998</ele>
+        <time>2010-09-05T18:44:56Z</time>
+      </trkpt>
+      <trkpt lat="38.753553964197636" lon="-106.45314702764153">
+        <ele>3226.018</ele>
+        <time>2010-09-05T18:45:03Z</time>
+      </trkpt>
+      <trkpt lat="38.753528986126184" lon="-106.45333101041615">
+        <ele>3224.8850000000002</ele>
+        <time>2010-09-05T18:45:05Z</time>
+      </trkpt>
+      <trkpt lat="38.75345497392118" lon="-106.45388698205352">
+        <ele>3221.319</ele>
+        <time>2010-09-05T18:45:12Z</time>
+      </trkpt>
+      <trkpt lat="38.753443993628025" lon="-106.45396904088557">
+        <ele>3221.2530000000002</ele>
+        <time>2010-09-05T18:45:13Z</time>
+      </trkpt>
+      <trkpt lat="38.753265962004662" lon="-106.45491703413427">
+        <ele>3217.4540000000002</ele>
+        <time>2010-09-05T18:45:26Z</time>
+      </trkpt>
+      <trkpt lat="38.753191027790308" lon="-106.45520000718534">
+        <ele>3215.4059999999999</ele>
+        <time>2010-09-05T18:45:31Z</time>
+      </trkpt>
+      <trkpt lat="38.75311098061502" lon="-106.45554701797664">
+        <ele>3212.2449999999999</ele>
+        <time>2010-09-05T18:45:37Z</time>
+      </trkpt>
+      <trkpt lat="38.752899002283812" lon="-106.45654999651015">
+        <ele>3208.8090000000002</ele>
+        <time>2010-09-05T18:45:54Z</time>
+      </trkpt>
+      <trkpt lat="38.752834964543581" lon="-106.45703597925603">
+        <ele>3205.7190000000001</ele>
+        <time>2010-09-05T18:46:02Z</time>
+      </trkpt>
+      <trkpt lat="38.752877041697502" lon="-106.45805002190173">
+        <ele>3204.819</ele>
+        <time>2010-09-05T18:46:16Z</time>
+      </trkpt>
+      <trkpt lat="38.752477979287505" lon="-106.45919901318848">
+        <ele>3202.9400000000001</ele>
+        <time>2010-09-05T18:46:31Z</time>
+      </trkpt>
+      <trkpt lat="38.752402039244771" lon="-106.45939196459949">
+        <ele>3201.3969999999999</ele>
+        <time>2010-09-05T18:46:34Z</time>
+      </trkpt>
+      <trkpt lat="38.752172039821744" lon="-106.46049602888525">
+        <ele>3199.375</ele>
+        <time>2010-09-05T18:46:49Z</time>
+      </trkpt>
+      <trkpt lat="38.751851012930274" lon="-106.4615620393306">
+        <ele>3195.4540000000002</ele>
+        <time>2010-09-05T18:47:03Z</time>
+      </trkpt>
+      <trkpt lat="38.751666024327278" lon="-106.46186797879636">
+        <ele>3192.2840000000001</ele>
+        <time>2010-09-05T18:47:09Z</time>
+      </trkpt>
+      <trkpt lat="38.751168977469206" lon="-106.46268496289849">
+        <ele>3188.8960000000002</ele>
+        <time>2010-09-05T18:47:26Z</time>
+      </trkpt>
+      <trkpt lat="38.750986000522971" lon="-106.46298696286976">
+        <ele>3187.114</ele>
+        <time>2010-09-05T18:47:32Z</time>
+      </trkpt>
+      <trkpt lat="38.75070596113801" lon="-106.46347504109144">
+        <ele>3183.8409999999999</ele>
+        <time>2010-09-05T18:47:41Z</time>
+      </trkpt>
+      <trkpt lat="38.750678971409798" lon="-106.46353103220463">
+        <ele>3183.3679999999999</ele>
+        <time>2010-09-05T18:47:42Z</time>
+      </trkpt>
+      <trkpt lat="38.750501023605466" lon="-106.46389598026872">
+        <ele>3180.1219999999998</ele>
+        <time>2010-09-05T18:47:49Z</time>
+      </trkpt>
+      <trkpt lat="38.750371020287275" lon="-106.46416403353214">
+        <ele>3178.7179999999998</ele>
+        <time>2010-09-05T18:48:00Z</time>
+      </trkpt>
+      <trkpt lat="38.750233976170421" lon="-106.46479200571775">
+        <ele>3178.2979999999998</ele>
+        <time>2010-09-05T18:48:10Z</time>
+      </trkpt>
+      <trkpt lat="38.750125011429191" lon="-106.46546800620854">
+        <ele>3176.5419999999999</ele>
+        <time>2010-09-05T18:48:19Z</time>
+      </trkpt>
+      <trkpt lat="38.750104978680611" lon="-106.46568903699517">
+        <ele>3175.1680000000001</ele>
+        <time>2010-09-05T18:48:22Z</time>
+      </trkpt>
+      <trkpt lat="38.750090980902314" lon="-106.46608700975776">
+        <ele>3173.1370000000002</ele>
+        <time>2010-09-05T18:48:28Z</time>
+      </trkpt>
+      <trkpt lat="38.750075977295637" lon="-106.46650300361216">
+        <ele>3170.1239999999998</ele>
+        <time>2010-09-05T18:48:37Z</time>
+      </trkpt>
+      <trkpt lat="38.750069020316005" lon="-106.46669402718544">
+        <ele>3168.8440000000001</ele>
+        <time>2010-09-05T18:48:40Z</time>
+      </trkpt>
+      <trkpt lat="38.750126017257571" lon="-106.46750698797405">
+        <ele>3165.9920000000002</ele>
+        <time>2010-09-05T18:48:52Z</time>
+      </trkpt>
+      <trkpt lat="38.750317962840199" lon="-106.46820302121341">
+        <ele>3163.982</ele>
+        <time>2010-09-05T18:49:03Z</time>
+      </trkpt>
+      <trkpt lat="38.750409996137023" lon="-106.4685370400548">
+        <ele>3163.6100000000001</ele>
+        <time>2010-09-05T18:49:08Z</time>
+      </trkpt>
+      <trkpt lat="38.750668996945024" lon="-106.46947396919131">
+        <ele>3161.442</ele>
+        <time>2010-09-05T18:49:23Z</time>
+      </trkpt>
+      <trkpt lat="38.750929003581405" lon="-106.47041802294552">
+        <ele>3157.529</ele>
+        <time>2010-09-05T18:49:36Z</time>
+      </trkpt>
+      <trkpt lat="38.751403000205755" lon="-106.47178997285664">
+        <ele>3154.4059999999999</ele>
+        <time>2010-09-05T18:49:52Z</time>
+      </trkpt>
+      <trkpt lat="38.75147701241076" lon="-106.47194998338819">
+        <ele>3153.7370000000001</ele>
+        <time>2010-09-05T18:49:54Z</time>
+      </trkpt>
+      <trkpt lat="38.751979004591703" lon="-106.47294198162854">
+        <ele>3149.8099999999999</ele>
+        <time>2010-09-05T18:50:07Z</time>
+      </trkpt>
+      <trkpt lat="38.752195006236434" lon="-106.47314297966659">
+        <ele>3148.6480000000001</ele>
+        <time>2010-09-05T18:50:11Z</time>
+      </trkpt>
+      <trkpt lat="38.752881987020373" lon="-106.4735550340265">
+        <ele>3146.7530000000002</ele>
+        <time>2010-09-05T18:50:25Z</time>
+      </trkpt>
+      <trkpt lat="38.753191027790308" lon="-106.47375603206456">
+        <ele>3144.8229999999999</ele>
+        <time>2010-09-05T18:50:34Z</time>
+      </trkpt>
+      <trkpt lat="38.753707017749548" lon="-106.47436296567321">
+        <ele>3142.1640000000002</ele>
+        <time>2010-09-05T18:50:50Z</time>
+      </trkpt>
+      <trkpt lat="38.754041958600283" lon="-106.47524499334395">
+        <ele>3139.9780000000001</ele>
+        <time>2010-09-05T18:51:04Z</time>
+      </trkpt>
+      <trkpt lat="38.754196017980576" lon="-106.47592904046178">
+        <ele>3138.6930000000002</ele>
+        <time>2010-09-05T18:51:14Z</time>
+      </trkpt>
+      <trkpt lat="38.754517966881394" lon="-106.47655097767711">
+        <ele>3137.5880000000002</ele>
+        <time>2010-09-05T18:51:26Z</time>
+      </trkpt>
+      <trkpt lat="38.754582004621625" lon="-106.47663697600365">
+        <ele>3137.7640000000001</ele>
+        <time>2010-09-05T18:51:28Z</time>
+      </trkpt>
+      <trkpt lat="38.754662973806262" lon="-106.47683696821332">
+        <ele>3137.424</ele>
+        <time>2010-09-05T18:51:32Z</time>
+      </trkpt>
+      <trkpt lat="38.7546799890697" lon="-106.47795402444899">
+        <ele>3133.7449999999999</ele>
+        <time>2010-09-05T18:51:48Z</time>
+      </trkpt>
+      <trkpt lat="38.7546799890697" lon="-106.47876497358084">
+        <ele>3131.2539999999999</ele>
+        <time>2010-09-05T18:51:59Z</time>
+      </trkpt>
+      <trkpt lat="38.7546799890697" lon="-106.47999099455774">
+        <ele>3128.2049999999999</ele>
+        <time>2010-09-05T18:52:17Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+
+</gpx>

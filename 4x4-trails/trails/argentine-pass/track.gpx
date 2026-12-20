@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="Fugawi 4.5.44.4401 http://www.fugawi.com/" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <trk>
+    <name>argntn_ps</name>
+    <desc></desc>
+    <trkseg>
+      <trkpt lat="39.637776" lon="-105.766481">
+        <time>2003-09-06T23:53:56.000Z</time>
+      </trkpt>
+      <trkpt lat="39.637540" lon="-105.766963">
+        <time>2003-09-06T23:54:22.000Z</time>
+      </trkpt>
+      <trkpt lat="39.636853" lon="-105.767645">
+        <time>2003-09-06T23:55:03.000Z</time>
+      </trkpt>
+      <trkpt lat="39.636075" lon="-105.767929">
+        <time>2003-09-06T23:55:37.000Z</time>
+      </trkpt>
+      <trkpt lat="39.635711" lon="-105.768111">
+        <time>2003-09-06T23:55:59.000Z</time>
+      </trkpt>
+      <trkpt lat="39.635673" lon="-105.768144">
+        <time>2003-09-06T23:56:24.000Z</time>
+      </trkpt>
+      <trkpt lat="39.635502" lon="-105.768192">
+        <time>2003-09-06T23:56:47.000Z</time>
+      </trkpt>
+      <trkpt lat="39.634917" lon="-105.768181">
+        <time>2003-09-06T23:57:27.000Z</time>
+      </trkpt>
+      <trkpt lat="39.634262" lon="-105.768203">
+        <time>2003-09-06T23:58:04.000Z</time>
+      </trkpt>
+      <trkpt lat="39.633994" lon="-105.768187">
+        <time>2003-09-06T23:58:26.000Z</time>
+      </trkpt>
+      <trkpt lat="39.633431" lon="-105.768347">
+        <time>2003-09-06T23:59:06.000Z</time>
+      </trkpt>
+      <trkpt lat="39.632964" lon="-105.768825">
+        <time>2003-09-06T23:59:49.000Z</time>
+      </trkpt>
+      <trkpt lat="39.632894" lon="-105.769377">
+        <time>2003-09-07T00:00:19.000Z</time>
+      </trkpt>
+      <trkpt lat="39.632648" lon="-105.769597">
+        <time>2003-09-07T00:00:49.000Z</time>
+      </trkpt>
+      <trkpt lat="39.632197" lon="-105.769517">
+        <time>2003-09-07T00:01:22.000Z</time>
+      </trkpt>
+      <trkpt lat="39.631623" lon="-105.769415">
+        <time>2003-09-07T00:01:51.000Z</time>
+      </trkpt>
+      <trkpt lat="39.630883" lon="-105.769190">
+        <time>2003-09-07T00:02:21.000Z</time>
+      </trkpt>
+      <trkpt lat="39.630346" lon="-105.769512">
+        <time>2003-09-07T00:02:47.000Z</time>
+      </trkpt>
+      <trkpt lat="39.629724" lon="-105.769925">
+        <time>2003-09-07T00:03:22.000Z</time>
+      </trkpt>
+      <trkpt lat="39.629161" lon="-105.770075">
+        <time>2003-09-07T00:04:01.000Z</time>
+      </trkpt>
+      <trkpt lat="39.628485" lon="-105.770359">
+        <time>2003-09-07T00:04:48.000Z</time>
+      </trkpt>
+      <trkpt lat="39.627836" lon="-105.770606">
+        <time>2003-09-07T00:05:32.000Z</time>
+      </trkpt>
+      <trkpt lat="39.627063" lon="-105.771234">
+        <time>2003-09-07T00:06:39.000Z</time>
+      </trkpt>
+      <trkpt lat="39.626999" lon="-105.771722">
+        <time>2003-09-07T00:07:09.000Z</time>
+      </trkpt>
+      <trkpt lat="39.627272" lon="-105.772339">
+        <time>2003-09-07T00:07:51.000Z</time>
+      </trkpt>
+      <trkpt lat="39.627364" lon="-105.772639">
+        <time>2003-09-07T00:08:18.000Z</time>
+      </trkpt>
+      <trkpt lat="39.627004" lon="-105.773074">
+        <time>2003-09-07T00:08:55.000Z</time>
+      </trkpt>
+      <trkpt lat="39.626296" lon="-105.773867">
+        <time>2003-09-07T00:09:54.000Z</time>
+      </trkpt>
+      <trkpt lat="39.625647" lon="-105.774479">
+        <time>2003-09-07T00:10:30.000Z</time>
+      </trkpt>
+      <trkpt lat="39.624671" lon="-105.775117">
+        <time>2003-09-07T00:11:09.000Z</time>
+      </trkpt>
+      <trkpt lat="39.623705" lon="-105.775509">
+        <time>2003-09-07T00:11:49.000Z</time>
+      </trkpt>
+      <trkpt lat="39.623255" lon="-105.775600">
+        <time>2003-09-07T00:12:16.000Z</time>
+      </trkpt>
+      <trkpt lat="39.622530" lon="-105.776040">
+        <time>2003-09-07T00:13:01.000Z</time>
+      </trkpt>
+      <trkpt lat="39.622208" lon="-105.776576">
+        <time>2003-09-07T00:13:33.000Z</time>
+      </trkpt>
+      <trkpt lat="39.622353" lon="-105.777140">
+        <time>2003-09-07T00:13:56.000Z</time>
+      </trkpt>
+      <trkpt lat="39.622766" lon="-105.777494">
+        <time>2003-09-07T00:14:17.000Z</time>
+      </trkpt>
+      <trkpt lat="39.623480" lon="-105.777805">
+        <time>2003-09-07T00:14:58.000Z</time>
+      </trkpt>
+      <trkpt lat="39.624365" lon="-105.778014">
+        <time>2003-09-07T00:15:35.000Z</time>
+      </trkpt>
+      <trkpt lat="39.625019" lon="-105.778121">
+        <time>2003-09-07T00:16:05.000Z</time>
+      </trkpt>
+      <trkpt lat="39.625781" lon="-105.778245">
+        <time>2003-09-07T00:16:38.000Z</time>
+      </trkpt>
+      <trkpt lat="39.626393" lon="-105.778282">
+        <time>2003-09-07T00:17:10.000Z</time>
+      </trkpt>
+      <trkpt lat="39.626897" lon="-105.778256">
+        <time>2003-09-07T00:17:41.000Z</time>
+      </trkpt>
+      <trkpt lat="39.627466" lon="-105.778073">
+        <time>2003-09-07T00:18:11.000Z</time>
+      </trkpt>
+      <trkpt lat="39.627873" lon="-105.777864">
+        <time>2003-09-07T00:18:41.000Z</time>
+      </trkpt>
+      <trkpt lat="39.627948" lon="-105.777821">
+        <time>2003-09-07T00:19:15.000Z</time>
+      </trkpt>
+      <trkpt lat="39.628340" lon="-105.777698">
+        <time>2003-09-07T00:20:00.000Z</time>
+      </trkpt>
+      <trkpt lat="39.628297" lon="-105.777859">
+        <time>2003-09-07T00:20:14.000Z</time>
+      </trkpt>
+      <trkpt lat="39.627981" lon="-105.778572">
+        <time>2003-09-07T00:20:57.000Z</time>
+      </trkpt>
+      <trkpt lat="39.627653" lon="-105.779350">
+        <time>2003-09-07T00:21:24.000Z</time>
+      </trkpt>
+      <trkpt lat="39.627004" lon="-105.780621">
+        <time>2003-09-07T00:22:10.000Z</time>
+      </trkpt>
+      <trkpt lat="39.626420" lon="-105.781254">
+        <time>2003-09-07T00:22:46.000Z</time>
+      </trkpt>
+      <trkpt lat="39.625915" lon="-105.781812">
+        <time>2003-09-07T00:23:23.000Z</time>
+      </trkpt>
+      <trkpt lat="39.625556" lon="-105.782177">
+        <time>2003-09-07T00:24:05.000Z</time>
+      </trkpt>
+      <trkpt lat="39.625411" lon="-105.782290">
+        <time>2003-09-07T00:24:32.000Z</time>
+      </trkpt>
+      <trkpt lat="39.625508" lon="-105.782316">
+        <time>2003-09-07T00:24:46.000Z</time>
+      </trkpt>
+      <trkpt lat="39.625529" lon="-105.782327">
+        <time>2003-09-07T00:25:26.000Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

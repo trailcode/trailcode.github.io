@@ -1,0 +1,80 @@
+{
+  "name": "Alpine Tunnel (FR 839)",
+  "slug": "alpine-tunnel",
+  "example": false,
+  "status": "planned",
+  "region": "Central Mountains",
+  "area": "Pitkin / St. Elmo - Hancock",
+  "county": "Gunnison / Chaffee",
+  "state": "CO",
+  "dateDriven": "",
+  "difficulty": 2,
+  "difficultyScaleNote": "Personal scale: 1 graded dirt road, any AWD | 2 rough/washboard/ruts, high clearance | 3 moderate 4x4, rocks and steps, 4LO helpful | 4 difficult, lockers/spotter/line choice needed | 5 extreme, built rig + winch + recovery gear. Rated 2 here from the published rating (4X4Explore detail page: Easy 4); mapping used: 4X4Explore 1-2 -> 1, 3-4 -> 2, 5-6 -> 3, 7-8 -> 4, 9-10 -> 5. The 4X4Explore Pitkin-area index lists this road as Easy 1; the trail page (updated Aug 24, 2026) is the source used here. Adjust after you drive it.",
+  "distanceMi": 9.74,
+  "durationHrs": null,
+  "surface": [],
+  "highestPointFt": 11500,
+  "season": "MVUM (FR 839 / id 7839, Gunnison RD): open yearlong to all vehicles; closed in practice by snow (4X4Explore: upper often still closed in June, best Aug-Sep). USFS historic district: day use only, sunrise to sunset; seasons of use listed as June (page updated Mar 14, 2025). Pitkin Colorado: historic district normally open July-September.",
+  "closures": "Palisades avalanche damage closed the road around 2016; USFS rescinded that closure after the Palisade Wall was rebuilt (Gunnison Country Times, Oct 2, 2024). A 2024 USFS advisory said a boulder blocked west-portal parking and asked visitors to park at the Williams Pass (#298) junction and hike the last mile; later sources (4X4Explore driven Sep 25, 2025; later trip reports) describe access to the station - verify current conditions. No Alpine Tunnel item found on the GMUG alerts page when checked 2026-11-26.",
+  "permits": "",
+  "fees": "No fees (USFS GMUG historic district: no fees required; interpretive site financed by donations).",
+  "landManager": "USFS GMUG NF (Gunnison RD) + Pike-San Isabel NF (Salida RD)",
+  "requires": [],
+  "vehicle": "2008 Jeep Wrangler Unlimited Rubicon (JK)",
+  "airDownPsi": null,
+  "hazards": [
+    "Narrow ledge over the Palisades dry-stone wall (4X4Explore, Pitkin Colorado, USFS caution on this narrow railroad-grade road)",
+    "High altitude (road to ~11,500 ft; tunnel about 11,523-11,612 ft depending on the source)",
+    "Closed by snow in winter; lingering snow patches possible into early summer (4X4Explore)",
+    "East railroad grade (Trail #1438) is hike/bike only - motorized vehicles prohibited to protect remaining ties (USFS)",
+    "Afternoon thunderstorms on the high east-side trail (USFS #1438)"
+  ],
+  "recoveryNotes": "",
+  "campsites": "There are some dispersed sites along the upper section before the hairpin turn down along Middle Quartz Creek. (per 4X4Explore)",
+  "cellCoverage": "",
+  "wouldReturn": null,
+  "rating": null,
+  "tags": [
+    "central-mountains",
+    "planned"
+  ],
+  "media": {
+    "photos": [],
+    "videos": []
+  },
+  "startCoords": {
+    "lat": null,
+    "lon": null
+  },
+  "trackSource": "4X4Explore.com GPX (their recorded drive, may include side spurs; downloaded 2026-11-26). Not your own track. This GPX is about 7.7 mi and appears to leave the railroad grade before the west portal (closest point is about 0.8 mi from the USFS station coordinates); the official MVUM FR 839 alignment is 9.79 mi and ends at the west portal area.",
+  "links": [
+    {
+      "title": "4X4Explore - Alpine Tunnel",
+      "url": "https://www.4x4explore.com/rds/a_rds/alpine_tnnl.html"
+    },
+    {
+      "title": "USFS GMUG - Alpine Tunnel Historic District",
+      "url": "https://www.fs.usda.gov/r02/gmug/recreation/alpine-tunnel-historic-district"
+    },
+    {
+      "title": "USFS - Alpine Tunnel Trail #1438 (east side, Hancock)",
+      "url": "https://www.fs.usda.gov/r02/psicc/recreation/trails/alpine-tunnel-trail-1438"
+    },
+    {
+      "title": "USFS MVUM record - FR 839 (id 7839)",
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/1/query?where=id%3D%277839%27+AND+districtname+LIKE+%27%25Gunnison%25%27&outFields=id%2Cname%2Cbmp%2Cemp%2Cmvum_symbol_name%2Cfourwd_gt50_datesopen%2Chighclearancevehicle_datesopen%2Cdistrictname&returnGeometry=false&f=html"
+    },
+    {
+      "title": "4X4Explore GPX download (source of track.gpx)",
+      "url": "https://www.4x4explore.com/rds/a_rds/alpine_tnnl.gpx"
+    },
+    {
+      "title": "YouTube - Alpine Tunnel",
+      "url": "https://www.youtube.com/watch?v=HLbLVyh8HeM"
+    },
+    {
+      "title": "Colorado Encyclopedia - Alpine Tunnel Historic District",
+      "url": "https://coloradoencyclopedia.org/article/alpine-tunnel-historic-district"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Tincup Pass (FR 267)",
+  "slug": "tincup-pass",
+  "example": false,
+  "status": "planned",
+  "region": "Central Mountains",
+  "area": "St. Elmo - Tincup",
+  "county": "Chaffee / Gunnison",
+  "state": "CO",
+  "dateDriven": "",
+  "difficulty": 3,
+  "difficultyScaleNote": "Personal scale: 1 graded dirt road, any AWD | 2 rough/washboard/ruts, high clearance | 3 moderate 4x4, rocks and steps, 4LO helpful | 4 difficult, lockers/spotter/line choice needed | 5 extreme, built rig + winch + recovery gear. Rated 3 here from the published rating (4X4Explore: Moderate 6); mapping used: 4X4Explore 1-2 -> 1, 3-4 -> 2, 5-6 -> 3, 7-8 -> 4, 9-10 -> 5. Adjust after you drive it.",
+  "distanceMi": 9.6,
+  "durationHrs": null,
+  "surface": [],
+  "highestPointFt": 12154,
+  "season": "MVUM (FR 267, Salida RD): open 05/16-02/29; closed by heavy snow (4X4Explore).",
+  "closures": "",
+  "permits": "",
+  "fees": "",
+  "landManager": "USFS Pike-San Isabel NF (Salida RD) + GMUG NF (Gunnison RD)",
+  "requires": [
+    "high clearance",
+    "4WD"
+  ],
+  "vehicle": "2008 Jeep Wrangler Unlimited Rubicon (JK)",
+  "airDownPsi": null,
+  "hazards": [
+    "Rock and a ledge (4X4Explore: Rock 1, Ledge 1)",
+    "Very popular, mixed users"
+  ],
+  "recoveryNotes": "",
+  "campsites": "The eastern end of Tincup Pass has many larger dispersed campsites. Higher up near timberline thera are few sites. The western side of Tincup Pass has no dispersed sites. There is a campground at Mirror lake and large dispersed sites between Mirror Lake and Tincup. (per 4X4Explore)",
+  "cellCoverage": "",
+  "wouldReturn": null,
+  "rating": null,
+  "tags": [
+    "central-mountains",
+    "planned"
+  ],
+  "media": {
+    "photos": [],
+    "videos": []
+  },
+  "startCoords": {
+    "lat": null,
+    "lon": null
+  },
+  "trackSource": "4X4Explore.com GPX (their recorded drive, may include side spurs; downloaded 2026-11-23). Not your own track.",
+  "links": [
+    {
+      "title": "4X4Explore - Tincup Pass",
+      "url": "https://www.4x4explore.com/rds/t_rds/tincup_ps.html"
+    },
+    {
+      "title": "USFS MVUM record - FR 267",
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/1/query?where=id%3D%27267%27+AND+forestname+LIKE+%27%25San+Isabel%25%27&outFields=id%2Cname%2Cbmp%2Cemp%2Cmvum_symbol_name%2Cfourwd_gt50_datesopen%2Chighclearancevehicle_datesopen%2Cdistrictname&returnGeometry=false&f=html"
+    },
+    {
+      "title": "4X4Explore GPX download (source of track.gpx)",
+      "url": "https://www.4x4explore.com/rds/t_rds/tincup_ps.gpx"
+    }
+  ]
+}

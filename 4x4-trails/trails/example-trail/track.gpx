@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="4x4-trails EXAMPLE (fake demo data)" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>EXAMPLE TRACK - fake demo data, not a real trail</name></metadata>
+  <trk>
+    <name>Example Trail (delete me) - FAKE</name>
+    <trkseg>
+      <trkpt lat="40.477500" lon="-104.880400"><ele>1470.0</ele></trkpt>
+      <trkpt lat="40.481417" lon="-104.881148"><ele>1485.2</ele></trkpt>
+      <trkpt lat="40.484656" lon="-104.883312"><ele>1490.8</ele></trkpt>
+      <trkpt lat="40.486784" lon="-104.886659"><ele>1486.4</ele></trkpt>
+      <trkpt lat="40.487750" lon="-104.890845"><ele>1480.6</ele></trkpt>
+      <trkpt lat="40.487867" lon="-104.895461"><ele>1480.2</ele></trkpt>
+      <trkpt lat="40.487635" lon="-104.900098"><ele>1482.6</ele></trkpt>
+      <trkpt lat="40.487500" lon="-104.904400"><ele>1479.5</ele></trkpt>
+      <trkpt lat="40.487635" lon="-104.908108"><ele>1467.4</ele></trkpt>
+      <trkpt lat="40.487867" lon="-104.911080"><ele>1452.9</ele></trkpt>
+      <trkpt lat="40.487750" lon="-104.913290"><ele>1446.8</ele></trkpt>
+      <trkpt lat="40.486784" lon="-104.914805"><ele>1453.0</ele></trkpt>
+      <trkpt lat="40.484656" lon="-104.915747"><ele>1464.8</ele></trkpt>
+      <trkpt lat="40.481417" lon="-104.916246"><ele>1472.2</ele></trkpt>
+      <trkpt lat="40.477500" lon="-104.916400"><ele>1473.0</ele></trkpt>
+      <trkpt lat="40.473583" lon="-104.916246"><ele>1473.8</ele></trkpt>
+      <trkpt lat="40.470344" lon="-104.915747"><ele>1481.2</ele></trkpt>
+      <trkpt lat="40.468216" lon="-104.914805"><ele>1493.0</ele></trkpt>
+      <trkpt lat="40.467250" lon="-104.913290"><ele>1499.2</ele></trkpt>
+      <trkpt lat="40.467133" lon="-104.911080"><ele>1493.1</ele></trkpt>
+      <trkpt lat="40.467365" lon="-104.908108"><ele>1478.6</ele></trkpt>
+      <trkpt lat="40.467500" lon="-104.904400"><ele>1466.5</ele></trkpt>
+      <trkpt lat="40.467365" lon="-104.900098"><ele>1463.4</ele></trkpt>
+      <trkpt lat="40.467133" lon="-104.895461"><ele>1465.8</ele></trkpt>
+      <trkpt lat="40.467250" lon="-104.890845"><ele>1465.4</ele></trkpt>
+      <trkpt lat="40.468216" lon="-104.886659"><ele>1459.6</ele></trkpt>
+      <trkpt lat="40.470344" lon="-104.883312"><ele>1455.2</ele></trkpt>
+      <trkpt lat="40.473583" lon="-104.881148"><ele>1460.8</ele></trkpt>
+      <trkpt lat="40.477500" lon="-104.880400"><ele>1470.0</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

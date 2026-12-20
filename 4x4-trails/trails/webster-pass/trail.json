@@ -1,0 +1,73 @@
+{
+  "name": "Webster Pass (FR 285 / FR 121 Handcart Gulch)",
+  "slug": "webster-pass",
+  "example": false,
+  "status": "planned",
+  "region": "Central Mountains",
+  "area": "Montezuma - Hall Valley",
+  "county": "Summit / Park",
+  "state": "CO",
+  "dateDriven": "",
+  "difficulty": 2,
+  "difficultyScaleNote": "Personal scale: 1 graded dirt road, any AWD | 2 rough/washboard/ruts, high clearance | 3 moderate 4x4, rocks and steps, 4LO helpful | 4 difficult, lockers/spotter/line choice needed | 5 extreme, built rig + winch + recovery gear. Rated 2 here from the published rating (4X4Explore: Easy 4; USFS Hall Valley page: very steep, narrow, technical, high-clearance 4x4 only); mapping used: 4X4Explore 1-2 -> 1, 3-4 -> 2, 5-6 -> 3, 7-8 -> 4, 9-10 -> 5. Adjust after you drive it.",
+  "distanceMi": 5.6,
+  "durationHrs": null,
+  "surface": [],
+  "highestPointFt": 12096,
+  "season": "MVUM: north side FR 285.1 open 05/21-11/22 (seasonal segment); FR 121 Handcart Gulch has no MVUM seasonal dates but snow usually blocks it until late June/early July (USFS Hall Valley). Handcart shelf drift often the last to clear (Bushducks).",
+  "closures": "",
+  "permits": "",
+  "fees": "",
+  "landManager": "USFS White River NF (Dillon RD) + Pike NF (South Platte RD)",
+  "requires": [
+    "high clearance",
+    "4WD"
+  ],
+  "vehicle": "2008 Jeep Wrangler Unlimited Rubicon (JK)",
+  "airDownPsi": null,
+  "hazards": [
+    "Narrow ledge (shelf) road on the south side (4X4Explore)",
+    "Switchbacks on the north side",
+    "Late snow drift/cornice on the Handcart shelf road below the pass"
+  ],
+  "recoveryNotes": "",
+  "campsites": "There are dispersed sites on the lower north side. The south side has a few dispersed sites as well as a Forest Service campground. (per 4X4Explore)",
+  "cellCoverage": "",
+  "wouldReturn": null,
+  "rating": null,
+  "tags": [
+    "central-mountains",
+    "planned"
+  ],
+  "media": {
+    "photos": [],
+    "videos": []
+  },
+  "startCoords": {
+    "lat": null,
+    "lon": null
+  },
+  "trackSource": "4X4Explore.com GPX (their recorded drive, may include side spurs; downloaded 2026-11-23). Not your own track.",
+  "links": [
+    {
+      "title": "4X4Explore - Webster Pass",
+      "url": "https://www.4x4explore.com/rds/w_rds/webster_ps.html"
+    },
+    {
+      "title": "USFS Pike-San Isabel - Hall Valley Area",
+      "url": "https://www.fs.usda.gov/r02/psicc/recreation/hall-valley-area"
+    },
+    {
+      "title": "Bushducks - Colorado pass opening dates/status",
+      "url": "https://www.bushducks.com/tripreps/passopen.htm"
+    },
+    {
+      "title": "USFS MVUM record - FR 285.1",
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MVUM_01/MapServer/1/query?where=id+LIKE+%27285%25%27+AND+forestname+LIKE+%27%25White+River%25%27&outFields=id%2Cname%2Cbmp%2Cemp%2Cmvum_symbol_name%2Cfourwd_gt50_datesopen%2Chighclearancevehicle_datesopen%2Cdistrictname&returnGeometry=false&f=html"
+    },
+    {
+      "title": "4X4Explore GPX download (source of track.gpx)",
+      "url": "https://www.4x4explore.com/rds/w_rds/webster_ps.gpx"
+    }
+  ]
+}
