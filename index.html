@@ -3,88 +3,159 @@
 <head>
   <title>Trailcode's Projects</title>
   <meta charset="UTF-8">
-  <meta name="description" content="Zombie GeoSim: A WebAssembly-powered geospatial simulation.">
+  <meta name="description" content="Trailcode's projects: EzyCad, flightsim, Zombi GeoSim, and a 4x4 trail log.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
+    :root {
+      --bg: #f5f6f8;
+      --card: #ffffff;
+      --text: #1f2328;
+      --muted: #57606a;
+      --border: #e2e5ea;
+      --link: #0969da;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 3rem;
+    }
+    header { margin-bottom: 1.75rem; }
+    header h1 { margin: 0; font-size: 2rem; letter-spacing: -0.01em; }
+    header p { margin: 0.25rem 0 0; color: var(--muted); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem 1.5rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+    }
+    section h1 { margin: 0 0 0.5rem; font-size: 1.5rem; }
+    section h2 { margin: 1.25rem 0 0.5rem; font-size: 1.1rem; }
+    section p { margin: 0.5rem 0; }
+    a { color: var(--link); }
+    ol { padding-left: 1.4rem; }
+    li { margin: 0.2rem 0; }
+    img { border-radius: 8px; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem 1.25rem;
+      margin-top: 1rem;
+    }
     .cool-button {
       display: inline-block;
-      padding: 0.75em 2em;
-      margin: 0.5em 0;
-      font-size: 1.1em;
-      font-weight: bold;
+      padding: 0.6em 1.6em;
+      font-size: 1em;
+      font-weight: 600;
       color: #fff;
-      background: linear-gradient(90deg, #0072ff 0%, #00c6ff 100%);
-      border: none;
-      border-radius: 30px;
-      box-shadow: 0 4px 14px 0 rgba(0,118,255,0.15);
+      background: #0969da;
+      border-radius: 8px;
       text-decoration: none;
-      transition: background 0.3s, transform 0.2s;
-      cursor: pointer;
+      transition: background 0.2s;
     }
     .cool-button:hover, .cool-button:focus {
-      background: linear-gradient(90deg, #005bea 0%, #3ec6e0 100%);
-      transform: translateY(-2px) scale(1.04);
-      box-shadow: 0 6px 20px 0 rgba(0,118,255,0.25);
+      background: #0757b8;
       outline: none;
+    }
+    .cool-button:focus-visible { outline: 2px solid #0969da; outline-offset: 2px; }
+    footer { color: var(--muted); font-size: 0.9rem; margin-top: 1.5rem; }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --card: #171a21;
+        --text: #e6e8eb;
+        --muted: #9aa3ad;
+        --border: #2a2f3a;
+        --link: #6cb0ff;
+      }
+      .cool-button { background: #1f6feb; }
+      .cool-button:hover, .cool-button:focus { background: #388bfd; }
     }
   </style>
 </head>
 <body>
-  <hr />
-  <h1>EzyCad</h1>
-  <p>
-    <strong>EzyCad</strong> is a modern CAD (Computer-Aided Design) application designed for creating and manipulating 2D and 3D models. It leverages OpenGL, ImGui, and Open CASCADE Technology (OCCT) to provide a robust and interactive user interface for CAD operations.
-    <br /><br />
-    <a href="EzyCad/EzyCad.html" class="cool-button">Launch EzyCad</a>
-    <br /><br />
-    <a href="https://github.com/trailcode/EzyCad" target="_blank">View EzyCad on GitHub</a>
-  </p>
-  <hr />
-  <h1>flightsim</h1>
-  <p>
-    <strong>flightsim</strong> is an ECEF globe viewer, a Google Earth-like foundation for a flight simulator. It streams ArcGIS World Imagery and Esri Terrain3D elevation onto a 3D Earth, with a star skybox and atmosphere, and runs in the browser with WebAssembly and WebGPU.
-    <br /><br />
-    <a href="flightsim/flightsim.html" class="cool-button">Launch flightsim</a>
-    <br /><br />
-    <a href="https://github.com/trailcode/flightsim" target="_blank">View flightsim on GitHub</a>
-  </p>
-  <hr />
-  <h1>Zombi GeoSim</h1>
-  <p>
-    <strong>Zombi GeoSim</strong> is a geospatial simulation tool powered by WebAssembly. It allows users to explore and simulate various geospatial scenarios directly in the browser for high performance and interactivity.
-  </p>
-  <p>
-    <a href="https://www.youtube.com/watch?v=s0unMIQUs1U" target="_blank">
-      <img src="https://img.youtube.com/vi/s0unMIQUs1U/0.jpg" alt="YouTube video of current native development version" style="max-width:100%;height:auto;border:1px solid #ccc;" />
-    </a>
-    <br />
-    <small>YouTube video of current native development version.</small>
-  </p>
-  <h2>How to Use</h2>
-  <ol>
-    <li>Click the link below to launch the Zombi GeoSim application.</li>
-    <li><strong>Be patient and allow the application time to load.</strong></li>
-    <li>Mouse scroll <strong>zooms in and out</strong>.</li>
-    <li>Hold down the <strong>"alt"</strong> key and move the mouse to <strong>pan</strong> the view.</li>
-    <li>Hold down the <strong>"shift"</strong> key and move the mouse to <strong>rotate the camera</strong>.</li>
-    <li>Use the available tools to modify parameters, visualize data, and run simulations in real-time.</li>
-    <li>
-      For more advanced usage, refer to the
-      <a href="https://github.com/trailcode/webAsmPlay/blob/master/readme.md" target="_blank">webAsmPlay documentation</a>.
-    </li>
-  </ol>
-  <p>
-    <a href="https://trailcode.github.io/ZombiGeoSim/index.html" class="cool-button">Launch Zombi GeoSim</a>
-  </p>
-  <hr />
-  <h1>4x4 Trail Log</h1>
-  <p>
-    <strong>4x4 Trail Log</strong> is a map of the 4x4 trails I've driven and the ones I want to drive, mostly in Colorado. Click a trail to see its details, difficulty, season, photos, videos, notes, and GPX track.
-    <br /><br />
-    <a href="4x4-trails/index.html" class="cool-button">Open 4x4 Trail Log</a>
-    <br /><br />
-    <a href="https://github.com/trailcode/4X4-trails" target="_blank">View 4x4 Trail Log on GitHub</a>
-  </p>
+  <main>
+    <header>
+      <h1>Trailcode's Projects</h1>
+      <p>CAD, 3D globe, and geospatial projects that run in the browser.</p>
+    </header>
+
+    <section>
+      <h1>EzyCad</h1>
+      <p>
+        <strong>EzyCad</strong> is a modern CAD (Computer-Aided Design) application designed for creating and manipulating 2D and 3D models. It leverages OpenGL, ImGui, and Open CASCADE Technology (OCCT) to provide a robust and interactive user interface for CAD operations.
+      </p>
+      <div class="actions">
+        <a href="EzyCad/EzyCad.html" class="cool-button">Launch EzyCad</a>
+        <a href="https://github.com/trailcode/EzyCad" target="_blank">View EzyCad on GitHub</a>
+      </div>
+    </section>
+
+    <section>
+      <h1>flightsim</h1>
+      <p>
+        <strong>flightsim</strong> is an ECEF globe viewer, a Google Earth-like foundation for a flight simulator. It streams ArcGIS World Imagery and Esri Terrain3D elevation onto a 3D Earth, with a star skybox and atmosphere, and runs in the browser with WebAssembly and WebGPU.
+      </p>
+      <div class="actions">
+        <a href="flightsim/flightsim.html" class="cool-button">Launch flightsim</a>
+        <a href="https://github.com/trailcode/flightsim" target="_blank">View flightsim on GitHub</a>
+      </div>
+    </section>
+
+    <section>
+      <h1>Zombi GeoSim</h1>
+      <p>
+        <strong>Zombi GeoSim</strong> is a geospatial simulation tool powered by WebAssembly. It allows users to explore and simulate various geospatial scenarios directly in the browser for high performance and interactivity.
+      </p>
+      <p>
+        <a href="https://www.youtube.com/watch?v=s0unMIQUs1U" target="_blank">
+          <img src="https://img.youtube.com/vi/s0unMIQUs1U/0.jpg" alt="YouTube video of current native development version" style="max-width:100%;height:auto;border:1px solid #ccc;" />
+        </a>
+        <br />
+        <small>YouTube video of current native development version.</small>
+      </p>
+      <h2>How to Use</h2>
+      <ol>
+        <li>Click the link below to launch the Zombi GeoSim application.</li>
+        <li><strong>Be patient and allow the application time to load.</strong></li>
+        <li>Mouse scroll <strong>zooms in and out</strong>.</li>
+        <li>Hold down the <strong>"alt"</strong> key and move the mouse to <strong>pan</strong> the view.</li>
+        <li>Hold down the <strong>"shift"</strong> key and move the mouse to <strong>rotate the camera</strong>.</li>
+        <li>Use the available tools to modify parameters, visualize data, and run simulations in real-time.</li>
+        <li>
+          For more advanced usage, refer to the
+          <a href="https://github.com/trailcode/webAsmPlay/blob/master/readme.md" target="_blank">webAsmPlay documentation</a>.
+        </li>
+      </ol>
+      <div class="actions">
+        <a href="https://trailcode.github.io/ZombiGeoSim/index.html" class="cool-button">Launch Zombi GeoSim</a>
+      </div>
+    </section>
+
+    <section>
+      <h1>4x4 Trail Log</h1>
+      <p>
+        <strong>4x4 Trail Log</strong> is a map of the 4x4 trails I've driven and the ones I want to drive, mostly in Colorado. Click a trail to see its details, difficulty, season, photos, videos, notes, and GPX track.
+      </p>
+      <div class="actions">
+        <a href="4x4-trails/index.html" class="cool-button">Open 4x4 Trail Log</a>
+        <a href="https://github.com/trailcode/4X4-trails" target="_blank">View 4x4 Trail Log on GitHub</a>
+      </div>
+    </section>
+
+    <footer><a href="https://github.com/trailcode">GitHub</a></footer>
+  </main>
 
 <script>
   // Check pages and files with the server on every load, so a new deploy shows up without clearing the browser cache.
